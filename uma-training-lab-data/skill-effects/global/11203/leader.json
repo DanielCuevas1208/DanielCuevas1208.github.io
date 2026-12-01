@@ -3,15 +3,10 @@
   "server": "global",
   "courseId": 11203,
   "style": "leader",
-  "generatedAt": "2026-11-29T19:33:35.399Z",
+  "generatedAt": "2026-12-01T00:15:52.890Z",
   "profile": {
     "evaluator": "mixed",
-    "note": "Mechanically identical JP rows bridge directly from live U-tools; changed Global mechanics use live-U-tools-anchored JP→Global simulation deltas.",
-    "globalDifferenceMethod": "live U-tools JP anchor + calibrated condition-aware modern-Umalator JP→Global response",
-    "calibration": "0.90× delta for ordinary simple skills; 0.60× delta for unique simple skills; 1.00× delta for context-dependent skills; positive simulator pairs use a ratio fallback if additive anchoring would cross below zero",
-    "calibrationVersion": 2,
-    "methodVersion": 6,
-    "rangeMethod": "Calibrated mean with shifted Global Umalator distribution; ratio-fallback rows use multiplicatively scaled Global distributions; P05-P95 is the preferred typical range"
+    "note": "Mechanically identical JP rows bridge directly from live U-tools; changed Global mechanics use live-U-tools-anchored JP→Global simulation deltas."
   },
   "skills": [
     {
@@ -5358,56 +5353,6 @@
       "calibrationVersion": 2
     },
     {
-      "id": 100261,
-      "expectedEffect": 0.08139227043798508,
-      "minEffect": 0,
-      "p05Effect": 0,
-      "p25Effect": 0.08913952881958791,
-      "medianEffect": 0.10012393316398734,
-      "p75Effect": 0.10518790670147343,
-      "p95Effect": 0.10972638018475711,
-      "maxEffect": 0.11118357636538899,
-      "stddevEffect": 0.04024833510589987,
-      "samples": 2000,
-      "seed": 2387473982,
-      "mechanicsHash": "fnv1a64:a52abfa2cfc161a9",
-      "source": "utools-delta-global",
-      "methodVersion": 6,
-      "rangeMethod": "Global Umalator distribution multiplicatively scaled to the live-U-tools JP anchor using the paired Global/JP simulator ratio; P05-P95 is the preferred typical range",
-      "referenceExpectedEffect": 0.4,
-      "referenceSourceUpdatedAt": "2026-09-21T02:51:19.339Z",
-      "simulatedJpEffect": 1.706565,
-      "simulatedGlobalEffect": 0.347253,
-      "simulatedDelta": -1.359312,
-      "simulatedRatio": 0.20348067609496268,
-      "jpEnvironment": {
-        "season": "spring",
-        "weather": "sunny",
-        "ground": "good",
-        "time": "midday",
-        "grade": "g1"
-      },
-      "globalEnvironment": {
-        "season": "spring",
-        "weather": "sunny",
-        "ground": "good",
-        "time": "midday",
-        "grade": "g1"
-      },
-      "contextFlags": [
-        "race-order"
-      ],
-      "evaluator": "kachi-dev/uma-tools/uma-skill-tools",
-      "evaluatorRevision": "4401e25987d9c78707f2d3f8a9dcd02c1c56529c",
-      "evaluatedAt": "2026-09-26T19:59:26.139Z",
-      "simulatedDeltaRaw": -1.359312,
-      "simulatedDeltaApplied": -1.359312,
-      "deltaScale": 1,
-      "calibrationMode": "ratio-fallback",
-      "calibrationBasis": "ratio fallback: additive correction crossed below zero while both simulator means remained non-negative",
-      "calibrationVersion": 2
-    },
-    {
       "id": 200211,
       "expectedEffect": 0.074461,
       "minEffect": null,
@@ -6153,56 +6098,6 @@
       "evaluatedAt": "2026-09-26T19:59:26.139Z",
       "simulatedDeltaRaw": -0.427966,
       "simulatedDeltaApplied": -0.427966,
-      "deltaScale": 1,
-      "calibrationMode": "ratio-fallback",
-      "calibrationBasis": "ratio fallback: additive correction crossed below zero while both simulator means remained non-negative",
-      "calibrationVersion": 2
-    },
-    {
-      "id": 900261,
-      "expectedEffect": 0,
-      "minEffect": 0,
-      "p05Effect": 0,
-      "p25Effect": 0,
-      "medianEffect": 0,
-      "p75Effect": 0,
-      "p95Effect": 0,
-      "maxEffect": 0,
-      "stddevEffect": 0,
-      "samples": 2000,
-      "seed": 329336638,
-      "mechanicsHash": "fnv1a64:7de9c58067e32495",
-      "source": "utools-delta-global",
-      "methodVersion": 6,
-      "rangeMethod": "Global Umalator distribution multiplicatively scaled to the live-U-tools JP anchor using the paired Global/JP simulator ratio; P05-P95 is the preferred typical range",
-      "referenceExpectedEffect": 0.395449525,
-      "referenceSourceUpdatedAt": "2026-09-21T02:51:19.339Z",
-      "simulatedJpEffect": 0.550577,
-      "simulatedGlobalEffect": 0,
-      "simulatedDelta": -0.550577,
-      "simulatedRatio": 0,
-      "jpEnvironment": {
-        "season": "spring",
-        "weather": "sunny",
-        "ground": "good",
-        "time": "midday",
-        "grade": "g1"
-      },
-      "globalEnvironment": {
-        "season": "spring",
-        "weather": "sunny",
-        "ground": "good",
-        "time": "midday",
-        "grade": "g1"
-      },
-      "contextFlags": [
-        "race-order"
-      ],
-      "evaluator": "kachi-dev/uma-tools/uma-skill-tools",
-      "evaluatorRevision": "4401e25987d9c78707f2d3f8a9dcd02c1c56529c",
-      "evaluatedAt": "2026-09-26T19:59:26.139Z",
-      "simulatedDeltaRaw": -0.550577,
-      "simulatedDeltaApplied": -0.550577,
       "deltaScale": 1,
       "calibrationMode": "ratio-fallback",
       "calibrationBasis": "ratio fallback: additive correction crossed below zero while both simulator means remained non-negative",
