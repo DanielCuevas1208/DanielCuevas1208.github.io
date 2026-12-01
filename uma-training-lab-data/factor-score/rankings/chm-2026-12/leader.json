@@ -3,7 +3,7 @@
   "eventKey": "chm-2026-12",
   "style": "leader",
   "pageUrl": "https://xn--gck1f423k.xn--1bvt37a.tools/race/vsevents/chm/factor/leader",
-  "fetchedAt": "2026-11-10T18:48:55.614Z",
+  "fetchedAt": "2026-12-01T00:19:42.626Z",
   "transport": "Jina Reader proxy of live U-tools",
   "pageTitle": "【2026/12】チャンピオンズミーティングの因子周回（先行）",
   "deck": [
@@ -108,262 +108,262 @@
     },
     {
       "rank": 12,
+      "id": 30325,
+      "name": "[繋がる笑顔、ノエルの記憶] ダンツフレーム",
+      "score": 33.57,
+      "level": 4
+    },
+    {
+      "rank": 13,
       "id": 30322,
       "name": "[Time of Departure] マヤノトップガン",
       "score": 32.26,
       "level": 4
     },
     {
-      "rank": 13,
+      "rank": 14,
       "id": 30256,
       "name": "[白き稲妻の如く] タマモクロス",
       "score": 32.03,
       "level": 3
     },
     {
-      "rank": 14,
+      "rank": 15,
       "id": 30261,
       "name": "[水面のプリンシパル] ウインバリアシオン",
       "score": 30.46,
       "level": 3
     },
     {
-      "rank": 15,
+      "rank": 16,
       "id": 30283,
       "name": "[ゆかし、きらめきの旅路] ファインモーション",
       "score": 29.88,
       "level": 2
     },
     {
-      "rank": 16,
+      "rank": 17,
       "id": 30172,
       "name": "[かっとばせー！ですわ！？] メジロマックイーン",
       "score": 28.91,
       "level": 3
     },
     {
-      "rank": 17,
+      "rank": 18,
       "id": 30105,
       "name": "[私たちと夢、掴みましょう！] スペシャルウィーク",
       "score": 28.09,
       "level": 2
     },
     {
-      "rank": 18,
+      "rank": 19,
       "id": 30226,
       "name": "[Cocoon] エアシャカール",
       "score": 27.64,
       "level": 2
     },
     {
-      "rank": 19,
+      "rank": 20,
       "id": 30284,
       "name": "[琴線弾きて、風光る] バブルガムフェロー",
       "score": 24.88,
       "level": 2
     },
     {
-      "rank": 20,
+      "rank": 21,
       "id": 20101,
       "name": "[清く、やわらかな夜] ゼンノロブロイ",
       "score": 24.03,
       "level": 2
     },
     {
-      "rank": 21,
+      "rank": 22,
       "id": 30299,
       "name": "[無辺際ラボラトリィ] アグネスタキオン",
       "score": 23.08,
       "level": 2
     },
     {
-      "rank": 22,
+      "rank": 23,
       "id": 30187,
       "name": "[只、君臨す。] オルフェーヴル",
       "score": 23.04,
       "level": 2
     },
     {
-      "rank": 23,
+      "rank": 24,
       "id": 20097,
       "name": "[温もりの一皿、召し上がれ♪] スーパークリーク",
       "score": 22.82,
       "level": 2
     },
     {
-      "rank": 24,
+      "rank": 25,
       "id": 30274,
       "name": "[決意のフローラ] カレンブーケドール",
       "score": 22.49,
       "level": 3
     },
     {
-      "rank": 25,
+      "rank": 26,
       "id": 30219,
       "name": "[悩み事かい？ポニーちゃん] フジキセキ",
       "score": 22.24,
       "level": 2
     },
     {
-      "rank": 26,
+      "rank": 27,
       "id": 30154,
       "name": "[カモメのように] メジロパーマー",
       "score": 21.46,
       "level": 3
     },
     {
-      "rank": 27,
+      "rank": 28,
       "id": 30233,
       "name": "[雲煙飛動] シンボリルドルフ",
       "score": 21.28,
       "level": 3
     },
     {
-      "rank": 28,
+      "rank": 29,
       "id": 30173,
       "name": "[大地と我らのアンサンブル] サウンズオブアース",
       "score": 20.99,
       "level": 1
     },
     {
-      "rank": 29,
+      "rank": 30,
       "id": 30264,
       "name": "[気まぐれ渡り星] ステイゴールド",
       "score": 19.41,
       "level": 3
     },
     {
-      "rank": 30,
+      "rank": 31,
       "id": 30168,
       "name": "[波をかきわけ夢がゆく] ゴールドシップ",
       "score": 18.98,
       "level": 3
     },
     {
-      "rank": 31,
+      "rank": 32,
       "id": 30191,
       "name": "[ブリッランテな旋律を君と] サウンズオブアース",
       "score": 18.89,
       "level": 0
     },
     {
-      "rank": 32,
+      "rank": 33,
       "id": 30057,
       "name": "[ウマ王伝説・最強になった件] ゴールドシップ",
       "score": 18.77,
       "level": 3
     },
     {
-      "rank": 33,
+      "rank": 34,
       "id": 30163,
       "name": "[鉄火場に咲く菫] ナカヤマフェスタ",
       "score": 18.74,
       "level": 0
     },
     {
-      "rank": 34,
+      "rank": 35,
       "id": 30206,
       "name": "[アルストロメリアの夢] ヴィブロス",
       "score": 18.58,
       "level": 3
     },
     {
-      "rank": 35,
+      "rank": 36,
       "id": 30230,
       "name": "[不屈の遠吠え] メイショウドトウ",
       "score": 18.26,
       "level": 3
     },
     {
-      "rank": 36,
+      "rank": 37,
       "id": 30138,
       "name": "[今は瞳を閉じないで] ナイスネイチャ",
       "score": 17.84,
       "level": 3
     },
     {
-      "rank": 37,
+      "rank": 38,
       "id": 30208,
       "name": "[朝焼け苺の畑にて] ニシノフラワー",
       "score": 17.62,
       "level": 3
     },
     {
-      "rank": 38,
+      "rank": 39,
       "id": 20049,
       "name": "[金色を目指して] ゴールドシチー",
       "score": 17.4,
       "level": 2
     },
     {
-      "rank": 39,
+      "rank": 40,
       "id": 20086,
       "name": "[『しあわせの青いバラ』] ライスシャワー",
       "score": 17.35,
       "level": 2
     },
     {
-      "rank": 40,
+      "rank": 41,
+      "id": 30326,
+      "name": "[silent_night.log] エアシャカール",
+      "score": 17.06,
+      "level": 4
+    },
+    {
+      "rank": 42,
       "id": 20092,
       "name": "[続け故郷へ、けっぱり道！] ホッコータルマエ",
       "score": 17.06,
       "level": 2
     },
     {
-      "rank": 41,
+      "rank": 43,
       "id": 30139,
       "name": "[心、夜風にさらわれて] メジロマックイーン",
       "score": 16.6,
       "level": 1
     },
     {
-      "rank": 42,
+      "rank": 44,
       "id": 30044,
       "name": "[Two Pieces] ナリタブライアン",
       "score": 16.46,
       "level": 3
     },
     {
-      "rank": 43,
+      "rank": 45,
       "id": 30309,
       "name": "[天才的ガチエモSUMMER!!] フサイチパンドラ",
       "score": 16.26,
       "level": 2
     },
     {
-      "rank": 44,
+      "rank": 46,
       "id": 30069,
       "name": "[天嗤う鏑矢] ナリタブライアン",
       "score": 16,
       "level": 1
     },
     {
-      "rank": 45,
+      "rank": 47,
       "id": 30010,
       "name": "[感謝は指先まで込めて] ファインモーション",
       "score": 15.77,
       "level": 0
     },
     {
-      "rank": 46,
+      "rank": 48,
       "id": 20037,
       "name": "[GRMAラーメン♪] ファインモーション",
       "score": 15.72,
       "level": 2
-    },
-    {
-      "rank": 47,
-      "id": 30291,
-      "name": "[Let's Go Together!] ヴィクトワールピサ",
-      "score": 15.55,
-      "level": 2
-    },
-    {
-      "rank": 48,
-      "id": 30157,
-      "name": "[君と見る泡沫] マンハッタンカフェ",
-      "score": 15.51,
-      "level": 1
     }
   ],
   "slug": "chm",

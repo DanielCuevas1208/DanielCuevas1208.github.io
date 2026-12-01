@@ -1,12 +1,88 @@
 {
   "schemaVersion": 1,
-  "pageUrl": "https://xn--gck1f423k.xn--1bvt37a.tools/race/vsevents/chm/factor/runner",
-  "finalUrl": "https://xn--gck1f423k.xn--1bvt37a.tools/race/vsevents/chm/factor/runner",
-  "eventKey": "chm",
+  "pageUrl": "https://xn--gck1f423k.xn--1bvt37a.tools/race/vsevents/chm2/factor/runner",
+  "finalUrl": "https://xn--gck1f423k.xn--1bvt37a.tools/race/vsevents/chm2/factor/runner",
+  "eventKey": "chm2",
   "style": "runner",
-  "fetchedAt": "2026-11-16T21:12:30.116Z",
-  "pageTitle": "【2026/12】チャンピオンズミーティングの因子周回（逃げ） | U-tools（ウマ娘攻略ツール集）",
+  "fetchedAt": "2026-12-01T00:19:16.313Z",
+  "pageTitle": "【2027/01】チャンピオンズミーティングの因子周回（逃げ） | U-tools（ウマ娘攻略ツール集）",
   "cards": [
+    {
+      "id": 30327,
+      "ev": true,
+      "name": "ビリーヴ",
+      "title": "[あたたかな影を並べて]",
+      "color": "4baece",
+      "rarity": 3,
+      "hintLv": 2,
+      "command": 0,
+      "hintSkillIds": [
+        200342,
+        200992,
+        200652,
+        200962,
+        202792,
+        202802,
+        203012,
+        203922
+      ],
+      "randomSkillInfos": [],
+      "sequenceSkillInfos": []
+    },
+    {
+      "id": 30326,
+      "ev": false,
+      "name": "エアシャカール",
+      "title": "[silent_night.log]",
+      "color": "2459B4",
+      "rarity": 3,
+      "hintLv": 4,
+      "command": 0,
+      "hintSkillIds": [
+        201172,
+        201692,
+        201182,
+        202422,
+        202592,
+        202562,
+        203362,
+        203562,
+        204112,
+        204132,
+        204293,
+        204432,
+        204782
+      ],
+      "randomSkillInfos": [],
+      "sequenceSkillInfos": []
+    },
+    {
+      "id": 30325,
+      "ev": false,
+      "name": "ダンツフレーム",
+      "title": "[繋がる笑顔、ノエルの記憶]",
+      "color": "e97d97",
+      "rarity": 3,
+      "hintLv": 4,
+      "command": 3,
+      "hintSkillIds": [
+        201312,
+        201322,
+        203032,
+        203232,
+        203222,
+        203422,
+        203472,
+        204162,
+        204082,
+        204362,
+        204822,
+        204412,
+        204692
+      ],
+      "randomSkillInfos": [],
+      "sequenceSkillInfos": []
+    },
     {
       "id": 30324,
       "ev": false,
@@ -51442,6 +51518,16 @@
       "iconId": 20011,
       "skillPt": 140
     },
+    "204781": {
+      "name": "最適解",
+      "iconId": 20012,
+      "skillPt": 170
+    },
+    "204782": {
+      "name": "勝利の糸口",
+      "iconId": 20011,
+      "skillPt": 170
+    },
     "204792": {
       "name": "遊び心",
       "iconId": 10011,
@@ -51467,6 +51553,16 @@
       "iconId": 20011,
       "skillPt": 160
     },
+    "204821": {
+      "name": "好循環",
+      "iconId": 20012,
+      "skillPt": 180
+    },
+    "204822": {
+      "name": "軌道に乗って",
+      "iconId": 20011,
+      "skillPt": 180
+    },
     "204892": {
       "name": "直情",
       "iconId": 20011,
@@ -51481,6 +51577,31 @@
       "name": "静寂を裂いて",
       "iconId": 20011,
       "skillPt": 190
+    },
+    "204921": {
+      "name": "面壁九年",
+      "iconId": 20012,
+      "skillPt": 180
+    },
+    "204922": {
+      "name": "誠実な一歩",
+      "iconId": 20011,
+      "skillPt": 180
+    },
+    "204941": {
+      "name": "閃脚気鋭・急",
+      "iconId": 20042,
+      "skillPt": 150
+    },
+    "204942": {
+      "name": "閃脚気鋭・破",
+      "iconId": 20041,
+      "skillPt": 110
+    },
+    "204943": {
+      "name": "閃脚気鋭・序",
+      "iconId": 20041,
+      "skillPt": 100
     },
     "210011": {
       "name": "アオハル燃焼・速",
@@ -51735,911 +51856,988 @@
   },
   "courseEffectSet": {
     "base": {
-      "effect": 0.31553877500000005,
+      "effect": 0.29788422500000006,
       "point": 170
     },
     "effects": {
-      "200011": {
+      "200021": {
         "point": 200,
-        "effect": 0.647,
-        "baseId": 200012
+        "effect": 0.716,
+        "baseId": 200022
       },
-      "200012": {
+      "200022": {
         "point": 90,
-        "effect": 0.433
+        "effect": 0.479
       },
-      "200014": {
+      "200024": {
         "point": 330,
-        "effect": 0.889,
-        "baseId": 200012
+        "effect": 0.869,
+        "baseId": 200022
       },
-      "200151": {
+      "200161": {
         "point": 200,
-        "effect": 0.24,
-        "baseId": 200152
+        "effect": 0.15,
+        "baseId": 200162
       },
-      "200152": {
+      "200162": {
         "point": 90,
-        "effect": 0.162
+        "effect": 0.101
       },
-      "200154": {
+      "200164": {
         "point": 330,
-        "effect": 0.889,
-        "baseId": 200152
+        "effect": 0.869,
+        "baseId": 200162
       },
-      "200201": {
+      "200171": {
         "point": 200,
-        "effect": 0.647,
-        "baseId": 200202
+        "effect": 0.716,
+        "baseId": 200172
       },
-      "200202": {
+      "200172": {
         "point": 90,
-        "effect": 0.433
+        "effect": 0.479
       },
-      "200204": {
+      "200174": {
         "point": 330,
-        "effect": 0.889,
-        "baseId": 200202
+        "effect": 0.869,
+        "baseId": 200172
       },
-      "200211": {
+      "200221": {
         "point": 200,
-        "effect": 0.097,
-        "baseId": 200212
+        "effect": 0.101,
+        "baseId": 200222
       },
-      "200212": {
+      "200222": {
         "point": 90,
-        "effect": 0.065
+        "effect": 0.067
       },
       "200261": {
         "point": 200,
-        "effect": 0.408,
+        "effect": 0.451,
         "baseId": 200262
       },
       "200262": {
         "point": 90,
-        "effect": 0.273
+        "effect": 0.302
       },
       "200271": {
         "point": 200,
-        "effect": 0.86,
+        "effect": 0.95,
         "baseId": 200272
       },
       "200272": {
         "point": 90,
-        "effect": 0.647
+        "effect": 0.716
       },
       "200281": {
         "point": 200,
-        "effect": 0.24,
+        "effect": 0.15,
         "baseId": 200282
       },
       "200282": {
         "point": 90,
-        "effect": 0.162
+        "effect": 0.101
       },
       "200291": {
         "point": 200,
-        "effect": 0.097,
+        "effect": 0.101,
         "baseId": 200292
       },
       "200292": {
         "point": 90,
-        "effect": 0.065
+        "effect": 0.067
       },
       "200301": {
         "point": 200,
-        "effect": 0.647,
+        "effect": 0.716,
         "baseId": 200302
       },
       "200302": {
         "point": 90,
-        "effect": 0.433
+        "effect": 0.479
       },
       "200331": {
         "point": 360,
-        "effect": 0.927,
+        "effect": 0.912,
         "baseId": 200332
       },
       "200332": {
         "point": 180,
-        "effect": 0.404
+        "effect": 0.399
       },
       "200341": {
         "point": 360,
-        "effect": 0.054,
+        "effect": 0.258,
         "baseId": 200342
       },
       "200342": {
         "point": 180,
-        "effect": 0.033
+        "effect": 0.152
       },
       "200361": {
         "point": 340,
-        "effect": 1.129,
+        "effect": 1.059,
         "baseId": 200362
       },
       "200362": {
         "point": 170,
-        "effect": 0.496
+        "effect": 0.462
       },
       "200371": {
         "point": 340,
-        "effect": 0.882,
+        "effect": 0.512,
         "baseId": 200372
       },
       "200372": {
         "point": 170,
-        "effect": 0.228
+        "effect": 0.024
       },
       "200461": {
         "point": 340,
-        "effect": 0.775,
+        "effect": 0.738,
         "baseId": 200462
       },
       "200462": {
         "point": 170,
-        "effect": 0.341
+        "effect": 0.322
       },
       "200491": {
         "point": 300,
-        "effect": 0.57,
+        "effect": 0.267,
         "baseId": 200492
       },
       "200492": {
         "point": 150,
-        "effect": 0.356
+        "effect": 0.164
       },
       "200511": {
         "point": 340,
-        "effect": 0.819,
+        "effect": 0.764,
         "baseId": 200512
       },
       "200512": {
         "point": 170,
-        "effect": 0.356
+        "effect": 0.338
       },
       "200531": {
         "point": 240,
-        "effect": 0.792,
+        "effect": 1.012,
         "baseId": 200532
       },
       "200532": {
         "point": 120,
-        "effect": 0.475
+        "effect": 0.581
       },
       "200541": {
         "point": 360,
-        "effect": 1.355,
+        "effect": 1.266,
         "baseId": 200542
       },
       "200542": {
         "point": 180,
-        "effect": 0.59
+        "effect": 0.551
       },
-      "200751": {
-        "point": 320,
-        "effect": 1.026,
-        "baseId": 200752
-      },
-      "200752": {
-        "point": 160,
-        "effect": 0.446
-      },
-      "200761": {
-        "point": 320,
-        "effect": 0.62,
-        "baseId": 200762
-      },
-      "201171": {
-        "point": 210,
-        "effect": 0.816,
-        "baseId": 201172
-      },
-      "201172": {
-        "point": 100,
-        "effect": 0.496
-      },
-      "201173": {
+      "200551": {
         "point": 360,
-        "effect": 1.129,
-        "baseId": 201172
+        "effect": 0.174,
+        "baseId": 200552
       },
-      "201181": {
+      "200552": {
+        "point": 180,
+        "effect": 0.107
+      },
+      "200721": {
+        "point": 320,
+        "effect": 1.017,
+        "baseId": 200722
+      },
+      "200722": {
+        "point": 160,
+        "effect": 0.445
+      },
+      "200731": {
+        "point": 320,
+        "effect": 0.822,
+        "baseId": 200732
+      },
+      "200732": {
+        "point": 160,
+        "effect": 0.358
+      },
+      "201101": {
         "point": 210,
-        "effect": 0.846,
-        "baseId": 201182
+        "effect": 0.763,
+        "baseId": 201102
       },
-      "201182": {
+      "201102": {
         "point": 100,
-        "effect": 0.511
+        "effect": 0.462
       },
-      "201183": {
+      "201103": {
         "point": 360,
-        "effect": 1.176,
-        "baseId": 201182
+        "effect": 1.059,
+        "baseId": 201102
       },
-      "201191": {
-        "point": 320,
-        "effect": 1.355,
-        "baseId": 201192
+      "201111": {
+        "point": 210,
+        "effect": 0.827,
+        "baseId": 201112
       },
-      "201192": {
-        "point": 160,
-        "effect": 0.59
+      "201112": {
+        "point": 100,
+        "effect": 0.5
       },
-      "201211": {
-        "point": 320,
-        "effect": 0.952,
-        "baseId": 201212
+      "201113": {
+        "point": 360,
+        "effect": 1.146,
+        "baseId": 201112
       },
-      "201212": {
-        "point": 160,
-        "effect": 0.421
+      "201131": {
+        "point": 280,
+        "effect": 0.194,
+        "baseId": 201132
+      },
+      "201132": {
+        "point": 140,
+        "effect": 0.141
       },
       "201241": {
         "point": 270,
-        "effect": 0.816,
+        "effect": 0.763,
         "baseId": 201242
       },
       "201242": {
         "point": 130,
-        "effect": 0.496
+        "effect": 0.462
       },
       "201243": {
         "point": 420,
-        "effect": 1.129,
+        "effect": 1.059,
         "baseId": 201242
       },
       "201251": {
         "point": 270,
-        "effect": 0.846,
+        "effect": 0.827,
         "baseId": 201252
       },
       "201252": {
         "point": 130,
-        "effect": 0.511
+        "effect": 0.5
       },
       "201253": {
         "point": 420,
-        "effect": 1.176,
+        "effect": 1.146,
         "baseId": 201252
       },
       "201271": {
         "point": 360,
-        "effect": 1.309,
+        "effect": 1.236,
         "baseId": 201272
       },
       "201272": {
         "point": 180,
-        "effect": 0.568
+        "effect": 0.536
       },
       "201292": {
         "point": 180,
-        "effect": 0.237
+        "effect": 0.129
       },
       "201561": {
         "point": 220,
-        "effect": 0.037,
+        "effect": 0.036,
         "baseId": 201562
       },
       "201562": {
         "point": 110,
-        "effect": 0.025
+        "effect": 0.024
+      },
+      "201581": {
+        "point": 160,
+        "effect": 0.157
       },
       "201582": {
         "point": 320,
-        "effect": 0.013,
+        "effect": 0.257,
         "baseId": 201581
       },
       "201591": {
         "point": 160,
-        "effect": 0.561
+        "effect": 0.53
       },
       "201592": {
         "point": 320,
-        "effect": 1.3,
+        "effect": 1.226,
         "baseId": 201591
       },
       "201601": {
         "point": 100,
-        "effect": 0.481
+        "effect": 0.622
       },
       "201602": {
         "point": 280,
-        "effect": 0.792,
+        "effect": 1.021,
         "baseId": 201601
       },
       "201611": {
         "point": 100,
-        "effect": 0.594
+        "effect": 0.553
       },
       "201612": {
         "point": 280,
-        "effect": 1.361,
+        "effect": 1.269,
         "baseId": 201611
       },
       "201631": {
         "point": 70,
-        "effect": 0.433
+        "effect": 0.479
       },
       "201632": {
         "point": 220,
-        "effect": 0.647,
+        "effect": 0.716,
         "baseId": 201631
       },
       "201641": {
         "point": 70,
-        "effect": 0.433
+        "effect": 0.479
       },
       "201651": {
         "point": 160,
-        "effect": 0.412
+        "effect": 0.344
       },
       "201652": {
         "point": 320,
-        "effect": 0.949,
+        "effect": 0.793,
         "baseId": 201651
       },
       "201661": {
         "point": 160,
-        "effect": 0.412
+        "effect": 0.344
       },
       "201662": {
         "point": 320,
-        "effect": 0.949,
+        "effect": 0.793,
         "baseId": 201661
       },
-      "202011": {
+      "201701": {
         "point": 320,
-        "effect": 1.141,
-        "baseId": 202012
+        "effect": 0.988,
+        "baseId": 201702
       },
-      "202012": {
+      "201702": {
         "point": 160,
-        "effect": 0.498
+        "effect": 0.43
       },
       "202031": {
         "point": 240,
-        "effect": 0.785,
+        "effect": 0.743,
         "baseId": 202032
       },
       "202032": {
         "point": 120,
-        "effect": 0.45
+        "effect": 0.426
       },
-      "202061": {
-        "point": 360,
-        "effect": 1.027
+      "202091": {
+        "point": 320,
+        "effect": 0.896,
+        "baseId": 202092
+      },
+      "202092": {
+        "point": 160,
+        "effect": 0.389
       },
       "202171": {
         "point": 340,
-        "effect": 1.053,
+        "effect": 1.026,
         "baseId": 202172
       },
       "202172": {
         "point": 170,
-        "effect": 0.457
+        "effect": 0.445
       },
       "202391": {
         "point": 360,
-        "effect": 1.5,
+        "effect": 1.431,
         "baseId": 202392
       },
       "202392": {
         "point": 180,
-        "effect": 0.849
+        "effect": 0.804
       },
       "202441": {
         "point": 360,
-        "effect": 1.307,
+        "effect": 0.833,
         "baseId": 202442
       },
       "202442": {
         "point": 180,
-        "effect": 0.66
+        "effect": 0.21
       },
       "202461": {
         "point": 360,
-        "effect": 1.041,
+        "effect": 1,
         "baseId": 202462
       },
       "202462": {
         "point": 180,
-        "effect": 0.588
+        "effect": 0.566
+      },
+      "202531": {
+        "point": 360,
+        "effect": 1.017,
+        "baseId": 202532
+      },
+      "202532": {
+        "point": 180,
+        "effect": 0.445
       },
       "202551": {
         "point": 400,
-        "effect": 1.142,
+        "effect": 1.075,
         "baseId": 202552
       },
       "202552": {
         "point": 200,
-        "effect": 0.484
+        "effect": 0.457
       },
-      "202581": {
-        "point": 400,
-        "effect": 0.787,
-        "baseId": 202582
+      "202601": {
+        "point": 320,
+        "effect": 1.065,
+        "baseId": 202602
       },
-      "202582": {
-        "point": 200,
-        "effect": 0.16
+      "202602": {
+        "point": 160,
+        "effect": 0.447
+      },
+      "202651": {
+        "point": 360,
+        "effect": 0.869,
+        "baseId": 202652
+      },
+      "202652": {
+        "point": 180,
+        "effect": 0.292
       },
       "202661": {
         "point": 360,
-        "effect": 1.075,
+        "effect": 1.034,
         "baseId": 202662
       },
       "202662": {
         "point": 180,
-        "effect": 0.455
+        "effect": 0.437
       },
-      "202681": {
-        "point": 400,
-        "effect": 1.09,
-        "baseId": 202682
+      "202691": {
+        "point": 240,
+        "effect": 1.021,
+        "baseId": 202692
       },
-      "202682": {
-        "point": 200,
-        "effect": 0.475
+      "202692": {
+        "point": 120,
+        "effect": 0.622
       },
       "202721": {
         "point": 360,
-        "effect": 1.266,
+        "effect": 1.212,
         "baseId": 202722
       },
       "202722": {
         "point": 180,
-        "effect": 0.255
+        "effect": 0.245
+      },
+      "202741": {
+        "point": 360,
+        "effect": 1.39,
+        "baseId": 202742
+      },
+      "202742": {
+        "point": 180,
+        "effect": 0.595
       },
       "202791": {
         "point": 320,
-        "effect": 0.819,
+        "effect": 0.765,
         "baseId": 202792
       },
       "202792": {
         "point": 160,
-        "effect": 0.359
+        "effect": 0.335
       },
       "202801": {
         "point": 320,
-        "effect": 0.767,
+        "effect": 0.721,
         "baseId": 202802
       },
       "202802": {
         "point": 160,
-        "effect": 0.336
-      },
-      "202811": {
-        "point": 320,
-        "effect": 1.075,
-        "baseId": 202812
-      },
-      "202812": {
-        "point": 160,
-        "effect": 0.455
-      },
-      "202821": {
-        "point": 340,
-        "effect": 2.031,
-        "baseId": 202822
-      },
-      "202822": {
-        "point": 170,
-        "effect": 1.083
+        "effect": 0.316
       },
       "203031": {
         "point": 360,
-        "effect": 1.09,
+        "effect": 1.017,
         "baseId": 203032
       },
       "203032": {
         "point": 180,
-        "effect": 0.475
+        "effect": 0.445
+      },
+      "203051": {
+        "point": 320,
+        "effect": 1.042,
+        "baseId": 203052
+      },
+      "203052": {
+        "point": 160,
+        "effect": 0.458
+      },
+      "203111": {
+        "point": 320,
+        "effect": 0.416,
+        "baseId": 203112
+      },
+      "203112": {
+        "point": 160,
+        "effect": 0.255
+      },
+      "203141": {
+        "point": 400,
+        "effect": 1.206,
+        "baseId": 203142
+      },
+      "203142": {
+        "point": 200,
+        "effect": 0.244
+      },
+      "203171": {
+        "point": 320,
+        "effect": 0.864,
+        "baseId": 203172
+      },
+      "203172": {
+        "point": 160,
+        "effect": 0.375
       },
       "203201": {
         "point": 360,
-        "effect": 1.287,
+        "effect": 1.206,
         "baseId": 203202
       },
       "203202": {
         "point": 180,
-        "effect": 0.261
-      },
-      "203212": {
-        "point": 180,
-        "effect": 0.613
+        "effect": 0.244
       },
       "203241": {
         "point": 400,
-        "effect": 0.468,
+        "effect": 0.443,
         "baseId": 203242
       },
       "203242": {
         "point": 200,
-        "effect": 0.108
-      },
-      "203262": {
-        "point": 160,
-        "effect": 0.8
+        "effect": 0.102
       },
       "203272": {
         "point": 180,
-        "effect": 0.451
+        "effect": 0.425
       },
-      "203301": {
+      "203311": {
         "point": 280,
-        "effect": 0.819,
-        "baseId": 203302
+        "effect": 0.765,
+        "baseId": 203312
       },
-      "203302": {
+      "203312": {
         "point": 140,
-        "effect": 0.359
+        "effect": 0.335
       },
       "203371": {
         "point": 360,
-        "effect": 1.013,
+        "effect": 0.975,
         "baseId": 203372
       },
       "203372": {
         "point": 180,
-        "effect": 0.201
+        "effect": 0.193
+      },
+      "203381": {
+        "point": 360,
+        "effect": 1.037,
+        "baseId": 203382
+      },
+      "203382": {
+        "point": 180,
+        "effect": 0.574
+      },
+      "203391": {
+        "point": 340,
+        "effect": 1.39,
+        "baseId": 203392
+      },
+      "203392": {
+        "point": 170,
+        "effect": 0.595
+      },
+      "203401": {
+        "point": 340,
+        "effect": 0.803,
+        "baseId": 203402
+      },
+      "203402": {
+        "point": 170,
+        "effect": 0.47
+      },
+      "203431": {
+        "point": 340,
+        "effect": 0.966,
+        "baseId": 203432
+      },
+      "203432": {
+        "point": 170,
+        "effect": 0.424
       },
       "203461": {
         "point": 360,
-        "effect": 0.957,
+        "effect": 0.886,
         "baseId": 203462
       },
       "203462": {
         "point": 180,
-        "effect": 0.417
+        "effect": 0.388
       },
       "203471": {
         "point": 360,
-        "effect": 0.868,
+        "effect": 0.831,
         "baseId": 203472
       },
       "203472": {
         "point": 180,
-        "effect": 0.366
+        "effect": 0.35
       },
       "203501": {
         "point": 400,
-        "effect": 1.429,
+        "effect": 1.333,
         "baseId": 203502
       },
       "203502": {
         "point": 200,
-        "effect": 0.604
+        "effect": 0.564
       },
-      "203561": {
-        "point": 340,
-        "effect": 1.031,
-        "baseId": 203562
+      "203631": {
+        "point": 360,
+        "effect": 1.075,
+        "baseId": 203632
       },
-      "203562": {
-        "point": 170,
-        "effect": 0.448
+      "203632": {
+        "point": 180,
+        "effect": 0.457
       },
       "203641": {
         "point": 360,
-        "effect": 1.075,
+        "effect": 1.034,
         "baseId": 203642
       },
       "203642": {
         "point": 180,
-        "effect": 0.455
+        "effect": 0.437
       },
       "203651": {
         "point": 360,
-        "effect": 1.09,
+        "effect": 1.017,
         "baseId": 203652
       },
       "203652": {
         "point": 180,
-        "effect": 0.475
+        "effect": 0.445
       },
       "203661": {
         "point": 360,
-        "effect": 1.287,
+        "effect": 1.206,
         "baseId": 203662
       },
       "203662": {
         "point": 180,
-        "effect": 0.261
+        "effect": 0.244
       },
-      "203731": {
+      "203721": {
+        "point": 360,
+        "effect": 1.075
+      },
+      "203801": {
         "point": 400,
-        "effect": 0.946,
-        "baseId": 203732
+        "effect": 1.325,
+        "baseId": 203802
       },
-      "203732": {
+      "203802": {
         "point": 200,
-        "effect": 0.192
-      },
-      "203772": {
-        "point": 160,
-        "effect": 0.475
+        "effect": 0.271
       },
       "203851": {
         "point": 360,
-        "effect": 1.09,
+        "effect": 1.017,
         "baseId": 203852
       },
       "203852": {
         "point": 180,
-        "effect": 0.475
+        "effect": 0.445
+      },
+      "203861": {
+        "point": 360,
+        "effect": 1.297,
+        "baseId": 203862
+      },
+      "203862": {
+        "point": 180,
+        "effect": 0.547
+      },
+      "204031": {
+        "point": 360,
+        "effect": 1.212,
+        "baseId": 204032
+      },
+      "204032": {
+        "point": 180,
+        "effect": 0.245
+      },
+      "204041": {
+        "point": 240,
+        "effect": 1.049,
+        "baseId": 204042
+      },
+      "204042": {
+        "point": 120,
+        "effect": 0.441
+      },
+      "204051": {
+        "point": 360,
+        "effect": 0.831,
+        "baseId": 204052
+      },
+      "204052": {
+        "point": 180,
+        "effect": 0.351
       },
       "204071": {
         "point": 360,
-        "effect": 1.141,
+        "effect": 1.042,
         "baseId": 204072
       },
       "204072": {
         "point": 180,
-        "effect": 0.498
+        "effect": 0.458
       },
       "204092": {
         "point": 180,
-        "effect": 0.475
+        "effect": 0.445
       },
       "204121": {
         "point": 400,
-        "effect": 1.041,
+        "effect": 1,
         "baseId": 204122
       },
       "204122": {
         "point": 200,
-        "effect": 0.588
+        "effect": 0.566
       },
       "204141": {
         "point": 360,
-        "effect": 0.647,
+        "effect": 0.716,
         "baseId": 204142
       },
       "204181": {
         "point": 360,
-        "effect": 1.067,
+        "effect": 1.007,
         "baseId": 204182
       },
       "204182": {
         "point": 180,
-        "effect": 0.438
+        "effect": 0.413
       },
       "204202": {
         "point": 180,
-        "effect": 0.299
+        "effect": 0.292
+      },
+      "204222": {
+        "point": 180,
+        "effect": 0.455
       },
       "204262": {
         "point": 200,
-        "effect": 0.705
+        "effect": 0.685
+      },
+      "204322": {
+        "point": 180,
+        "effect": 0.734
       },
       "204342": {
         "point": 180,
-        "effect": 0.498
-      },
-      "204381": {
-        "point": 360,
-        "effect": 1.142,
-        "baseId": 204382
-      },
-      "204382": {
-        "point": 180,
-        "effect": 0.484
+        "effect": 0.458
       },
       "204391": {
         "point": 380,
-        "effect": 0.472,
+        "effect": 0.443,
         "baseId": 204392
       },
       "204392": {
         "point": 190,
-        "effect": 0.109
+        "effect": 0.102
       },
       "204453": {
         "point": 140,
-        "effect": 0.192
+        "effect": 0.181
       },
       "204472": {
         "point": 180,
-        "effect": 0.455
-      },
-      "204481": {
-        "point": 340,
-        "effect": 1.355,
-        "baseId": 204482
-      },
-      "204482": {
-        "point": 170,
-        "effect": 0.59
+        "effect": 0.595
       },
       "204492": {
         "point": 120,
-        "effect": 0.398
+        "effect": 0.309
       },
-      "204511": {
+      "204501": {
         "point": 400,
-        "effect": 1.313,
-        "baseId": 204512
+        "effect": 1.179,
+        "baseId": 204502
       },
-      "204512": {
+      "204502": {
         "point": 200,
-        "effect": 0.572
+        "effect": 0.248
+      },
+      "204541": {
+        "point": 340,
+        "effect": 1.266,
+        "baseId": 204542
+      },
+      "204542": {
+        "point": 170,
+        "effect": 0.551
       },
       "204552": {
         "point": 180,
-        "effect": 0.448
+        "effect": 0.424
       },
-      "204622": {
-        "point": 200,
-        "effect": 0.783
-      },
-      "204701": {
-        "point": 400,
-        "effect": 1.324,
-        "baseId": 204702
-      },
-      "204702": {
-        "point": 200,
-        "effect": 0.263
-      },
-      "204741": {
-        "point": 360,
-        "effect": 1.376,
-        "baseId": 204742
-      },
-      "204742": {
-        "point": 180,
-        "effect": 0.581
-      },
-      "204751": {
-        "point": 360,
-        "effect": 1.035,
-        "baseId": 204752
-      },
-      "204752": {
-        "point": 180,
-        "effect": 0.451
-      },
-      "204762": {
-        "point": 180,
-        "effect": 0.464
-      },
-      "204792": {
-        "point": 180,
-        "effect": 0.433
-      },
-      "204811": {
-        "point": 320,
-        "effect": 0.927,
-        "baseId": 204812
-      },
-      "204812": {
-        "point": 160,
-        "effect": 0.404
-      },
-      "204892": {
-        "point": 190,
-        "effect": 0.976
+      "204562": {
+        "point": 120,
+        "effect": 0.479
       },
       "210012": {
         "point": 200,
-        "effect": 0.429
+        "effect": 0.401
       },
       "210032": {
         "point": 200,
-        "effect": 0.245
+        "effect": 0.139
       },
       "210042": {
         "point": 200,
-        "effect": 0.233
+        "effect": 0.167
       },
       "210062": {
         "point": 200,
-        "effect": 0.128
+        "effect": 0.104
       },
       "210072": {
         "point": 200,
-        "effect": 0.26
+        "effect": 0.233
       },
       "210082": {
         "point": 200,
-        "effect": 0.299
+        "effect": 0.281
       },
       "210091": {
         "point": 150,
-        "effect": 0.419
+        "effect": 0.386
       },
       "210101": {
         "point": 150,
-        "effect": 0.583
+        "effect": 0.548
       },
       "210111": {
         "point": 150,
-        "effect": 0.535
+        "effect": 0.507
       },
       "210131": {
         "point": 150,
-        "effect": 0.38
+        "effect": 0.313
       },
       "210262": {
         "point": 200,
-        "effect": 0.368
+        "effect": 0.348
       },
       "210272": {
         "point": 200,
-        "effect": 0.085
+        "effect": 0.121
       },
       "210282": {
         "point": 200,
-        "effect": 0.426
+        "effect": 0.41
       },
       "210292": {
         "point": 200,
-        "effect": 0.356
+        "effect": 0.342
+      },
+      "210301": {
+        "point": 400,
+        "effect": 0.911,
+        "baseId": 210302
+      },
+      "210302": {
+        "point": 200,
+        "effect": 0.335
+      },
+      "210311": {
+        "point": 170,
+        "effect": 0.347
       },
       "210341": {
         "point": 400,
-        "effect": 0.817,
+        "effect": 0.785,
         "baseId": 210342
       },
       "210342": {
         "point": 200,
-        "effect": 0.356
+        "effect": 0.342
       },
       "210351": {
         "point": 400,
-        "effect": 0.977,
+        "effect": 0.908,
         "baseId": 210352
       },
       "210352": {
         "point": 200,
-        "effect": 0.356
+        "effect": 0.338
       },
       "210361": {
         "point": 400,
-        "effect": 0.974,
+        "effect": 0.936,
         "baseId": 210362
       },
       "210362": {
         "point": 200,
-        "effect": 0.356
+        "effect": 0.342
       },
       "210371": {
         "point": 400,
-        "effect": 0.977,
+        "effect": 0.908,
         "baseId": 210372
       },
       "210372": {
         "point": 200,
-        "effect": 0.356
+        "effect": 0.338
       },
       "210381": {
         "point": 400,
-        "effect": 0.977,
+        "effect": 0.908,
         "baseId": 210382
       },
       "210382": {
         "point": 200,
-        "effect": 0.356
+        "effect": 0.338
       },
       "210391": {
         "point": 400,
-        "effect": 0.819,
+        "effect": 0.764,
         "baseId": 210392
       },
       "210392": {
         "point": 200,
-        "effect": 0.356
-      },
-      "210401": {
-        "point": 400,
-        "effect": 0.819,
-        "baseId": 210402
-      },
-      "210402": {
-        "point": 200,
-        "effect": 0.356
+        "effect": 0.338
       }
     }
   }

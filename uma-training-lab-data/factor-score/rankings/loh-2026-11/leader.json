@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "eventKey": "loh-2026-11",
   "style": "leader",
-  "pageUrl": "https://xn--gck1f423k.xn--1bvt37a.tools/race/vsevents/loh/factor/leader",
-  "fetchedAt": "2026-11-10T18:48:35.328Z",
+  "pageUrl": "https://xn--gck1f423k.xn--1bvt37a.tools/race/vsevents/loh2/factor/leader",
+  "fetchedAt": "2026-12-01T00:19:29.154Z",
   "transport": "Jina Reader proxy of live U-tools",
   "pageTitle": "【2026/11】リーグオブヒーローズの因子周回（先行）",
   "deck": [
@@ -80,293 +80,293 @@
     },
     {
       "rank": 8,
+      "id": 30325,
+      "name": "[繋がる笑顔、ノエルの記憶] ダンツフレーム",
+      "score": 46.85,
+      "level": 4
+    },
+    {
+      "rank": 9,
       "id": 30302,
       "name": "[永久の誓い、永久の輝き] サトノダイヤモンド",
       "score": 46.3,
       "level": 4
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": 30319,
       "name": "[晩餐] ナリタブライアン",
       "score": 44.82,
       "level": 2
     },
     {
-      "rank": 10,
+      "rank": 11,
       "id": 30304,
       "name": "[その執念は怒濤が如く] メイショウドトウ",
       "score": 44.19,
       "level": 4
     },
     {
-      "rank": 11,
+      "rank": 12,
       "id": 30123,
       "name": "[GLAD TIDINGS] ナリタブライアン",
       "score": 41.54,
       "level": 2
     },
     {
-      "rank": 12,
+      "rank": 13,
       "id": 30322,
       "name": "[Time of Departure] マヤノトップガン",
       "score": 40.11,
       "level": 4
     },
     {
-      "rank": 13,
+      "rank": 14,
       "id": 30261,
       "name": "[水面のプリンシパル] ウインバリアシオン",
       "score": 38.85,
       "level": 3
     },
     {
-      "rank": 14,
+      "rank": 15,
       "id": 30256,
       "name": "[白き稲妻の如く] タマモクロス",
       "score": 37.41,
       "level": 3
     },
     {
-      "rank": 15,
+      "rank": 16,
       "id": 30172,
       "name": "[かっとばせー！ですわ！？] メジロマックイーン",
       "score": 37.22,
       "level": 3
     },
     {
-      "rank": 16,
+      "rank": 17,
       "id": 20086,
       "name": "[『しあわせの青いバラ』] ライスシャワー",
       "score": 34.87,
       "level": 2
     },
     {
-      "rank": 17,
+      "rank": 18,
       "id": 30283,
       "name": "[ゆかし、きらめきの旅路] ファインモーション",
       "score": 34.76,
       "level": 2
     },
     {
-      "rank": 18,
+      "rank": 19,
       "id": 30299,
       "name": "[無辺際ラボラトリィ] アグネスタキオン",
       "score": 34.15,
       "level": 2
     },
     {
-      "rank": 19,
+      "rank": 20,
       "id": 30057,
       "name": "[ウマ王伝説・最強になった件] ゴールドシップ",
       "score": 33.76,
       "level": 3
     },
     {
-      "rank": 20,
+      "rank": 21,
       "id": 30226,
       "name": "[Cocoon] エアシャカール",
       "score": 32.16,
       "level": 2
     },
     {
-      "rank": 21,
+      "rank": 22,
       "id": 30110,
       "name": "[It's on the house.] マンハッタンカフェ",
       "score": 31.29,
       "level": 1
     },
     {
-      "rank": 22,
+      "rank": 23,
       "id": 20037,
       "name": "[GRMAラーメン♪] ファインモーション",
       "score": 29.84,
       "level": 2
     },
     {
-      "rank": 23,
+      "rank": 24,
       "id": 30154,
       "name": "[カモメのように] メジロパーマー",
       "score": 29.79,
       "level": 3
     },
     {
-      "rank": 24,
+      "rank": 25,
       "id": 30284,
       "name": "[琴線弾きて、風光る] バブルガムフェロー",
       "score": 29.73,
       "level": 2
     },
     {
-      "rank": 25,
+      "rank": 26,
       "id": 30274,
       "name": "[決意のフローラ] カレンブーケドール",
       "score": 28.2,
       "level": 3
     },
     {
-      "rank": 26,
+      "rank": 27,
       "id": 30105,
       "name": "[私たちと夢、掴みましょう！] スペシャルウィーク",
       "score": 28.11,
       "level": 2
     },
     {
-      "rank": 27,
+      "rank": 28,
       "id": 30168,
       "name": "[波をかきわけ夢がゆく] ゴールドシップ",
       "score": 28.1,
       "level": 3
     },
     {
-      "rank": 28,
+      "rank": 29,
       "id": 20101,
       "name": "[清く、やわらかな夜] ゼンノロブロイ",
       "score": 27.86,
       "level": 2
     },
     {
-      "rank": 29,
+      "rank": 30,
       "id": 20097,
       "name": "[温もりの一皿、召し上がれ♪] スーパークリーク",
       "score": 27.62,
       "level": 2
     },
     {
-      "rank": 30,
+      "rank": 31,
       "id": 30206,
       "name": "[アルストロメリアの夢] ヴィブロス",
       "score": 27.6,
       "level": 3
     },
     {
-      "rank": 31,
+      "rank": 32,
       "id": 30010,
       "name": "[感謝は指先まで込めて] ファインモーション",
       "score": 27.3,
       "level": 0
     },
     {
-      "rank": 32,
+      "rank": 33,
       "id": 30187,
       "name": "[只、君臨す。] オルフェーヴル",
       "score": 27.19,
       "level": 2
     },
     {
-      "rank": 33,
+      "rank": 34,
       "id": 30233,
       "name": "[雲煙飛動] シンボリルドルフ",
       "score": 26.94,
       "level": 3
     },
     {
-      "rank": 34,
+      "rank": 35,
       "id": 30004,
       "name": "[不沈艦の進撃] ゴールドシップ",
       "score": 26.84,
       "level": 4
     },
     {
-      "rank": 35,
+      "rank": 36,
       "id": 30219,
       "name": "[悩み事かい？ポニーちゃん] フジキセキ",
       "score": 25.71,
       "level": 2
     },
     {
-      "rank": 36,
+      "rank": 37,
       "id": 30309,
       "name": "[天才的ガチエモSUMMER!!] フサイチパンドラ",
       "score": 25.58,
       "level": 2
     },
     {
-      "rank": 37,
+      "rank": 38,
       "id": 30264,
       "name": "[気まぐれ渡り星] ステイゴールド",
       "score": 25.55,
       "level": 3
     },
     {
-      "rank": 38,
+      "rank": 39,
       "id": 30173,
       "name": "[大地と我らのアンサンブル] サウンズオブアース",
       "score": 25.53,
       "level": 1
     },
     {
-      "rank": 39,
+      "rank": 40,
       "id": 30116,
       "name": "[お日さま天使ちゃん♪] ダイタクヘリオス",
       "score": 25.47,
       "level": 3
     },
     {
-      "rank": 40,
+      "rank": 41,
       "id": 30138,
       "name": "[今は瞳を閉じないで] ナイスネイチャ",
       "score": 25.14,
       "level": 3
     },
     {
-      "rank": 41,
+      "rank": 42,
+      "id": 30326,
+      "name": "[silent_night.log] エアシャカール",
+      "score": 24.88,
+      "level": 4
+    },
+    {
+      "rank": 43,
       "id": 30230,
       "name": "[不屈の遠吠え] メイショウドトウ",
       "score": 24.78,
       "level": 3
     },
     {
-      "rank": 42,
+      "rank": 44,
       "id": 30044,
       "name": "[Two Pieces] ナリタブライアン",
       "score": 24.6,
       "level": 3
     },
     {
-      "rank": 43,
+      "rank": 45,
       "id": 30139,
       "name": "[心、夜風にさらわれて] メジロマックイーン",
       "score": 23.64,
       "level": 1
     },
     {
-      "rank": 44,
+      "rank": 46,
       "id": 30318,
       "name": "[めぐるぐるぐるトレセン日和] ライスシャワー",
       "score": 23.1,
       "level": 2
     },
     {
-      "rank": 45,
+      "rank": 47,
       "id": 30069,
       "name": "[天嗤う鏑矢] ナリタブライアン",
       "score": 23.05,
       "level": 1
     },
     {
-      "rank": 46,
+      "rank": 48,
       "id": 30208,
       "name": "[朝焼け苺の畑にて] ニシノフラワー",
       "score": 22.71,
       "level": 3
-    },
-    {
-      "rank": 47,
-      "id": 20058,
-      "name": "[放課後、君が笑った] シンボリルドルフ",
-      "score": 22.4,
-      "level": 2
-    },
-    {
-      "rank": 48,
-      "id": 30191,
-      "name": "[ブリッランテな旋律を君と] サウンズオブアース",
-      "score": 22.28,
-      "level": 0
     }
   ],
-  "slug": "loh",
+  "slug": "loh2",
   "eventMonth": "2026-11",
   "eventKind": "loh",
   "label": "2026-11 League of Heroes",

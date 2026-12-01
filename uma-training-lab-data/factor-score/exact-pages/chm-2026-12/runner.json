@@ -4,9 +4,85 @@
   "finalUrl": "https://xn--gck1f423k.xn--1bvt37a.tools/race/vsevents/chm/factor/runner",
   "eventKey": "chm-2026-12",
   "style": "runner",
-  "fetchedAt": "2026-11-16T21:12:32.803Z",
+  "fetchedAt": "2026-12-01T00:19:18.687Z",
   "pageTitle": "【2026/12】チャンピオンズミーティングの因子周回（逃げ） | U-tools（ウマ娘攻略ツール集）",
   "cards": [
+    {
+      "id": 30327,
+      "ev": true,
+      "name": "ビリーヴ",
+      "title": "[あたたかな影を並べて]",
+      "color": "4baece",
+      "rarity": 3,
+      "hintLv": 2,
+      "command": 0,
+      "hintSkillIds": [
+        200342,
+        200992,
+        200652,
+        200962,
+        202792,
+        202802,
+        203012,
+        203922
+      ],
+      "randomSkillInfos": [],
+      "sequenceSkillInfos": []
+    },
+    {
+      "id": 30326,
+      "ev": false,
+      "name": "エアシャカール",
+      "title": "[silent_night.log]",
+      "color": "2459B4",
+      "rarity": 3,
+      "hintLv": 4,
+      "command": 0,
+      "hintSkillIds": [
+        201172,
+        201692,
+        201182,
+        202422,
+        202592,
+        202562,
+        203362,
+        203562,
+        204112,
+        204132,
+        204293,
+        204432,
+        204782
+      ],
+      "randomSkillInfos": [],
+      "sequenceSkillInfos": []
+    },
+    {
+      "id": 30325,
+      "ev": false,
+      "name": "ダンツフレーム",
+      "title": "[繋がる笑顔、ノエルの記憶]",
+      "color": "e97d97",
+      "rarity": 3,
+      "hintLv": 4,
+      "command": 3,
+      "hintSkillIds": [
+        201312,
+        201322,
+        203032,
+        203232,
+        203222,
+        203422,
+        203472,
+        204162,
+        204082,
+        204362,
+        204822,
+        204412,
+        204692
+      ],
+      "randomSkillInfos": [],
+      "sequenceSkillInfos": []
+    },
     {
       "id": 30324,
       "ev": false,
@@ -51442,6 +51518,16 @@
       "iconId": 20011,
       "skillPt": 140
     },
+    "204781": {
+      "name": "最適解",
+      "iconId": 20012,
+      "skillPt": 170
+    },
+    "204782": {
+      "name": "勝利の糸口",
+      "iconId": 20011,
+      "skillPt": 170
+    },
     "204792": {
       "name": "遊び心",
       "iconId": 10011,
@@ -51467,6 +51553,16 @@
       "iconId": 20011,
       "skillPt": 160
     },
+    "204821": {
+      "name": "好循環",
+      "iconId": 20012,
+      "skillPt": 180
+    },
+    "204822": {
+      "name": "軌道に乗って",
+      "iconId": 20011,
+      "skillPt": 180
+    },
     "204892": {
       "name": "直情",
       "iconId": 20011,
@@ -51481,6 +51577,31 @@
       "name": "静寂を裂いて",
       "iconId": 20011,
       "skillPt": 190
+    },
+    "204921": {
+      "name": "面壁九年",
+      "iconId": 20012,
+      "skillPt": 180
+    },
+    "204922": {
+      "name": "誠実な一歩",
+      "iconId": 20011,
+      "skillPt": 180
+    },
+    "204941": {
+      "name": "閃脚気鋭・急",
+      "iconId": 20042,
+      "skillPt": 150
+    },
+    "204942": {
+      "name": "閃脚気鋭・破",
+      "iconId": 20041,
+      "skillPt": 110
+    },
+    "204943": {
+      "name": "閃脚気鋭・序",
+      "iconId": 20041,
+      "skillPt": 100
     },
     "210011": {
       "name": "アオハル燃焼・速",

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "eventKey": "loh-2026-11",
   "style": "runner",
-  "pageUrl": "https://xn--gck1f423k.xn--1bvt37a.tools/race/vsevents/loh/factor/runner",
-  "fetchedAt": "2026-11-10T18:48:19.535Z",
+  "pageUrl": "https://xn--gck1f423k.xn--1bvt37a.tools/race/vsevents/loh2/factor/runner",
+  "fetchedAt": "2026-12-01T00:19:26.301Z",
   "transport": "Jina Reader proxy of live U-tools",
   "pageTitle": "【2026/11】リーグオブヒーローズの因子周回（逃げ）",
   "deck": [
@@ -366,7 +366,7 @@
       "level": 4
     }
   ],
-  "slug": "loh",
+  "slug": "loh2",
   "eventMonth": "2026-11",
   "eventKind": "loh",
   "label": "2026-11 League of Heroes",

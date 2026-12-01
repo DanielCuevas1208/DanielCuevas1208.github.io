@@ -37,11 +37,11 @@
         },
         "leader": {
           "path": "exact-pages/chm-2026-12/leader.json",
-          "effects": 238
+          "effects": 240
         },
         "betweener": {
           "path": "exact-pages/chm-2026-12/betweener.json",
-          "effects": 235
+          "effects": 239
         },
         "chaser": {
           "path": "exact-pages/chm-2026-12/chaser.json",
@@ -70,6 +70,30 @@
         "chaser": {
           "path": "exact-pages/chm-2026-09/chaser.json",
           "effects": 206
+        }
+      }
+    },
+    "10606": {
+      "courseId": 10606,
+      "eventKey": "chm-2027-01",
+      "label": "2027-01 Champions Meeting",
+      "month": "2027-01",
+      "styles": {
+        "runner": {
+          "path": "exact-pages/chm-2027-01/runner.json",
+          "effects": 220
+        },
+        "leader": {
+          "path": "exact-pages/chm-2027-01/leader.json",
+          "effects": 265
+        },
+        "betweener": {
+          "path": "exact-pages/chm-2027-01/betweener.json",
+          "effects": 261
+        },
+        "chaser": {
+          "path": "exact-pages/chm-2027-01/chaser.json",
+          "effects": 239
         }
       }
     },
@@ -109,11 +133,11 @@
         },
         "leader": {
           "path": "exact-pages/loh-2026-11/leader.json",
-          "effects": 239
+          "effects": 241
         },
         "betweener": {
           "path": "exact-pages/loh-2026-11/betweener.json",
-          "effects": 238
+          "effects": 242
         },
         "chaser": {
           "path": "exact-pages/loh-2026-11/chaser.json",
