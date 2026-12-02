@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "bootstrap:utools": "node bootstrap-utools.mjs",
+    "simulate:courses": "node simulate-courses.mjs",
     "bridge:global": "node bridge-global.mjs",
     "build:skill-data": "node build-skill-data.mjs",
     "pending": "node pending.mjs",

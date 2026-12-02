@@ -13,6 +13,7 @@ import {
   normalizeEffectFile,
   parseArgs,
   readJson,
+  writeCompactEffectJson,
   writeJson,
 } from './lib.mjs';
 import { isGlobalCourseAvailable } from './course-policy.mjs';
@@ -65,7 +66,8 @@ for (const courseDir of fs.readdirSync(jpRoot, { withFileTypes: true })) {
     const dest = effectFile(root, 'global', courseId, style);
     const existing = fs.existsSync(dest) ? readJson(dest) : null;
     const byId = new Map(rows.map((row) => [Number(row.id), row]));
-    const preservedSources = new Set(['utools-delta-global', 'manual']);
+    const jpIsSimulated = jp?.profile?.courseSource === 'umalator-simulation';
+    const preservedSources = new Set(jpIsSimulated ? ['umalator-simulation', 'manual'] : ['utools-delta-global', 'manual']);
 
     for (const row of existing?.skills || []) {
       if (row.source === 'simulation') {
@@ -84,21 +86,30 @@ for (const courseDir of fs.readdirSync(jpRoot, { withFileTypes: true })) {
         droppedStale += 1;
         continue;
       }
-      byId.set(Number(row.id), row);
+      if (!byId.has(Number(row.id)) || row.source === 'manual' || row.source === 'utools-delta-global') {
+        byId.set(Number(row.id), row);
+      }
     }
 
     const out = normalizeEffectFile({
       server: 'global',
       courseId,
       style,
-      generatedAt: new Date().toISOString(),
-      profile: {
-        evaluator: 'mixed',
-        note: 'Mechanically identical JP rows bridge directly from live U-tools; changed Global mechanics use live-U-tools-anchored JP→Global simulation deltas.',
-      },
+      generatedAt: jpIsSimulated ? (existing?.generatedAt || jp.generatedAt || new Date().toISOString()) : new Date().toISOString(),
+      profile: jpIsSimulated
+        ? {
+            ...(existing?.profile || jp.profile || {}),
+            courseSource: 'umalator-simulation',
+            note: 'Simulated directly with patched kachi-dev Umalator using Global skill mechanics (no live U-tools effect page published for this course yet).',
+          }
+        : {
+            evaluator: 'mixed',
+            note: 'Mechanically identical JP rows bridge directly from live U-tools; changed Global mechanics use live-U-tools-anchored JP→Global simulation deltas.',
+          },
       skills: [...byId.values()],
     });
-    writeJson(dest, out);
+    if (jpIsSimulated) writeCompactEffectJson(dest, out);
+    else writeJson(dest, out);
     written += 1;
     process.stdout.write(`global ${courseId}/${style}: ${out.skills.length}\n`);
   }

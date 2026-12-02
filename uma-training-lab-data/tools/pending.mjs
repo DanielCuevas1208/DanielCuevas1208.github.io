@@ -46,6 +46,7 @@ export async function findGlobalPending({ skillsUrl = DEFAULT_SKILLS_URL, course
       const jpFile = effectFile(root, 'jp', courseId, runStyle);
       if (!fs.existsSync(jpFile)) continue;
       const jp = readJson(jpFile);
+      if (jp?.profile?.courseSource === 'umalator-simulation') continue;
       const globalFile = effectFile(root, 'global', courseId, runStyle);
       const global = fs.existsSync(globalFile) ? readJson(globalFile) : { skills: [] };
       const globalRows = new Map((global.skills || []).map((row) => [Number(row.id), row]));
