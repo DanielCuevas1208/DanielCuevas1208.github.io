@@ -3,14 +3,14 @@
   "server": "jp",
   "courseId": 11303,
   "style": "chaser",
-  "generatedAt": "2026-11-11T18:55:56.506Z",
+  "generatedAt": "2026-12-02T03:14:13.061Z",
   "profile": {
     "evaluator": "U-tools live",
     "sourceUrl": "https://xn--gck1f423k.xn--1bvt37a.tools/race/courses/11303/effects/chaser",
     "importedFrom": "direct-rsc + reader-enrichment",
     "precision": "Live U-tools is authoritative; mirror full precision is retained only when it rounds exactly to the current live displayed value.",
     "mirrorVerifiedExactRows": 148,
-    "liveDisplayOnlyRows": 539
+    "liveDisplayOnlyRows": 541
   },
   "skills": [
     {
@@ -604,6 +604,42 @@
       "mechanicsHash": "fnv1a64:4e695d781f9a63c4",
       "source": "utools-live",
       "sourceUpdatedAt": "2026-09-21T02:51:48.400Z",
+      "referencePrecision": "live-display",
+      "referenceVerifiedAgainstLive": true
+    },
+    {
+      "id": 111111,
+      "expectedEffect": 1.21,
+      "minEffect": null,
+      "averageEffect": null,
+      "medianEffect": null,
+      "maxEffect": null,
+      "activationRate": null,
+      "pointEfficiency": 0.6,
+      "p05Effect": null,
+      "p95Effect": null,
+      "samples": null,
+      "mechanicsHash": "fnv1a64:5a66e81bb69e73ff",
+      "source": "utools-live",
+      "sourceUpdatedAt": "2026-12-02T03:14:13.061Z",
+      "referencePrecision": "live-display",
+      "referenceVerifiedAgainstLive": true
+    },
+    {
+      "id": 911111,
+      "expectedEffect": 1.208887125,
+      "minEffect": null,
+      "averageEffect": null,
+      "medianEffect": null,
+      "maxEffect": null,
+      "activationRate": null,
+      "pointEfficiency": null,
+      "p05Effect": null,
+      "p95Effect": null,
+      "samples": null,
+      "mechanicsHash": "fnv1a64:fde7be53f42b8113",
+      "source": "utools-live",
+      "sourceUpdatedAt": "2026-12-02T03:14:13.061Z",
       "referencePrecision": "live-display",
       "referenceVerifiedAgainstLive": true
     },

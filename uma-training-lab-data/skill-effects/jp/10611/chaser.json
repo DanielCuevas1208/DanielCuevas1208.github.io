@@ -3,14 +3,14 @@
   "server": "jp",
   "courseId": 10611,
   "style": "chaser",
-  "generatedAt": "2026-11-11T18:51:16.798Z",
+  "generatedAt": "2026-12-02T03:02:43.981Z",
   "profile": {
     "evaluator": "U-tools live",
     "sourceUrl": "https://xn--gck1f423k.xn--1bvt37a.tools/race/courses/10611/effects/chaser",
     "importedFrom": "direct-rsc + reader-enrichment",
     "precision": "Live U-tools is authoritative; mirror full precision is retained only when it rounds exactly to the current live displayed value.",
     "mirrorVerifiedExactRows": 125,
-    "liveDisplayOnlyRows": 422
+    "liveDisplayOnlyRows": 424
   },
   "skills": [
     {
@@ -8816,6 +8816,24 @@
       "referenceVerifiedAgainstLive": true
     },
     {
+      "id": 111111,
+      "expectedEffect": 0.1,
+      "minEffect": null,
+      "averageEffect": null,
+      "medianEffect": null,
+      "maxEffect": null,
+      "activationRate": null,
+      "pointEfficiency": 0.05,
+      "p05Effect": null,
+      "p95Effect": null,
+      "samples": null,
+      "mechanicsHash": "fnv1a64:5a66e81bb69e73ff",
+      "source": "utools-live",
+      "sourceUpdatedAt": "2026-12-02T03:02:43.981Z",
+      "referencePrecision": "live-display",
+      "referenceVerifiedAgainstLive": true
+    },
+    {
       "id": 120611,
       "expectedEffect": 0.1,
       "minEffect": null,
@@ -8866,6 +8884,24 @@
       "mechanicsHash": "fnv1a64:8bab0e8e7d64fb41",
       "source": "utools-live",
       "sourceUpdatedAt": "2026-09-21T02:47:48.662Z",
+      "referencePrecision": "live-display",
+      "referenceVerifiedAgainstLive": true
+    },
+    {
+      "id": 911111,
+      "expectedEffect": 0.09618705,
+      "minEffect": null,
+      "averageEffect": null,
+      "medianEffect": null,
+      "maxEffect": null,
+      "activationRate": null,
+      "pointEfficiency": null,
+      "p05Effect": null,
+      "p95Effect": null,
+      "samples": null,
+      "mechanicsHash": "fnv1a64:fde7be53f42b8113",
+      "source": "utools-live",
+      "sourceUpdatedAt": "2026-12-02T03:02:43.981Z",
       "referencePrecision": "live-display",
       "referenceVerifiedAgainstLive": true
     },

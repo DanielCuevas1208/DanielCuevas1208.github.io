@@ -3,7 +3,7 @@
   "server": "jp",
   "courseId": 11303,
   "style": "runner",
-  "generatedAt": "2026-11-11T18:55:49.821Z",
+  "generatedAt": "2026-12-02T03:11:50.610Z",
   "profile": {
     "evaluator": "U-tools live",
     "sourceUrl": "https://xn--gck1f423k.xn--1bvt37a.tools/race/courses/11303/effects/runner",
@@ -3427,9 +3427,9 @@
       "p05Effect": null,
       "p95Effect": null,
       "samples": null,
-      "mechanicsHash": "fnv1a64:d3d9a84959b84cf3",
+      "mechanicsHash": "fnv1a64:c5adf0727d68da1e",
       "source": "utools-live",
-      "sourceUpdatedAt": "2026-09-21T02:51:39.468Z",
+      "sourceUpdatedAt": "2026-12-02T03:11:50.610Z",
       "referencePrecision": "live-display",
       "referenceVerifiedAgainstLive": true
     },
@@ -3661,9 +3661,9 @@
       "p05Effect": null,
       "p95Effect": null,
       "samples": null,
-      "mechanicsHash": "fnv1a64:dc615cab8558752e",
+      "mechanicsHash": "fnv1a64:ed9aa45b6e4f47fd",
       "source": "utools-live",
-      "sourceUpdatedAt": "2026-09-21T02:51:39.468Z",
+      "sourceUpdatedAt": "2026-12-02T03:11:50.610Z",
       "referencePrecision": "live-display",
       "referenceVerifiedAgainstLive": true
     },

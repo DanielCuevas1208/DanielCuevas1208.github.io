@@ -3,14 +3,14 @@
   "server": "jp",
   "courseId": 10811,
   "style": "betweener",
-  "generatedAt": "2026-11-18T19:31:08.661Z",
+  "generatedAt": "2026-12-02T03:05:53.116Z",
   "profile": {
     "evaluator": "U-tools live",
     "sourceUrl": "https://xn--gck1f423k.xn--1bvt37a.tools/race/courses/10811/effects/betweener",
     "importedFrom": "direct-rsc + reader-enrichment",
     "precision": "Live U-tools is authoritative; mirror full precision is retained only when it rounds exactly to the current live displayed value.",
     "mirrorVerifiedExactRows": 113,
-    "liveDisplayOnlyRows": 528
+    "liveDisplayOnlyRows": 534
   },
   "skills": [
     {
@@ -644,6 +644,24 @@
       "referenceVerifiedAgainstLive": true
     },
     {
+      "id": 204781,
+      "expectedEffect": 1.6846941750000002,
+      "minEffect": 1.11,
+      "averageEffect": null,
+      "medianEffect": null,
+      "maxEffect": 3.73,
+      "activationRate": null,
+      "pointEfficiency": 0.5,
+      "p05Effect": null,
+      "p95Effect": null,
+      "samples": null,
+      "mechanicsHash": "fnv1a64:2bb132c54039af4a",
+      "source": "utools-live",
+      "sourceUpdatedAt": "2026-12-02T03:05:53.116Z",
+      "referencePrecision": "live-display",
+      "referenceVerifiedAgainstLive": true
+    },
+    {
       "id": 413021,
       "expectedEffect": 1.6573724500000002,
       "minEffect": 1.36,
@@ -1054,6 +1072,24 @@
       "mechanicsHash": "fnv1a64:570315ea50db9ebe",
       "source": "utools-live",
       "sourceUpdatedAt": "2026-09-21T02:49:21.413Z",
+      "referencePrecision": "live-display",
+      "referenceVerifiedAgainstLive": true
+    },
+    {
+      "id": 204921,
+      "expectedEffect": 1.4491531,
+      "minEffect": 0.06,
+      "averageEffect": null,
+      "medianEffect": null,
+      "maxEffect": 3.72,
+      "activationRate": null,
+      "pointEfficiency": 0.4,
+      "p05Effect": null,
+      "p95Effect": null,
+      "samples": null,
+      "mechanicsHash": "fnv1a64:256a6efb59bcf828",
+      "source": "utools-live",
+      "sourceUpdatedAt": "2026-12-02T03:05:53.116Z",
       "referencePrecision": "live-display",
       "referenceVerifiedAgainstLive": true
     },
@@ -3920,6 +3956,24 @@
       "referenceVerifiedAgainstLive": true
     },
     {
+      "id": 204782,
+      "expectedEffect": 0.732460325,
+      "minEffect": 0.54,
+      "averageEffect": null,
+      "medianEffect": null,
+      "maxEffect": 1.63,
+      "activationRate": null,
+      "pointEfficiency": 0.43,
+      "p05Effect": null,
+      "p95Effect": null,
+      "samples": null,
+      "mechanicsHash": "fnv1a64:222ff0dd75b9968d",
+      "source": "utools-live",
+      "sourceUpdatedAt": "2026-12-02T03:05:53.116Z",
+      "referencePrecision": "live-display",
+      "referenceVerifiedAgainstLive": true
+    },
+    {
       "id": 100341,
       "expectedEffect": 0.73,
       "minEffect": 0.02,
@@ -5321,6 +5375,24 @@
       "source": "utools-live",
       "sourceUpdatedAt": "2026-09-21T02:49:21.413Z",
       "referencePrecision": "mirror-full-precision-live-display-verified",
+      "referenceVerifiedAgainstLive": true
+    },
+    {
+      "id": 204922,
+      "expectedEffect": 0.6161212250000001,
+      "minEffect": 0.02,
+      "averageEffect": null,
+      "medianEffect": null,
+      "maxEffect": 1.62,
+      "activationRate": null,
+      "pointEfficiency": 0.34,
+      "p05Effect": null,
+      "p95Effect": null,
+      "samples": null,
+      "mechanicsHash": "fnv1a64:b73b7dc66a06feef",
+      "source": "utools-live",
+      "sourceUpdatedAt": "2026-12-02T03:05:53.116Z",
+      "referencePrecision": "live-display",
       "referenceVerifiedAgainstLive": true
     },
     {
@@ -10472,6 +10544,24 @@
       "referenceVerifiedAgainstLive": true
     },
     {
+      "id": 911111,
+      "expectedEffect": 0.191322375,
+      "minEffect": null,
+      "averageEffect": null,
+      "medianEffect": null,
+      "maxEffect": null,
+      "activationRate": null,
+      "pointEfficiency": null,
+      "p05Effect": null,
+      "p95Effect": null,
+      "samples": null,
+      "mechanicsHash": "fnv1a64:fde7be53f42b8113",
+      "source": "utools-live",
+      "sourceUpdatedAt": "2026-12-02T03:05:53.116Z",
+      "referencePrecision": "live-display",
+      "referenceVerifiedAgainstLive": true
+    },
+    {
       "id": 100631,
       "expectedEffect": 0.19,
       "minEffect": null,
@@ -10486,6 +10576,24 @@
       "mechanicsHash": "fnv1a64:d42f3e0a09b99c14",
       "source": "utools-live",
       "sourceUpdatedAt": "2026-09-21T02:49:21.413Z",
+      "referencePrecision": "live-display",
+      "referenceVerifiedAgainstLive": true
+    },
+    {
+      "id": 111111,
+      "expectedEffect": 0.19,
+      "minEffect": null,
+      "averageEffect": null,
+      "medianEffect": null,
+      "maxEffect": null,
+      "activationRate": null,
+      "pointEfficiency": 0.1,
+      "p05Effect": null,
+      "p95Effect": null,
+      "samples": null,
+      "mechanicsHash": "fnv1a64:5a66e81bb69e73ff",
+      "source": "utools-live",
+      "sourceUpdatedAt": "2026-12-02T03:05:53.116Z",
       "referencePrecision": "live-display",
       "referenceVerifiedAgainstLive": true
     },
