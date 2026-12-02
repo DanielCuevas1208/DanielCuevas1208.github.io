@@ -6,6 +6,7 @@ on:
     paths:
       - ".github/workflows/refresh-uma-skill-effects.yml"
       - ".github/scripts/patch-umalator.mjs"
+      - ".github/scripts/umalator-batch-course.ts"
       - ".github/scripts/umalator-current-gain.ts"
       - ".github/scripts/umalator-gain-compat.ts"
       - "uma-training-lab-data/tools/**"
@@ -13,6 +14,17 @@ on:
       - "!uma-training-lab-data/tools/utools-factor-live.mjs"
       - "!uma-training-lab-data/tools/bootstrap-utools-factor-rankings.mjs"
   workflow_dispatch:
+    inputs:
+      simulate_courses:
+        description: "Optional courses to simulate via Umalator: comma-separated IDs, 'missing-races', or 'all-missing-kachi'"
+        required: false
+        default: ""
+        type: string
+      simulate_samples:
+        description: "Monte Carlo samples per random skill for simulated courses"
+        required: false
+        default: "200"
+        type: string
   schedule:
     - cron: "23 11 * * *"
 
@@ -87,7 +99,7 @@ jobs:
         with:
           node-version: 22
 
-      - name: Find Global values that need correction
+      - name: Find Global values and simulated courses that need evaluation
         id: pending
         working-directory: uma-training-lab-data/tools
         shell: bash
@@ -96,40 +108,76 @@ jobs:
           cat pending.json
           count=$(node -e "const fs=require('fs'); const x=JSON.parse(fs.readFileSync('pending.json','utf8')); process.stdout.write(String(x.count||0));")
           echo "count=$count" >> "$GITHUB_OUTPUT"
+          node simulate-courses.mjs --check-refresh > sim-pending.json
+          cat sim-pending.json
+          sim_stale=$(node -e "const fs=require('fs'); const x=JSON.parse(fs.readFileSync('sim-pending.json','utf8')); process.stdout.write(String(x.count||0));")
+          echo "sim_stale=$sim_stale" >> "$GITHUB_OUTPUT"
+          sim_req="${{ github.event.inputs.simulate_courses }}"
+          if [ "$count" != "0" ] || [ "$sim_stale" != "0" ] || [ -n "$sim_req" ]; then
+            echo "needs_umalator=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "needs_umalator=false" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Clone modern Umalator evaluator
-        if: steps.pending.outputs.count != '0'
+        if: steps.pending.outputs.needs_umalator == 'true'
         run: git clone --depth 1 https://github.com/kachi-dev/uma-tools.git .cache/uma-tools
 
       - name: Install evaluator dependencies
-        if: steps.pending.outputs.count != '0'
+        if: steps.pending.outputs.needs_umalator == 'true'
         working-directory: .cache/uma-tools/uma-skill-tools
         run: npm ci
 
       - name: Patch upstream evaluator compatibility
-        if: steps.pending.outputs.count != '0'
+        if: steps.pending.outputs.needs_umalator == 'true'
         working-directory: .cache/uma-tools/uma-skill-tools
         run: node "$GITHUB_WORKSPACE/.github/scripts/patch-umalator.mjs" RaceSolverBuilder.ts
 
       - name: Install current condition-aware evaluator adapter
-        if: steps.pending.outputs.count != '0'
+        if: steps.pending.outputs.needs_umalator == 'true'
         run: |
           cp .github/scripts/umalator-current-gain.ts .cache/uma-tools/uma-skill-tools/.training-lab-current-gain.ts
+          cp .github/scripts/umalator-batch-course.ts .cache/uma-tools/uma-skill-tools/.training-lab-batch-course.ts
           cp .github/scripts/umalator-gain-compat.ts .cache/uma-tools/uma-skill-tools/tools/gain.ts
 
       - name: Verify shared lottery and popularity conditions
-        if: steps.pending.outputs.count != '0'
+        if: steps.pending.outputs.needs_umalator == 'true'
         working-directory: .cache/uma-tools/uma-skill-tools
         run: |
           cp "$GITHUB_WORKSPACE/.github/scripts/umalator-condition-regression.ts" .training-lab-condition-regression.ts
           npx ts-node --transpile-only .training-lab-condition-regression.ts
 
       - name: Build current JP and Global skill definitions
-        if: steps.pending.outputs.count != '0'
+        if: steps.pending.outputs.needs_umalator == 'true'
         working-directory: uma-training-lab-data/tools
         run: |
           node build-skill-data.mjs --server jp --out "$GITHUB_WORKSPACE/.cache/skill_data.jp.json"
           node build-skill-data.mjs --server global --out "$GITHUB_WORKSPACE/.cache/skill_data.global.json"
+
+      - name: Simulate requested or stale non-U-tools courses
+        if: steps.pending.outputs.sim_stale != '0' || github.event.inputs.simulate_courses != ''
+        working-directory: uma-training-lab-data/tools
+        shell: bash
+        run: |
+          ARGS=(
+            --tools-dir "$GITHUB_WORKSPACE/.cache/uma-tools/uma-skill-tools"
+            --jp-data "$GITHUB_WORKSPACE/.cache/skill_data.jp.json"
+            --global-data "$GITHUB_WORKSPACE/.cache/skill_data.global.json"
+            --samples "${{ github.event.inputs.simulate_samples || '200' }}"
+            --jobs 2
+          )
+          if [ "${{ steps.pending.outputs.sim_stale }}" != "0" ]; then
+            ARGS+=(--refresh-simulated)
+          fi
+          REQ="${{ github.event.inputs.simulate_courses }}"
+          if [ "$REQ" = "missing-races" ]; then
+            ARGS+=(--missing-races)
+          elif [ "$REQ" = "all-missing-kachi" ]; then
+            ARGS+=(--all-missing-kachi)
+          elif [ -n "$REQ" ]; then
+            ARGS+=(--courses "$REQ")
+          fi
+          node simulate-courses.mjs "${ARGS[@]}"
 
       - name: Correct Global-specific skill versions
         if: steps.pending.outputs.count != '0'

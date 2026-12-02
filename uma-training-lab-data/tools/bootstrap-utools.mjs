@@ -15,7 +15,37 @@ import {
   readJson,
   writeJson,
 } from './lib.mjs';
-import { fetchUtoolsExpectedEffects } from './utools-live.mjs';
+import { fetchUtoolsExpectedEffects, UTOOLS_SITE_BASE } from './utools-live.mjs';
+
+const UTOOLS_SITEMAP_URL = `${UTOOLS_SITE_BASE}/sitemap-0.xml`;
+
+function isSimulatedEffectFile(data) {
+  if (!data || typeof data !== 'object') return false;
+  if (data.profile?.courseSource === 'umalator-simulation') return true;
+  const rows = Array.isArray(data.skills) ? data.skills : [];
+  return rows.length > 0 && rows.every((row) => row?.source === 'umalator-simulation');
+}
+
+async function discoverUtoolsSitemapCourses() {
+  try {
+    const response = await fetch(UTOOLS_SITEMAP_URL, {
+      headers: {
+        accept: 'application/xml,text/xml',
+        'user-agent': 'Mozilla/5.0 (compatible; UmaTrainingLab/1.0; +https://github.com/DanielCuevas1208/DanielCuevas1208.github.io)',
+      },
+    });
+    if (!response.ok) return [];
+    const xml = await response.text();
+    const ids = new Set();
+    for (const match of xml.matchAll(/\/race\/courses\/(\d+)\/effects\//g)) {
+      const id = Number(match[1]);
+      if (Number.isInteger(id) && id > 0) ids.add(id);
+    }
+    return [...ids];
+  } catch {
+    return [];
+  }
+}
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, '..', 'skill-effects');
@@ -53,13 +83,19 @@ try {
   if (!localCourses.length) throw error;
   process.stderr.write(`WARN course discovery: ${error.message}; using local course set only\n`);
 }
-const discovered = [...localCourses, ...upstreamCourses];
+const sitemapCourses = await discoverUtoolsSitemapCourses();
+if (sitemapCourses.length) {
+  process.stdout.write(`discovered ${sitemapCourses.length} course(s) from live U-tools sitemap\n`);
+}
+const discovered = [...localCourses, ...upstreamCourses, ...sitemapCourses];
 
 const courseIds = [...new Set(discovered)]
   .filter((id) => Number.isInteger(id) && (!onlyCourse || id === onlyCourse))
   .sort((a, b) => a - b);
 const styles = onlyStyle ? [onlyStyle] : STYLES;
 let written = 0;
+let upgradedFromSimulation = 0;
+let retainedSimulated = 0;
 let inheritedRows = 0;
 let fullUniqueRows = 0;
 let reusedExisting = 0;
@@ -75,9 +111,16 @@ for (const courseId of courseIds) {
     try {
       const dest = effectFile(root, 'jp', courseId, style);
       const existing = fs.existsSync(dest) ? readJson(dest) : null;
+      const wasSimulated = isSimulatedEffectFile(existing);
+      // Skip live scraping for simulated courses when U-tools sitemap succeeded
+      // and confirms U-tools still has no /effects/ page for this course.
+      if (wasSimulated && sitemapCourses.length && !sitemapCourses.includes(courseId)) {
+        retainedSimulated += 1;
+        continue;
+      }
       const oldById = new Map((existing?.skills || []).map((row) => [Number(row.id), row]));
       const source = await fetchUtoolsExpectedEffects(courseId, style, nameToIds);
-      let changed = !existing;
+      let changed = !existing || wasSimulated;
       const rows = source.rows
         .map((row) => {
           const skill = skills.get(Number(row.id));
@@ -131,10 +174,17 @@ for (const courseId of courseIds) {
       });
       writeJson(dest, out);
       written += 1;
-      process.stdout.write(`jp ${courseId}/${style}: ${rows.length} live U-tools rows via ${source.transport}${changed ? ' (changed)' : ''}\n`);
+      if (wasSimulated) upgradedFromSimulation += 1;
+      process.stdout.write(`jp ${courseId}/${style}: ${rows.length} live U-tools rows via ${source.transport}${wasSimulated ? ' (upgraded from simulation)' : changed ? ' (changed)' : ''}\n`);
     } catch (error) {
       const dest = effectFile(root, 'jp', courseId, style);
       if (fs.existsSync(dest)) {
+        const existing = readJson(dest);
+        if (isSimulatedEffectFile(existing)) {
+          retainedSimulated += 1;
+          process.stderr.write(`INFO ${courseId}/${style}: U-tools not published yet (${error.message}); retaining Umalator simulation\n`);
+          continue;
+        }
         reusedExisting += 1;
         process.stderr.write(`WARN ${courseId}/${style}: ${error.message}; retaining previously validated file\n`);
         continue;
@@ -145,6 +195,6 @@ for (const courseId of courseIds) {
   }
 }
 
-process.stdout.write(`wrote ${written} JP course/style files from live U-tools; indexed ${fullUniqueRows} full-unique row occurrence(s) and ${inheritedRows} inherited-unique row occurrence(s); reused ${reusedExisting} previous file(s) after transient fetch failures\n`);
+process.stdout.write(`wrote ${written} JP course/style files from live U-tools (${upgradedFromSimulation} upgraded from simulation); retained ${retainedSimulated} simulated file(s); indexed ${fullUniqueRows} full-unique row occurrence(s) and ${inheritedRows} inherited-unique row occurrence(s); reused ${reusedExisting} previous file(s) after transient fetch failures\n`);
 if (failures.length) throw new Error(`Live U-tools refresh failed for ${failures.length} course/style pages with no previous file available; refusing an incomplete database`);
 if (reusedExisting > 8) throw new Error(`Live U-tools refresh had ${reusedExisting} transient page failures; refusing to publish a refresh with too much stale source data`);

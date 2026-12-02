@@ -134,6 +134,16 @@ export function writeJson(file, data) {
   fs.writeFileSync(file, `${JSON.stringify(data, null, 2)}\n`, 'utf8');
 }
 
+export function writeCompactEffectJson(file, data) {
+  ensureDir(path.dirname(file));
+  const { skills = [], ...header } = data;
+  const headerJson = JSON.stringify(header, null, 2);
+  const body = headerJson.slice(0, -1);
+  const skillLines = skills.map((row) => `    ${JSON.stringify(row)}`).join(',\n');
+  const out = `${body.trimEnd()},\n  "skills": [\n${skillLines}\n  ]\n}\n`;
+  fs.writeFileSync(file, out, 'utf8');
+}
+
 export function parseArgs(argv) {
   const out = { _: [] };
   for (let i = 0; i < argv.length; i++) {
