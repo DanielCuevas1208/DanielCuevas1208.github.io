@@ -3,10 +3,16 @@
   "server": "global",
   "courseId": 11103,
   "style": "betweener",
-  "generatedAt": "2026-12-03T14:02:24.535Z",
+  "generatedAt": "2026-12-03T14:17:20.049Z",
   "profile": {
-    "evaluator": "mixed",
-    "note": "Mechanically identical JP rows bridge directly from live U-tools; changed Global mechanics use live-U-tools-anchored JP→Global simulation deltas."
+    "evaluator": "kachi-dev/uma-tools/uma-skill-tools",
+    "globalDifferenceMethod": "live U-tools JP anchor + calibrated condition-aware modern-Umalator JP→Global response",
+    "rangeMethod": "Calibrated mean with shifted Global Umalator distribution; ratio-fallback rows use multiplicatively scaled Global distributions; P05-P95 is the preferred typical range",
+    "evaluatorRevision": "4401e25987d9c78707f2d3f8a9dcd02c1c56529c",
+    "methodVersion": 6,
+    "samples": 2000,
+    "calibration": "0.90× delta for ordinary simple skills; 0.60× delta for unique simple skills; 1.00× delta for context-dependent skills; positive simulator pairs use a ratio fallback if additive anchoring would cross below zero",
+    "calibrationVersion": 2
   },
   "skills": [
     {
@@ -256,6 +262,57 @@
       "sourceUpdatedAt": "2026-09-21T02:51:10.517Z",
       "referencePrecision": "live-display",
       "referenceVerifiedAgainstLive": true
+    },
+    {
+      "id": 202521,
+      "expectedEffect": 1.25513435,
+      "minEffect": 1.24813435,
+      "p05Effect": 1.24813435,
+      "p25Effect": 1.24813435,
+      "medianEffect": 1.24813435,
+      "p75Effect": 1.24813435,
+      "p95Effect": 1.28287335,
+      "maxEffect": 1.31774735,
+      "stddevEffect": 0.016825,
+      "samples": 2000,
+      "seed": 81201438,
+      "mechanicsHash": "fnv1a64:46900400d23a3b63",
+      "source": "utools-delta-global",
+      "methodVersion": 6,
+      "conditionPolicyVersion": 1,
+      "rangeMethod": "Global Umalator distribution shifted to the calibrated live-U-tools-anchored Global mean; P05-P95 is the preferred typical range",
+      "referenceExpectedEffect": 1.25513435,
+      "referenceSourceUpdatedAt": "2026-09-21T02:51:10.517Z",
+      "simulatedJpEffect": 0.849333,
+      "simulatedGlobalEffect": 0.849333,
+      "simulatedDelta": 0,
+      "simulatedRatio": 1,
+      "jpEnvironment": {
+        "season": "spring",
+        "weather": "sunny",
+        "ground": "good",
+        "time": "midday",
+        "grade": "g1"
+      },
+      "globalEnvironment": {
+        "season": "spring",
+        "weather": "sunny",
+        "ground": "good",
+        "time": "midday",
+        "grade": "g1"
+      },
+      "contextFlags": [
+        "race-order"
+      ],
+      "evaluator": "kachi-dev/uma-tools/uma-skill-tools",
+      "evaluatorRevision": "4401e25987d9c78707f2d3f8a9dcd02c1c56529c",
+      "evaluatedAt": "2026-12-03T14:17:20.048Z",
+      "simulatedDeltaRaw": 0,
+      "simulatedDeltaApplied": 0,
+      "deltaScale": 1,
+      "calibrationMode": "scaled-delta",
+      "calibrationBasis": "context-dependent: preserve paired JP→Global delta",
+      "calibrationVersion": 2
     },
     {
       "id": 900991,
@@ -1532,6 +1589,57 @@
       "sourceUpdatedAt": "2026-09-21T02:51:10.517Z",
       "referencePrecision": "live-display",
       "referenceVerifiedAgainstLive": true
+    },
+    {
+      "id": 202522,
+      "expectedEffect": 0.54953695,
+      "minEffect": 0.54673295,
+      "p05Effect": 0.54673295,
+      "p25Effect": 0.54673295,
+      "medianEffect": 0.54673295,
+      "p75Effect": 0.54673295,
+      "p95Effect": 0.58102095,
+      "maxEffect": 0.58155095,
+      "stddevEffect": 0.009413,
+      "samples": 2000,
+      "seed": 937472263,
+      "mechanicsHash": "fnv1a64:97a969393ab3e0f0",
+      "source": "utools-delta-global",
+      "methodVersion": 6,
+      "conditionPolicyVersion": 1,
+      "rangeMethod": "Global Umalator distribution shifted to the calibrated live-U-tools-anchored Global mean; P05-P95 is the preferred typical range",
+      "referenceExpectedEffect": 0.54953695,
+      "referenceSourceUpdatedAt": "2026-09-21T02:51:10.517Z",
+      "simulatedJpEffect": 0.363804,
+      "simulatedGlobalEffect": 0.363804,
+      "simulatedDelta": 0,
+      "simulatedRatio": 1,
+      "jpEnvironment": {
+        "season": "spring",
+        "weather": "sunny",
+        "ground": "good",
+        "time": "midday",
+        "grade": "g1"
+      },
+      "globalEnvironment": {
+        "season": "spring",
+        "weather": "sunny",
+        "ground": "good",
+        "time": "midday",
+        "grade": "g1"
+      },
+      "contextFlags": [
+        "race-order"
+      ],
+      "evaluator": "kachi-dev/uma-tools/uma-skill-tools",
+      "evaluatorRevision": "4401e25987d9c78707f2d3f8a9dcd02c1c56529c",
+      "evaluatedAt": "2026-12-03T14:17:20.049Z",
+      "simulatedDeltaRaw": 0,
+      "simulatedDeltaApplied": 0,
+      "deltaScale": 1,
+      "calibrationMode": "scaled-delta",
+      "calibrationBasis": "context-dependent: preserve paired JP→Global delta",
+      "calibrationVersion": 2
     },
     {
       "id": 900031,
