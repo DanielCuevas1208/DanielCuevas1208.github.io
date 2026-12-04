@@ -3,7 +3,7 @@
   "source": {
     "provider": "GameTora",
     "manifest": {
-      "evrew": "587a1732",
+      "evrew": "c7713fa4",
       "ssr": "db697b52",
       "sr": "74378236"
     }
@@ -9100,5 +9100,5 @@
       }
     ]
   },
-  "generatedAt": "2026-12-01T00:15:30.356Z"
+  "generatedAt": "2026-12-04T19:52:37.919Z"
 }
