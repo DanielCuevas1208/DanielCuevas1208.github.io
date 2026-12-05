@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T14:20:23.261Z",
-  "revision": "fnv1a64:f9fd9b239f09b297",
+  "generatedAt": "2026-12-05T19:47:29.332Z",
+  "revision": "fnv1a64:676ee697533a869a",
   "pathTemplate": "{server}/{courseId}/{style}.json",
   "servers": {
     "global": {
