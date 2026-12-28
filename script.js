@@ -34,7 +34,7 @@ document.querySelectorAll(".work > article.project").forEach((project, index) =>
 const featuredProjects = new Set([
   "engineer-mcp",
   "agent-trace-workbench",
-  "engineer-profile",
+  "local-first-job-queue",
   "signal-garden",
   "dot-matrix-deck",
   "cinderstore",
@@ -56,41 +56,9 @@ const projectOverrides = {
     language: "Lua",
     description: "A deterministic 2D rigid-body simulation lab with collision handling and a headless runner. Interactive presentation is planned.",
   },
-  "latch": {
-    language: "Erlang",
-    description: "An experimental encrypted-messaging library with ratchet-based message keys. Handshake authentication is planned. The current release requires a trusted transport.",
-  },
-  "inkline-maps": {
-    language: "Kotlin",
-    description: "An offline renderer for local OpenStreetMap XML extracts. It uses a plain-text style sheet and writes PNG and SVG maps.",
-  },
   "engineering-design-assistant": {
     language: "Dart",
     description: "A local tool that stores typed engineering requirements and checks units and constraints. It provides a Flutter app, a CLI, and an MCP server.",
-  },
-  "turtleyard": {
-    language: "Pharo Smalltalk",
-    description: "A compact Pharo Smalltalk environment for turtle graphics. It supports live drawing, L-system expansion, and PNG export.",
-  },
-  "paper-orrery": {
-    language: "F#",
-    description: "An astronomy calculator that uses bundled orbital elements. It converts positions to the local horizon and writes SVG sky charts.",
-  },
-  "rota-forge": {
-    language: "Scala",
-    description: "A staff-rostering solver that reads staff, shifts, and rules from CSV files. It writes scored schedules as CSV and HTML.",
-  },
-  "specimen-press": {
-    language: "Swift",
-    description: "A font-inspection toolkit that reads TrueType tables. It extracts glyph outlines and metrics and writes SVG specimen sheets.",
-  },
-  "morphoscope": {
-    language: "Prolog",
-    description: "A SWI-Prolog morphological analyzer. It applies documented English and Spanish inflection rules in both directions.",
-  },
-  "clausecraft": {
-    language: "OCaml",
-    description: "A compact SAT solver with DIMACS input, DPLL search, unit propagation, model checks, and a Sudoku demo. Clause learning and restarts are planned.",
   },
   "gtfs-accessibility-auditor": {
     language: "TypeScript",
@@ -107,16 +75,10 @@ const displayName = (name) => name
   .join(" ");
 
 const graphicByRepo = {
-  "dungeonwright": "map",
   "gatework": "logic",
   "sprout-lang": "terminal",
-  "latch": "network",
   "driftlog": "merge",
-  "stonehue": "board",
   "tumble-lab": "physics",
-  "patchbay-synth": "wave",
-  "personal-ledger-lab": "bars",
-  "packet-forensics-lab": "packets",
   "local-first-job-queue": "queue",
   "shader-sketchbook": "shader",
 };
@@ -207,6 +169,8 @@ async function loadPortfolioProjects() {
   const projects = repositories
     .filter((repo) =>
       !repo.fork &&
+      !repo.archived &&
+      !repo.private &&
       !featuredProjects.has(repo.name) &&
       Array.isArray(repo.topics) &&
       repo.topics.includes("portfolio")
