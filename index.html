@@ -3,300 +3,380 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#f7f1e8">
+    <meta name="theme-color" content="#88d9ff">
     <meta name="description" content="Daniel Cuevas builds software across systems, data, security, and engineering.">
     <meta property="og:title" content="Daniel Cuevas - Projects and experiments">
-    <meta property="og:description" content="A growing collection of software projects across systems, data, security, and engineering.">
+    <meta property="og:description" content="Visit Daniel Cuevas’s flying workshop and explore his software projects.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://danielcuevas1208.github.io">
     <meta property="og:image" content="https://danielcuevas1208.github.io/assets/og.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Daniel Cuevas - Projects and experiments">
-    <meta name="twitter:description" content="A growing collection of software projects across systems, data, security, and engineering.">
+    <meta name="twitter:description" content="Visit Daniel Cuevas’s flying workshop and explore his software projects.">
     <meta name="twitter:image" content="https://danielcuevas1208.github.io/assets/og.png">
     <title>Daniel Cuevas - Projects and experiments</title>
-    <link rel="icon" type="image/png" href="assets/og.png">
-    <link rel="stylesheet" href="style.css?v=20260803-3">
-    <script src="script.js?v=20261228" defer></script>
+
+    <link rel="icon" href="assets/mark.svg">
+    <link rel="stylesheet" href="style.css">
+    <script src="assets/three.min.js" defer></script>
+    <script src="miniatures.js" defer></script>
+    <script src="gallery.js" defer></script>
+    <script src="script.js" defer></script>
+    <script src="workshop.js" defer></script>
+    <script src="sky-run.js" defer></script>
+    <script src="deck.js" defer></script>
+    <script src="interact.js" defer></script>
   </head>
-  <body>
-    <a class="skip-link" href="#work">Skip to projects</a>
-
-    <header class="site-header">
-      <a class="wordmark" href="#top" aria-label="Daniel Cuevas, home">daniel<span>.</span></a>
-      <nav aria-label="Primary navigation">
-        <a href="#work">Projects</a>
-        <a href="#curious">Interests</a>
-        <a href="https://github.com/DanielCuevas1208">GitHub</a>
-      </nav>
-      <span class="status"><i aria-hidden="true"></i> building in public</span>
-    </header>
-
-    <main id="top">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="doodle doodle-flower" aria-hidden="true">*</div>
-        <div class="doodle doodle-loop" aria-hidden="true"></div>
-        <p class="eyebrow">Software, systems, and the physical world.</p>
-        <h1 id="hero-title">I build things<br>to understand <span>how they work.</span></h1>
-        <div class="hero-bottom">
-          <p class="lede">
-            A growing collection of useful tools, visual experiments, and
-            engineering ideas. Each project starts with a question worth making
-            concrete.
-          </p>
-          <a class="action" href="#work">Browse projects <span aria-hidden="true">-&gt;</span></a>
+  <body id="top">
+    <a class="skip" href="#work">Skip to projects</a>
+    <div class="skyline">
+      <header>
+        <a class="identity" href="#top" aria-label="Daniel Cuevas home"><img alt="" width="48" height="48" src="assets/mark.svg">Daniel Cuevas</a>
+        <nav><a href="#work">Projects</a><a href="#index">Index</a><a href="#about">About</a><a href="https://github.com/DanielCuevas1208">GitHub ↗</a></nav>
+        <div class="switches">
+          <button id="motion" aria-label="Pause motion" title="Pause motion">Ⅱ</button>
+          <button id="light" aria-label="Switch to night" title="Switch to night">☾</button>
         </div>
-      </section>
-
-      <section class="curious" id="curious" aria-labelledby="curious-title">
-        <div>
-          <p class="eyebrow">Currently curious about</p>
-          <h2 id="curious-title">Wide interests.<br>Small experiments.</h2>
-        </div>
-          <ul>
-            <li class="pill-blue">compilers</li>
-            <li class="pill-pink">robotics</li>
-            <li class="pill-yellow">graphics</li>
-            <li class="pill-green">security</li>
-            <li class="pill-purple">data</li>
-            <li class="pill-orange">finance</li>
-            <li class="pill-pink">LLM fine-tuning</li>
-            <li class="pill-blue">web design</li>
-            <li class="pill-green">software design</li>
-            <li class="pill-yellow">agent harnesses</li>
-            <li class="pill-purple">distributed systems</li>
-            <li class="pill-orange">computer vision</li>
-            <li class="pill-blue">embedded systems</li>
-            <li class="pill-pink">game development</li>
-            <li class="pill-yellow">databases</li>
-            <li class="pill-green">reverse engineering</li>
-            <li class="pill-purple">data science</li>
-            <li class="pill-orange">mobile apps</li>
-            <li class="pill-pink">creative coding</li>
-            <li class="pill-blue">operating systems</li>
-            <li class="pill-green">simulation</li>
-            <li class="pill-yellow">developer tools</li>
-            <li class="pill-purple">networks</li>
-            <li class="pill-orange">quantitative systems</li>
-            <li class="pill-blue">audio software</li>
-            <li class="pill-pink">human-computer interaction</li>
-            <li class="pill-yellow">machine learning</li>
-            <li class="pill-green">privacy engineering</li>
-            <li class="pill-purple">language tooling</li>
-            <li class="pill-orange">scientific computing</li>
-            <li class="pill-blue">cloud infrastructure</li>
-            <li class="pill-pink">protocol design</li>
-            <li class="pill-yellow">AR and spatial computing</li>
-            <li class="pill-green">information visualization</li>
-            <li class="pill-purple">digital fabrication</li>
-          </ul>
-      </section>
-
-      <section class="work" id="work" aria-labelledby="work-title">
-        <div class="section-heading">
-          <p class="eyebrow">Showcase projects</p>
-          <h2 id="work-title">The bigger ideas<br>get more room.</h2>
-        </div>
-
-        <article class="project project-blue">
-          <div class="project-copy">
-            <p class="project-type">Showcase / TypeScript / Mechanical engineering</p>
-            <h3>EngineerMCP</h3>
-            <p>
-              An MCP server for mechanical-engineering calculations. Each result
-              includes units, assumptions, methods, and source references.
-            </p>
-            <ul aria-label="Technical highlights">
-              <li>Calculation tools</li>
-              <li>Material data</li>
-              <li>Unit checks</li>
-              <li>Source references</li>
-            </ul>
-            <a href="https://github.com/DanielCuevas1208/engineer-mcp">
-              View project <span aria-hidden="true">-&gt;</span>
-            </a>
+      </header>
+      <main>
+        <section class="hero" aria-label="Introduction">
+          <svg class="cloudscape" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true">
+           <g class="wisps"><g transform="translate(655 228) scale(0.49)"><circle cx="0" cy="-3" r="12"/><circle cx="15" cy="-5" r="21"/><circle cx="30" cy="-7" r="27"/><circle cx="45" cy="-9" r="36"/><circle cx="60" cy="-11" r="45"/><circle cx="75" cy="-9" r="35"/><circle cx="90" cy="-8" r="34"/><circle cx="105" cy="-9" r="36"/><circle cx="120" cy="-11" r="42"/><circle cx="135" cy="-15" r="57"/><circle cx="150" cy="-14" r="57"/><circle cx="165" cy="-12" r="46"/><circle cx="180" cy="-9" r="36"/><circle cx="195" cy="-10" r="42"/><circle cx="210" cy="-11" r="45"/><circle cx="225" cy="-14" r="55"/><circle cx="240" cy="-9" r="38"/><circle cx="255" cy="-10" r="38"/><circle cx="270" cy="-5" r="20"/><circle cx="285" cy="-4" r="16"/><circle cx="300" cy="-3" r="12"/></g><g transform="translate(1195 339) scale(1)"><circle cx="0" cy="-3" r="12"/><circle cx="15" cy="-5" r="21"/><circle cx="30" cy="-6" r="26"/><circle cx="45" cy="-8" r="33"/><circle cx="60" cy="-10" r="41"/><circle cx="75" cy="-11" r="42"/><circle cx="90" cy="-16" r="62"/><circle cx="105" cy="-11" r="44"/><circle cx="120" cy="-19" r="73"/><circle cx="135" cy="-13" r="51"/><circle cx="150" cy="-12" r="48"/><circle cx="165" cy="-10" r="42"/><circle cx="180" cy="-9" r="37"/><circle cx="195" cy="-17" r="68"/><circle cx="210" cy="-14" r="55"/><circle cx="225" cy="-13" r="52"/><circle cx="240" cy="-11" r="45"/><circle cx="255" cy="-7" r="28"/><circle cx="270" cy="-5" r="22"/><circle cx="285" cy="-4" r="16"/><circle cx="300" cy="-3" r="12"/></g><g transform="translate(-140 244) scale(0.65)"><circle cx="0" cy="-3" r="12"/><circle cx="15" cy="-5" r="20"/><circle cx="30" cy="-7" r="29"/><circle cx="45" cy="-10" r="39"/><circle cx="60" cy="-7" r="30"/><circle cx="75" cy="-14" r="55"/><circle cx="90" cy="-13" r="51"/><circle cx="105" cy="-17" r="66"/><circle cx="120" cy="-11" r="45"/><circle cx="135" cy="-10" r="40"/><circle cx="150" cy="-10" r="41"/><circle cx="165" cy="-17" r="65"/><circle cx="180" cy="-17" r="67"/><circle cx="195" cy="-9" r="35"/><circle cx="210" cy="-11" r="44"/><circle cx="225" cy="-8" r="32"/><circle cx="240" cy="-6" r="25"/><circle cx="255" cy="-10" r="40"/><circle cx="270" cy="-7" r="29"/><circle cx="285" cy="-5" r="20"/><circle cx="300" cy="-3" r="12"/></g><g transform="translate(491 521) scale(0.6)"><circle cx="0" cy="-3" r="12"/><circle cx="15" cy="-4" r="17"/><circle cx="30" cy="-7" r="28"/><circle cx="45" cy="-6" r="24"/><circle cx="60" cy="-7" r="27"/><circle cx="75" cy="-11" r="42"/><circle cx="90" cy="-12" r="47"/><circle cx="105" cy="-12" r="46"/><circle cx="120" cy="-17" r="67"/><circle cx="135" cy="-19" r="75"/><circle cx="150" cy="-14" r="56"/><circle cx="165" cy="-12" r="49"/><circle cx="180" cy="-9" r="35"/><circle cx="195" cy="-13" r="52"/><circle cx="210" cy="-10" r="40"/><circle cx="225" cy="-9" r="34"/><circle cx="240" cy="-7" r="29"/><circle cx="255" cy="-7" r="29"/><circle cx="270" cy="-5" r="22"/><circle cx="285" cy="-4" r="19"/><circle cx="300" cy="-3" r="12"/></g></g>
+           <g class="cloud c0"><g transform="translate(-265 684.9931849147525) scale(1.12)"><circle cx="0" cy="-3" r="12"/><circle cx="15" cy="-4" r="17"/><circle cx="30" cy="-7" r="30"/><circle cx="45" cy="-9" r="37"/><circle cx="60" cy="-6" r="26"/><circle cx="75" cy="-13" r="50"/><circle cx="90" cy="-15" r="58"/><circle cx="105" cy="-13" r="52"/><circle cx="120" cy="-14" r="55"/><circle cx="135" cy="-18" r="72"/><circle cx="150" cy="-14" r="56"/><circle cx="165" cy="-18" r="69"/><circle cx="180" cy="-9" r="38"/><circle cx="195" cy="-14" r="54"/><circle cx="210" cy="-16" r="62"/><circle cx="225" cy="-7" r="27"/><circle cx="240" cy="-9" r="35"/><circle cx="255" cy="-6" r="24"/><circle cx="270" cy="-6" r="25"/><circle cx="285" cy="-4" r="16"/><circle cx="300" cy="-3" r="12"/></g><g transform="translate(0 715) scale(1.12)"><circle cx="0" cy="-3" r="12"/><circle cx="15" cy="-4" r="15"/><circle cx="30" cy="-7" r="29"/><circle cx="45" cy="-7" r="29"/><circle cx="60" cy="-12" r="49"/><circle cx="75" cy="-11" r="45"/><circle cx="90" cy="-8" r="33"/><circle cx="105" cy="-8" r="34"/><circle cx="120" cy="-18" r="71"/><circle cx="135" cy="-14" r="54"/><circle cx="150" cy="-19" r="76"/><circle cx="165" cy="-13" r="53"/><circle cx="180" cy="-17" r="66"/><circle cx="195" cy="-13" r="51"/><circle cx="210" cy="-13" r="50"/><circle cx="225" cy="-13" r="51"/><circle cx="240" cy="-12" r="47"/><circle cx="255" cy="-10" r="38"/><circle cx="270" cy="-5" r="21"/><circle cx="285" cy="-4" r="16"/><circle cx="300" cy="-3" r="12"/></g><g transform="translate(265 745.0068150852475) scale(1.12)"><circle cx="0" cy="-3" r="12"/><circle cx="15" cy="-5" r="20"/><circle cx="30" cy="-5" r="19"/><circle cx="45" cy="-6" r="26"/><circle cx="60" cy="-11" r="44"/><circle cx="75" cy="-7" r="28"/><circle cx="90" cy="-13" r="52"/><circle cx="105" cy="-12" r="48"/><circle cx="120" cy="-8" r="34"/><circle cx="135" cy="-10" r="39"/><circle cx="150" cy="-9" r="35"/><circle cx="165" cy="-16" r="62"/><circle cx="180" cy="-9" r="37"/><circle cx="195" cy="-16" r="64"/><circle cx="210" cy="-10" r="39"/><circle cx="225" cy="-9" r="35"/><circle cx="240" cy="-9" r="36"/><circle cx="255" cy="-5" r="22"/><circle cx="270" cy="-6" r="23"/><circle cx="285" cy="-5" r="19"/><circle cx="300" cy="-3" r="12"/></g><g transform="translate(530 690.0255176548384) scale(1.12)"><circle cx="0" cy="-3" r="12"/><circle cx="15" cy="-5" r="20"/><circle cx="30" cy="-6" r="24"/><circle cx="45" cy="-8" r="32"/><circle cx="60" cy="-10" r="38"/><circle cx="75" cy="-8" r="31"/><circle cx="90" cy="-10" r="38"/><circle cx="105" cy="-13" r="51"/><circle cx="120" cy="-14" r="55"/><circle cx="135" cy="-16" r="64"/><circle cx="150" cy="-14" r="57"/><circle cx="165" cy="-8" r="33"/><circle cx="180" cy="-18" r="70"/><circle cx="195" cy="-18" r="70"/><circle cx="210" cy="-15" r="60"/><circle cx="225" cy="-14" r="56"/><circle cx="240" cy="-7" r="27"/><circle cx="255" cy="-6" r="23"/><circle cx="270" cy="-5" r="20"/><circle cx="285" cy="-4" r="17"/><circle cx="300" cy="-3" r="12"/></g><g transform="translate(795 705.7792885594355) scale(1.12)"><circle cx="0" cy="-3" r="12"/><circle cx="15" cy="-5" r="20"/><circle cx="30" cy="-6" r="25"/><circle cx="45" cy="-7" r="28"/><circle cx="60" cy="-13" r="50"/><circle cx="75" cy="-8" r="30"/><circle cx="90" cy="-16" r="64"/><circle cx="105" cy="-10" r="39"/><circle cx="120" cy="-19" r="73"/><circle cx="135" cy="-16" r="65"/><circle cx="150" cy="-9" r="36"/><circle cx="165" cy="-13" r="50"/><circle cx="180" cy="-8" r="33"/><circle cx="195" cy="-11" r="43"/><circle cx="210" cy="-13" r="50"/><circle cx="225" cy="-7" r="29"/><circle cx="240" cy="-7" r="28"/><circle cx="255" cy="-10" r="41"/><circle cx="270" cy="-8" r="30"/><circle cx="285" cy="-4" r="15"/><circle cx="300" cy="-3" r="12"/></g><g transform="translate(1060 747.6488221385716) scale(1.12)"><circle cx="0" cy="-3" r="12"/><circle cx="15" cy="-5" r="19"/><circle cx="30" cy="-6" r="26"/><circle cx="45" cy="-6" r="23"/><circle cx="60" cy="-9" r="37"/><circle cx="75" cy="-9" r="35"/><circle cx="90" cy="-14" r="55"/><circle cx="105" cy="-12" r="48"/><circle cx="120" cy="-10" r="38"/><circle cx="135" cy="-15" r="60"/><circle cx="150" cy="-12" r="47"/><circle cx="165" cy="-16" r="64"/><circle cx="180" cy="-15" r="58"/><circle cx="195" cy="-9" r="37"/><circle cx="210" cy="-9" r="37"/><circle cx="225" cy="-11" r="44"/><circle cx="240" cy="-10" r="42"/><circle cx="255" cy="-5" r="23"/><circle cx="270" cy="-5" r="19"/><circle cx="285" cy="-4" r="18"/><circle cx="300" cy="-3" r="12"/></g><g transform="translate(1325 697.0473033406508) scale(1.12)"><circle cx="0" cy="-3" r="12"/><circle cx="15" cy="-4" r="15"/><circle cx="30" cy="-5" r="19"/><circle cx="45" cy="-7" r="29"/><circle cx="60" cy="-7" r="26"/><circle cx="75" cy="-7" r="30"/><circle cx="90" cy="-12" r="49"/><circle cx="105" cy="-14" r="54"/><circle cx="120" cy="-14" r="56"/><circle cx="135" cy="-15" r="59"/><circle cx="150" cy="-14" r="55"/><circle cx="165" cy="-14" r="55"/><circle cx="180" cy="-19" r="74"/><circle cx="195" cy="-12" r="46"/><circle cx="210" cy="-8" r="30"/><circle cx="225" cy="-9" r="35"/><circle cx="240" cy="-9" r="36"/><circle cx="255" cy="-8" r="32"/><circle cx="270" cy="-7" r="28"/><circle cx="285" cy="-5" r="21"/><circle cx="300" cy="-3" r="12"/></g><g transform="translate(1590 697.2930937059856) scale(1.12)"><circle cx="0" cy="-3" r="12"/><circle cx="15" cy="-4" r="17"/><circle cx="30" cy="-5" r="22"/><circle cx="45" cy="-10" r="39"/><circle cx="60" cy="-8" r="33"/><circle cx="75" cy="-8" r="31"/><circle cx="90" cy="-11" r="43"/><circle cx="105" cy="-12" r="48"/><circle cx="120" cy="-16" r="62"/><circle cx="135" cy="-10" r="40"/><circle cx="150" cy="-9" r="37"/><circle cx="165" cy="-15" r="58"/><circle cx="180" cy="-15" r="60"/><circle cx="195" cy="-10" r="39"/><circle cx="210" cy="-8" r="33"/><circle cx="225" cy="-12" r="46"/><circle cx="240" cy="-9" r="36"/><circle cx="255" cy="-8" r="31"/><circle cx="270" cy="-6" r="23"/><circle cx="285" cy="-4" r="17"/><circle cx="300" cy="-3" r="12"/></g><path d="M0 715h1440v240H0Z"/></g><g class="cloud c1"><g transform="translate(-265 760.2314575013394) scale(1.12)"><circle cx="0" cy="-3" r="12"/><circle cx="15" cy="-5" r="22"/><circle cx="30" cy="-5" r="21"/><circle cx="45" cy="-6" r="23"/><circle cx="60" cy="-10" r="39"/><circle cx="75" cy="-13" r="51"/><circle cx="90" cy="-9" r="37"/><circle cx="105" cy="-10" r="39"/><circle cx="120" cy="-11" r="45"/><circle cx="135" cy="-12" r="46"/><circle cx="150" cy="-12" r="47"/><circle cx="165" cy="-17" r="65"/><circle cx="180" cy="-18" r="72"/><circle cx="195" cy="-15" r="58"/><circle cx="210" cy="-14" r="56"/><circle cx="225" cy="-13" r="53"/><circle cx="240" cy="-7" r="26"/><circle cx="255" cy="-9" r="35"/><circle cx="270" cy="-6" r="26"/><circle cx="285" cy="-4" r="18"/><circle cx="300" cy="-3" r="12"/></g><g transform="translate(0 815.7685424986606) scale(1.12)"><circle cx="0" cy="-3" r="12"/><circle cx="15" cy="-4" r="15"/><circle cx="30" cy="-7" r="26"/><circle cx="45" cy="-6" r="26"/><circle cx="60" cy="-12" r="48"/><circle cx="75" cy="-14" r="53"/><circle cx="90" cy="-15" r="60"/><circle cx="105" cy="-9" r="38"/><circle cx="120" cy="-16" r="64"/><circle cx="135" cy="-14" r="54"/><circle cx="150" cy="-9" r="34"/><circle cx="165" cy="-16" r="64"/><circle cx="180" cy="-18" r="72"/><circle cx="195" cy="-16" r="62"/><circle cx="210" cy="-9" r="37"/><circle cx="225" cy="-10" r="42"/><circle cx="240" cy="-12" r="48"/><circle cx="255" cy="-6" r="24"/><circle cx="270" cy="-7" r="28"/><circle cx="285" cy="-5" r="20"/><circle cx="300" cy="-3" r="12"/></g><g transform="translate(265 792.6569602659756) scale(1.12)"><circle cx="0" cy="-3" r="12"/><circle cx="15" cy="-5" r="21"/><circle cx="30" cy="-6" r="25"/><circle cx="45" cy="-7" r="30"/><circle cx="60" cy="-11" r="45"/><circle cx="75" cy="-8" r="32"/><circle cx="90" cy="-13" r="51"/><circle cx="105" cy="-8" r="32"/><circle cx="120" cy="-15" r="58"/><circle cx="135" cy="-12" r="47"/><circle cx="150" cy="-9" r="36"/><circle cx="165" cy="-19" r="73"/><circle cx="180" cy="-18" r="69"/><circle cx="195" cy="-9" r="35"/><circle cx="210" cy="-8" r="34"/><circle cx="225" cy="-9" r="37"/><circle cx="240" cy="-8" r="33"/><circle cx="255" cy="-8" r="33"/><circle cx="270" cy="-6" r="24"/><circle cx="285" cy="-5" r="19"/><circle cx="300" cy="-3" r="12"/></g><g transform="translate(530 756.3554989361164) scale(1.12)"><circle cx="0" cy="-3" r="12"/><circle cx="15" cy="-4" r="17"/><circle cx="30" cy="-6" r="23"/><circle cx="45" cy="-9" r="35"/><circle cx="60" cy="-11" r="46"/><circle cx="75" cy="-12" r="48"/><circle cx="90" cy="-13" r="50"/><circle cx="105" cy="-11" r="46"/><circle cx="120" cy="-16" r="64"/><circle cx="135" cy="-19" r="76"/><circle cx="150" cy="-14" r="54"/><circle cx="165" cy="-19" r="74"/><circle cx="180" cy="-16" r="62"/><circle cx="195" cy="-10" r="39"/><circle cx="210" cy="-13" r="51"/><circle cx="225" cy="-15" r="58"/><circle cx="240" cy="-10" r="40"/><circle cx="255" cy="-9" r="36"/><circle cx="270" cy="-6" r="25"/><circle cx="285" cy="-4" r="15"/><circle cx="300" cy="-3" r="12"/></g><g transform="translate(795 809.6805577577201) scale(1.12)"><circle cx="0" cy="-3" r="12"/><circle cx="15" cy="-4" r="17"/><circle cx="30" cy="-6" r="24"/><circle cx="45" cy="-6" r="24"/><circle cx="60" cy="-10" r="40"/><circle cx="75" cy="-11" r="45"/><circle cx="90" cy="-12" r="47"/><circle cx="105" cy="-10" r="40"/><circle cx="120" cy="-9" r="35"/><circle cx="135" cy="-9" r="37"/><circle cx="150" cy="-15" r="60"/><circle cx="165" cy="-13" r="50"/><circle cx="180" cy="-19" r="74"/><circle cx="195" cy="-15" r="59"/><circle cx="210" cy="-13" r="52"/><circle cx="225" cy="-12" r="47"/><circle cx="240" cy="-9" r="34"/><circle cx="255" cy="-8" r="34"/><circle cx="270" cy="-5" r="21"/><circle cx="285" cy="-4" r="16"/><circle cx="300" cy="-3" r="12"/></g><g transform="translate(1060 801.599910012978) scale(1.12)"><circle cx="0" cy="-3" r="12"/><circle cx="15" cy="-5" r="20"/><circle cx="30" cy="-7" r="30"/><circle cx="45" cy="-6" r="26"/><circle cx="60" cy="-8" r="33"/><circle cx="75" cy="-8" r="33"/><circle cx="90" cy="-15" r="58"/><circle cx="105" cy="-11" r="43"/><circle cx="120" cy="-10" r="40"/><circle cx="135" cy="-11" r="45"/><circle cx="150" cy="-17" r="65"/><circle cx="165" cy="-10" r="40"/><circle cx="180" cy="-18" r="72"/><circle cx="195" cy="-11" r="44"/><circle cx="210" cy="-14" r="57"/><circle cx="225" cy="-8" r="34"/><circle cx="240" cy="-6" r="25"/><circle cx="255" cy="-6" r="23"/><circle cx="270" cy="-7" r="28"/><circle cx="285" cy="-5" r="20"/><circle cx="300" cy="-3" r="12"/></g><g transform="translate(1325 755.0003231838268) scale(1.12)"><circle cx="0" cy="-3" r="12"/><circle cx="15" cy="-5" r="20"/><circle cx="30" cy="-7" r="28"/><circle cx="45" cy="-9" r="37"/><circle cx="60" cy="-12" r="46"/><circle cx="75" cy="-11" r="43"/><circle cx="90" cy="-15" r="59"/><circle cx="105" cy="-16" r="62"/><circle cx="120" cy="-12" r="48"/><circle cx="135" cy="-17" r="67"/><circle cx="150" cy="-19" r="76"/><circle cx="165" cy="-10" r="41"/><circle cx="180" cy="-17" r="68"/><circle cx="195" cy="-12" r="48"/><circle cx="210" cy="-16" r="61"/><circle cx="225" cy="-15" r="58"/><circle cx="240" cy="-12" r="49"/><circle cx="255" cy="-10" r="40"/><circle cx="270" cy="-6" r="24"/><circle cx="285" cy="-5" r="22"/><circle cx="300" cy="-3" r="12"/></g><g transform="translate(1590 801.8655122152792) scale(1.12)"><circle cx="0" cy="-3" r="12"/><circle cx="15" cy="-4" r="18"/><circle cx="30" cy="-7" r="28"/><circle cx="45" cy="-7" r="26"/><circle cx="60" cy="-10" r="41"/><circle cx="75" cy="-13" r="53"/><circle cx="90" cy="-12" r="46"/><circle cx="105" cy="-13" r="53"/><circle cx="120" cy="-12" r="48"/><circle cx="135" cy="-12" r="46"/><circle cx="150" cy="-20" r="77"/><circle cx="165" cy="-11" r="46"/><circle cx="180" cy="-19" r="74"/><circle cx="195" cy="-16" r="63"/><circle cx="210" cy="-10" r="41"/><circle cx="225" cy="-10" r="40"/><circle cx="240" cy="-8" r="32"/><circle cx="255" cy="-9" r="35"/><circle cx="270" cy="-6" r="26"/><circle cx="285" cy="-4" r="16"/><circle cx="300" cy="-3" r="12"/></g><path d="M0 788h1440v240H0Z"/></g><g class="cloud c2"><g transform="translate(-265 861) scale(1.12)"><circle cx="0" cy="-3" r="12"/><circle cx="15" cy="-4" r="17"/><circle cx="30" cy="-5" r="22"/><circle cx="45" cy="-7" r="28"/><circle cx="60" cy="-9" r="35"/><circle cx="75" cy="-11" r="42"/><circle cx="90" cy="-14" r="56"/><circle cx="105" cy="-12" r="46"/><circle cx="120" cy="-11" r="43"/><circle cx="135" cy="-9" r="36"/><circle cx="150" cy="-18" r="70"/><circle cx="165" cy="-19" r="76"/><circle cx="180" cy="-13" r="52"/><circle cx="195" cy="-16" r="64"/><circle cx="210" cy="-15" r="57"/><circle cx="225" cy="-9" r="35"/><circle cx="240" cy="-12" r="46"/><circle cx="255" cy="-7" r="27"/><circle cx="270" cy="-7" r="29"/><circle cx="285" cy="-5" r="19"/><circle cx="300" cy="-3" r="12"/></g><g transform="translate(0 891.0068150852475) scale(1.12)"><circle cx="0" cy="-3" r="12"/><circle cx="15" cy="-4" r="16"/><circle cx="30" cy="-8" r="30"/><circle cx="45" cy="-6" r="23"/><circle cx="60" cy="-8" r="31"/><circle cx="75" cy="-12" r="48"/><circle cx="90" cy="-16" r="62"/><circle cx="105" cy="-11" r="42"/><circle cx="120" cy="-15" r="58"/><circle cx="135" cy="-14" r="56"/><circle cx="150" cy="-14" r="55"/><circle cx="165" cy="-10" r="42"/><circle cx="180" cy="-12" r="47"/><circle cx="195" cy="-16" r="62"/><circle cx="210" cy="-14" r="56"/><circle cx="225" cy="-14" r="55"/><circle cx="240" cy="-9" r="34"/><circle cx="255" cy="-9" r="36"/><circle cx="270" cy="-4" r="19"/><circle cx="285" cy="-4" r="15"/><circle cx="300" cy="-3" r="12"/></g><g transform="translate(265 836.0255176548384) scale(1.12)"><circle cx="0" cy="-3" r="12"/><circle cx="15" cy="-5" r="20"/><circle cx="30" cy="-7" r="30"/><circle cx="45" cy="-10" r="38"/><circle cx="60" cy="-11" r="44"/><circle cx="75" cy="-13" r="52"/><circle cx="90" cy="-16" r="62"/><circle cx="105" cy="-8" r="34"/><circle cx="120" cy="-13" r="50"/><circle cx="135" cy="-12" r="49"/><circle cx="150" cy="-17" r="67"/><circle cx="165" cy="-12" r="49"/><circle cx="180" cy="-11" r="45"/><circle cx="195" cy="-15" r="58"/><circle cx="210" cy="-11" r="44"/><circle cx="225" cy="-8" r="30"/><circle cx="240" cy="-12" r="49"/><circle cx="255" cy="-9" r="38"/><circle cx="270" cy="-5" r="20"/><circle cx="285" cy="-4" r="17"/><circle cx="300" cy="-3" r="12"/></g><g transform="translate(530 851.7792885594355) scale(1.12)"><circle cx="0" cy="-3" r="12"/><circle cx="15" cy="-5" r="19"/><circle cx="30" cy="-7" r="27"/><circle cx="45" cy="-6" r="26"/><circle cx="60" cy="-6" r="26"/><circle cx="75" cy="-8" r="32"/><circle cx="90" cy="-14" r="57"/><circle cx="105" cy="-17" r="65"/><circle cx="120" cy="-12" r="46"/><circle cx="135" cy="-16" r="62"/><circle cx="150" cy="-11" r="46"/><circle cx="165" cy="-10" r="40"/><circle cx="180" cy="-16" r="64"/><circle cx="195" cy="-16" r="65"/><circle cx="210" cy="-9" r="36"/><circle cx="225" cy="-13" r="50"/><circle cx="240" cy="-12" r="49"/><circle cx="255" cy="-6" r="25"/><circle cx="270" cy="-7" r="28"/><circle cx="285" cy="-4" r="17"/><circle cx="300" cy="-3" r="12"/></g><g transform="translate(795 893.6488221385716) scale(1.12)"><circle cx="0" cy="-3" r="12"/><circle cx="15" cy="-4" r="16"/><circle cx="30" cy="-7" r="29"/><circle cx="45" cy="-10" r="38"/><circle cx="60" cy="-10" r="40"/><circle cx="75" cy="-11" r="44"/><circle cx="90" cy="-15" r="60"/><circle cx="105" cy="-9" r="38"/><circle cx="120" cy="-17" r="67"/><circle cx="135" cy="-18" r="69"/><circle cx="150" cy="-15" r="59"/><circle cx="165" cy="-15" r="61"/><circle cx="180" cy="-19" r="73"/><circle cx="195" cy="-16" r="62"/><circle cx="210" cy="-9" r="37"/><circle cx="225" cy="-7" r="28"/><circle cx="240" cy="-10" r="39"/><circle cx="255" cy="-8" r="31"/><circle cx="270" cy="-6" r="24"/><circle cx="285" cy="-4" r="17"/><circle cx="300" cy="-3" r="12"/></g><g transform="translate(1060 843.0473033406508) scale(1.12)"><circle cx="0" cy="-3" r="12"/><circle cx="15" cy="-4" r="19"/><circle cx="30" cy="-5" r="20"/><circle cx="45" cy="-8" r="34"/><circle cx="60" cy="-7" r="27"/><circle cx="75" cy="-11" r="44"/><circle cx="90" cy="-9" r="36"/><circle cx="105" cy="-18" r="69"/><circle cx="120" cy="-13" r="51"/><circle cx="135" cy="-12" r="48"/><circle cx="150" cy="-10" r="40"/><circle cx="165" cy="-13" r="51"/><circle cx="180" cy="-10" r="42"/><circle cx="195" cy="-8" r="34"/><circle cx="210" cy="-10" r="38"/><circle cx="225" cy="-11" r="45"/><circle cx="240" cy="-9" r="35"/><circle cx="255" cy="-7" r="27"/><circle cx="270" cy="-5" r="21"/><circle cx="285" cy="-5" r="21"/><circle cx="300" cy="-3" r="12"/></g><g transform="translate(1325 843.2930937059856) scale(1.12)"><circle cx="0" cy="-3" r="12"/><circle cx="15" cy="-5" r="21"/><circle cx="30" cy="-7" r="29"/><circle cx="45" cy="-9" r="35"/><circle cx="60" cy="-9" r="37"/><circle cx="75" cy="-9" r="37"/><circle cx="90" cy="-16" r="64"/><circle cx="105" cy="-13" r="53"/><circle cx="120" cy="-18" r="71"/><circle cx="135" cy="-12" r="46"/><circle cx="150" cy="-10" r="38"/><circle cx="165" cy="-19" r="76"/><circle cx="180" cy="-10" r="40"/><circle cx="195" cy="-11" r="45"/><circle cx="210" cy="-11" r="44"/><circle cx="225" cy="-12" r="48"/><circle cx="240" cy="-9" r="34"/><circle cx="255" cy="-6" r="26"/><circle cx="270" cy="-5" r="20"/><circle cx="285" cy="-4" r="19"/><circle cx="300" cy="-3" r="12"/></g><g transform="translate(1590 893.6900427379308) scale(1.12)"><circle cx="0" cy="-3" r="12"/><circle cx="15" cy="-4" r="18"/><circle cx="30" cy="-5" r="19"/><circle cx="45" cy="-10" r="39"/><circle cx="60" cy="-8" r="31"/><circle cx="75" cy="-8" r="31"/><circle cx="90" cy="-8" r="32"/><circle cx="105" cy="-13" r="51"/><circle cx="120" cy="-16" r="63"/><circle cx="135" cy="-13" r="52"/><circle cx="150" cy="-15" r="59"/><circle cx="165" cy="-18" r="71"/><circle cx="180" cy="-15" r="58"/><circle cx="195" cy="-17" r="67"/><circle cx="210" cy="-14" r="57"/><circle cx="225" cy="-11" r="45"/><circle cx="240" cy="-7" r="27"/><circle cx="255" cy="-8" r="31"/><circle cx="270" cy="-6" r="23"/><circle cx="285" cy="-5" r="21"/><circle cx="300" cy="-3" r="12"/></g><path d="M0 861h1440v240H0Z"/></g>
+          </svg>
+          <svg class="stars" aria-hidden="true" viewBox="0 0 1440 900" preserveAspectRatio="none"><circle cx="0" cy="181" r="1.6" opacity="0.84"/><circle cx="82" cy="556" r="1.5" opacity="0.65"/><circle cx="789" cy="685" r="1.1" opacity="0.87"/><circle cx="182" cy="452" r="1.7" opacity="0.26"/><circle cx="589" cy="100" r="1.1" opacity="0.36"/><circle cx="140" cy="519" r="0.4" opacity="0.86"/><circle cx="554" cy="737" r="1.2" opacity="0.35"/><circle cx="103" cy="708" r="1.1" opacity="0.96"/><circle cx="664" cy="621" r="1.1" opacity="0.68"/><circle cx="1086" cy="661" r="1.6" opacity="0.41"/><circle cx="287" cy="541" r="0.8" opacity="0.85"/><circle cx="109" cy="181" r="1.5" opacity="0.29"/><circle cx="915" cy="322" r="0.4" opacity="0.35"/><circle cx="60" cy="518" r="0.5" opacity="0.87"/><circle cx="389" cy="200" r="1.0" opacity="0.28"/><circle cx="545" cy="444" r="1.5" opacity="0.57"/><circle cx="1112" cy="306" r="1.1" opacity="0.66"/><circle cx="161" cy="195" r="1.1" opacity="0.65"/><circle cx="1022" cy="411" r="0.4" opacity="0.91"/><circle cx="1435" cy="655" r="1.8" opacity="0.33"/><circle cx="104" cy="101" r="0.8" opacity="0.77"/><circle cx="1094" cy="540" r="1.1" opacity="0.50"/><circle cx="1426" cy="81" r="1.8" opacity="0.41"/><circle cx="1392" cy="558" r="0.4" opacity="0.54"/><circle cx="7" cy="235" r="1.2" opacity="0.31"/><circle cx="193" cy="735" r="1.7" opacity="0.28"/><circle cx="883" cy="552" r="1.3" opacity="0.67"/><circle cx="123" cy="365" r="0.7" opacity="0.79"/><circle cx="616" cy="109" r="1.3" opacity="0.49"/><circle cx="1031" cy="474" r="0.6" opacity="0.42"/><circle cx="787" cy="514" r="0.4" opacity="0.29"/><circle cx="657" cy="51" r="1.8" opacity="0.32"/><circle cx="108" cy="306" r="0.5" opacity="0.32"/><circle cx="800" cy="448" r="1.2" opacity="0.69"/><circle cx="713" cy="391" r="1.8" opacity="0.53"/><circle cx="45" cy="186" r="1.0" opacity="0.64"/><circle cx="1031" cy="730" r="1.0" opacity="0.70"/><circle cx="412" cy="234" r="1.7" opacity="0.51"/><circle cx="205" cy="304" r="1.0" opacity="0.77"/><circle cx="221" cy="54" r="1.2" opacity="0.74"/><circle cx="307" cy="76" r="1.3" opacity="0.59"/><circle cx="694" cy="252" r="0.7" opacity="0.56"/><circle cx="154" cy="750" r="0.7" opacity="0.30"/><circle cx="816" cy="583" r="0.7" opacity="0.41"/><circle cx="434" cy="228" r="0.8" opacity="0.80"/><circle cx="1356" cy="530" r="1.5" opacity="0.87"/><circle cx="112" cy="507" r="1.2" opacity="0.59"/><circle cx="363" cy="488" r="0.4" opacity="0.70"/><circle cx="297" cy="691" r="1.6" opacity="0.89"/><circle cx="249" cy="582" r="1.1" opacity="0.27"/><circle cx="1026" cy="721" r="1.5" opacity="0.42"/><circle cx="679" cy="707" r="0.6" opacity="0.80"/><circle cx="1092" cy="29" r="1.6" opacity="0.92"/><circle cx="692" cy="312" r="1.5" opacity="0.38"/><circle cx="881" cy="8" r="1.3" opacity="0.50"/><circle cx="90" cy="712" r="1.7" opacity="0.34"/><circle cx="184" cy="240" r="0.9" opacity="0.69"/><circle cx="565" cy="448" r="1.4" opacity="0.36"/><circle cx="355" cy="282" r="1.3" opacity="0.86"/><circle cx="956" cy="448" r="0.9" opacity="0.81"/><circle cx="1419" cy="366" r="1.8" opacity="0.78"/><circle cx="299" cy="458" r="1.8" opacity="0.71"/><circle cx="1034" cy="368" r="0.4" opacity="0.27"/><circle cx="211" cy="280" r="1.0" opacity="0.33"/><circle cx="867" cy="438" r="1.1" opacity="0.42"/><circle cx="74" cy="67" r="1.3" opacity="0.54"/><circle cx="1422" cy="541" r="1.3" opacity="0.72"/><circle cx="544" cy="469" r="0.6" opacity="0.34"/><circle cx="903" cy="444" r="1.5" opacity="0.86"/><circle cx="297" cy="250" r="0.6" opacity="0.84"/><circle cx="428" cy="148" r="0.7" opacity="0.78"/><circle cx="214" cy="720" r="0.8" opacity="0.82"/><circle cx="312" cy="5" r="0.5" opacity="0.76"/><circle cx="1144" cy="286" r="1.8" opacity="0.79"/><circle cx="1051" cy="608" r="1.6" opacity="0.63"/><circle cx="1204" cy="615" r="0.9" opacity="0.82"/><circle cx="1381" cy="130" r="1.6" opacity="0.57"/><circle cx="1291" cy="767" r="1.8" opacity="0.95"/><circle cx="599" cy="766" r="1.3" opacity="0.95"/><circle cx="621" cy="576" r="0.7" opacity="0.72"/><circle cx="1188" cy="358" r="1.2" opacity="0.53"/><circle cx="432" cy="758" r="0.8" opacity="0.99"/><circle cx="1162" cy="249" r="1.0" opacity="0.47"/><circle cx="981" cy="459" r="0.5" opacity="0.69"/><circle cx="1077" cy="254" r="0.8" opacity="0.49"/><circle cx="605" cy="381" r="1.5" opacity="0.54"/><circle cx="364" cy="46" r="1.6" opacity="0.98"/><circle cx="671" cy="637" r="1.5" opacity="0.44"/><circle cx="1196" cy="227" r="1.5" opacity="0.67"/><circle cx="564" cy="650" r="0.7" opacity="0.91"/><circle cx="139" cy="195" r="1.3" opacity="0.94"/><circle cx="409" cy="464" r="1.1" opacity="0.62"/><circle cx="280" cy="267" r="1.5" opacity="0.81"/><circle cx="1282" cy="289" r="1.4" opacity="0.27"/><circle cx="47" cy="325" r="1.7" opacity="0.83"/><circle cx="1232" cy="636" r="1.5" opacity="0.86"/><circle cx="1310" cy="55" r="1.0" opacity="0.52"/><circle cx="1112" cy="274" r="0.8" opacity="0.77"/><circle cx="603" cy="83" r="1.8" opacity="0.85"/><circle cx="196" cy="191" r="1.3" opacity="0.75"/><circle cx="803" cy="505" r="0.7" opacity="0.30"/><circle cx="226" cy="588" r="1.7" opacity="0.50"/><circle cx="955" cy="210" r="0.6" opacity="0.82"/><circle cx="1233" cy="146" r="1.5" opacity="0.95"/><circle cx="289" cy="557" r="0.8" opacity="0.30"/><circle cx="1238" cy="94" r="1.5" opacity="0.87"/><circle cx="850" cy="427" r="1.6" opacity="0.39"/><circle cx="1189" cy="633" r="1.2" opacity="0.72"/><circle cx="1406" cy="598" r="0.7" opacity="0.28"/><circle cx="799" cy="384" r="1.0" opacity="0.50"/><circle cx="1144" cy="432" r="1.2" opacity="0.35"/><circle cx="871" cy="63" r="1.2" opacity="0.41"/><circle cx="1400" cy="338" r="0.8" opacity="0.36"/><circle cx="574" cy="168" r="0.5" opacity="0.44"/><circle cx="809" cy="310" r="0.8" opacity="0.42"/><circle cx="1183" cy="203" r="0.6" opacity="0.94"/><circle cx="1170" cy="524" r="1.1" opacity="0.49"/><circle cx="1413" cy="433" r="1.7" opacity="0.48"/><circle cx="148" cy="763" r="0.6" opacity="0.51"/><circle cx="579" cy="528" r="0.9" opacity="0.42"/><circle cx="146" cy="421" r="1.1" opacity="0.53"/><circle cx="579" cy="61" r="1.7" opacity="0.44"/><circle cx="164" cy="57" r="1.1" opacity="0.80"/><circle cx="608" cy="453" r="1.6" opacity="0.71"/><circle cx="1324" cy="591" r="1.2" opacity="0.33"/><circle cx="694" cy="242" r="1.6" opacity="0.97"/><circle cx="145" cy="631" r="1.3" opacity="0.78"/><circle cx="1166" cy="195" r="0.5" opacity="0.36"/><circle cx="332" cy="429" r="1.2" opacity="0.48"/><circle cx="129" cy="209" r="1.0" opacity="0.93"/><circle cx="731" cy="635" r="0.5" opacity="0.34"/><circle cx="759" cy="471" r="1.8" opacity="0.69"/><circle cx="836" cy="489" r="1.1" opacity="0.93"/><circle cx="479" cy="751" r="1.0" opacity="0.50"/><circle cx="281" cy="81" r="1.8" opacity="0.79"/><circle cx="1153" cy="606" r="0.8" opacity="0.45"/><circle cx="296" cy="433" r="0.5" opacity="0.85"/><circle cx="1183" cy="685" r="0.7" opacity="0.91"/><circle cx="884" cy="692" r="0.8" opacity="0.37"/><circle cx="247" cy="566" r="1.6" opacity="0.32"/><circle cx="593" cy="128" r="0.4" opacity="0.94"/><circle cx="1129" cy="522" r="1.3" opacity="0.97"/><circle cx="532" cy="525" r="0.6" opacity="0.33"/><circle cx="694" cy="391" r="0.9" opacity="0.86"/><circle cx="1380" cy="401" r="0.9" opacity="0.30"/><circle cx="754" cy="230" r="0.7" opacity="0.39"/><circle cx="545" cy="214" r="1.1" opacity="0.32"/><circle cx="1309" cy="232" r="0.5" opacity="0.92"/><circle cx="1399" cy="511" r="0.4" opacity="0.39"/><circle cx="503" cy="462" r="1.3" opacity="0.80"/><circle cx="1109" cy="542" r="1.3" opacity="0.29"/><circle cx="71" cy="637" r="1.5" opacity="0.81"/><circle cx="687" cy="394" r="1.7" opacity="0.27"/><circle cx="588" cy="346" r="0.5" opacity="0.58"/><circle cx="591" cy="734" r="1.0" opacity="0.98"/><circle cx="921" cy="472" r="1.2" opacity="0.68"/><circle cx="1301" cy="414" r="1.6" opacity="0.30"/><circle cx="1424" cy="464" r="1.8" opacity="0.35"/><circle cx="461" cy="662" r="1.5" opacity="0.58"/><circle cx="660" cy="575" r="0.8" opacity="0.64"/><circle cx="1381" cy="671" r="1.8" opacity="0.88"/><circle cx="1070" cy="663" r="0.7" opacity="0.80"/><circle cx="1017" cy="53" r="1.8" opacity="0.73"/><circle cx="1005" cy="647" r="1.7" opacity="0.73"/><circle cx="1179" cy="293" r="1.2" opacity="0.67"/><circle cx="1133" cy="359" r="1.1" opacity="0.90"/><circle cx="558" cy="203" r="1.0" opacity="0.90"/><circle cx="182" cy="301" r="1.3" opacity="0.82"/><circle cx="665" cy="740" r="1.6" opacity="0.59"/><circle cx="1078" cy="739" r="0.5" opacity="0.49"/><circle cx="38" cy="564" r="1.6" opacity="0.49"/><circle cx="866" cy="101" r="1.3" opacity="0.43"/><circle cx="439" cy="638" r="0.9" opacity="0.80"/><circle cx="855" cy="588" r="1.3" opacity="0.29"/><circle cx="1260" cy="261" r="1.3" opacity="0.50"/><circle cx="550" cy="273" r="1.0" opacity="0.78"/><circle cx="15" cy="386" r="1.2" opacity="0.65"/><circle cx="623" cy="414" r="1.7" opacity="0.90"/><circle cx="649" cy="458" r="0.6" opacity="0.86"/><circle cx="735" cy="293" r="0.6" opacity="0.54"/><circle cx="1294" cy="95" r="1.4" opacity="0.46"/><circle cx="75" cy="653" r="1.7" opacity="0.46"/><circle cx="225" cy="59" r="0.5" opacity="0.77"/><circle cx="423" cy="586" r="1.8" opacity="0.27"/><circle cx="1368" cy="1" r="0.4" opacity="0.37"/><circle cx="447" cy="496" r="1.2" opacity="0.96"/><circle cx="1391" cy="704" r="1.0" opacity="0.47"/><circle cx="394" cy="58" r="0.5" opacity="0.92"/><circle cx="980" cy="461" r="1.5" opacity="0.40"/><circle cx="886" cy="69" r="0.5" opacity="0.95"/><circle cx="605" cy="640" r="0.4" opacity="0.77"/><circle cx="722" cy="660" r="0.4" opacity="0.90"/><circle cx="1086" cy="479" r="1.8" opacity="0.80"/><circle cx="359" cy="340" r="1.8" opacity="0.67"/><circle cx="1005" cy="278" r="0.7" opacity="0.76"/><circle cx="1090" cy="548" r="1.8" opacity="0.65"/><circle cx="1379" cy="362" r="0.4" opacity="0.41"/><circle cx="11" cy="55" r="0.7" opacity="0.28"/><circle cx="1216" cy="200" r="1.3" opacity="0.49"/><circle cx="130" cy="695" r="1.4" opacity="0.65"/><circle cx="943" cy="675" r="1.3" opacity="0.78"/><circle cx="1125" cy="752" r="1.3" opacity="0.85"/><circle cx="1348" cy="752" r="0.6" opacity="0.89"/><circle cx="1059" cy="749" r="1.5" opacity="0.42"/><circle cx="911" cy="170" r="1.8" opacity="0.43"/><circle cx="103" cy="726" r="0.5" opacity="0.65"/><circle cx="1061" cy="65" r="1.3" opacity="0.60"/><circle cx="812" cy="632" r="1.7" opacity="0.32"/><circle cx="1149" cy="185" r="1.7" opacity="0.46"/><circle cx="1327" cy="321" r="1.1" opacity="0.76"/><circle cx="100" cy="235" r="1.0" opacity="0.35"/><circle cx="66" cy="35" r="1.3" opacity="0.69"/><circle cx="992" cy="446" r="1.0" opacity="0.38"/><circle cx="873" cy="387" r="0.8" opacity="0.44"/><circle cx="686" cy="173" r="1.3" opacity="0.62"/><circle cx="853" cy="660" r="0.5" opacity="0.61"/><circle cx="1253" cy="281" r="1.1" opacity="0.95"/><circle cx="76" cy="287" r="0.6" opacity="0.53"/><circle cx="289" cy="259" r="1.5" opacity="0.83"/><circle cx="697" cy="736" r="0.9" opacity="0.45"/><circle cx="719" cy="155" r="0.8" opacity="0.65"/><circle cx="566" cy="709" r="1.7" opacity="0.88"/><circle cx="630" cy="717" r="1.1" opacity="0.52"/><circle cx="235" cy="120" r="1.6" opacity="0.98"/><circle cx="1387" cy="449" r="1.0" opacity="0.32"/><circle cx="894" cy="526" r="1.5" opacity="0.60"/><circle cx="1376" cy="259" r="1.1" opacity="0.52"/><circle cx="648" cy="183" r="0.5" opacity="0.74"/><circle cx="710" cy="601" r="1.6" opacity="0.62"/><circle cx="1363" cy="132" r="0.5" opacity="0.84"/><circle cx="1192" cy="605" r="1.0" opacity="0.73"/><circle cx="1223" cy="247" r="0.6" opacity="0.63"/><circle cx="771" cy="698" r="0.4" opacity="0.59"/><circle cx="1077" cy="173" r="0.8" opacity="0.95"/><circle cx="1303" cy="267" r="1.6" opacity="0.45"/></svg>
+          <svg class="birds" viewBox="0 0 180 105" aria-hidden="true"><path d="M5 36q17 -5 25 9 3 -14 23 -21M77 16q12 -2 17 7 4 -10 16 -13m-54 67q11 -4 18 6 2 -11 16 -16" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+          <div class="intro">
+            <p class="hello">Hi, I’m</p>
+            <h1>Daniel<br>Cuevas<span>.</span></h1>
+            <p class="lede">I build software to see how things work. I make emulators, engineering tools and little worlds where you can break a network just to watch it heal.</p>
+            <div class="actions"><a class="cta" href="#work">Explore my work <span>↓</span></a><a href="#contact">Get in touch ↗</a></div>
           </div>
-          <div class="project-visual" aria-hidden="true">
-            <div class="diff-window">
-              <p><span>+</span> load case checked</p>
-              <p class="clean"><span>+</span> material found</p>
-              <p class="alert"><span>!</span> source recorded</p>
-              <strong>ENGINEERKIT TOOL</strong>
-            </div>
+          <div class="model">
+            <div id="world" tabindex="-1" role="group" aria-label="Flying workshop. Drag or use the left and right arrow keys to rotate. Home resets the view. Press F for a flyby."></div>
+            <span id="spin" aria-hidden="true"><span>⟳</span> Drag to rotate</span>
+            <button id="scope">✦ Look through telescope</button>
+            <dialog id="chart" aria-labelledby="starTitle">
+              <button id="dismiss" aria-label="Close star chart">×</button>
+              <h2 id="starTitle">Project sky</h2>
+              <p>Pick a star to find a project.</p>
+              <div class="chartGrid">
+                <div id="map"></div>
+                <div>
+                  <a id="chartDetail" aria-live="polite"></a>
+                  <button id="nextStar">Next star →</button>
+                </div>
+              </div>
+            </dialog>
           </div>
-        </article>
+        </section>
+        <section id="work">
+          <h2>Inside the workshop<span>.</span></h2>
+          <p class="scrubHint">Try the models. Some of them have a mind of their own.</p><div id="strip"><div class="exhibit" id="bench">
+            <div id="deckTrack"><figure id="deck"><div class="phase" aria-hidden="true">Dot Matrix Deck <span id="phase"></span></div><div id="screenBox">
+            <svg viewBox="0 0 620 560" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#101d51" stroke-width="2" stroke-linejoin="round" aria-hidden="true">
+<defs>
+  <pattern id="mesh" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M5 0H0V5" stroke="#173e42" opacity=".24" stroke-width=".7"/></pattern>
+  <linearGradient id="shell" x2=".8" y2="1"><stop stop-color="#758dff"/><stop offset=".6" stop-color="#405cff"/><stop offset="1" stop-color="#2945ed"/></linearGradient>
+  <linearGradient id="edge"><stop stop-color="#2339bb"/><stop offset=".76" stop-color="#182b90"/><stop offset=".8" stop-color="#314bd8"/><stop offset="1" stop-color="#526fff"/></linearGradient>
+  <rect id="case" x="-235" y="-130" width="470" height="260" rx="44"/>
+  <g id="bolt"><circle r="8" fill="#d9e5ff"/><path d="M-4 0H4M0 -4V4"/></g>
+  <g id="stud"><circle r="10" fill="#f9bf57"/><circle r="5" fill="#132850"/></g>
+  <g id="chip">
+    <path d="M-36 -29H36M-36 29H36M-36 -36V36M36 -36V36" stroke="#f1ce79" stroke-width="12" stroke-dasharray="3 4"/>
+    <rect x="-33" y="-33" width="66" height="66" rx="5" fill="#162545"/>
+    <path d="M-29 24V-29H29" stroke="#657696"/><circle cx="-22" cy="-21" r="3" fill="white"/>
+  </g>
+  <path id="pad" d="M-14 -39H14V-14H39V14H14V39H-14V14H-39V-14H-14Z"/>
+  <g id="button"><circle r="21" fill="#9e321a"/><circle cy="-5" r="20" fill="#ff682e"/><path d="M-15 -12Q-8 -25 8 -20" stroke="#ffcca2" stroke-width="3"/></g>
+  <g id="console">
+    <use href="#case" fill="url(#shell)"/>
+    <rect x="-230" y="-125" width="460" height="250" rx="40" stroke="#9fbaff"/>
+    <rect x="-124" y="-109" width="248" height="192" rx="18" fill="#121e48"/>
+    <rect x="-111" y="-96" width="222" height="165" rx="6" fill="#d8ff72"/>
+    <g stroke="none">
+      <path fill="#ff743a" d="M38 -72h27v6h9v9h6v25H22v-25h6v-9h10z"/>
+      <path fill="#86cb65" d="M-110 3h15v-13h16v-13h12v-14h13v-12h15v-12h14v12h12v13H0v14h13v14h14v14H39v12h70v48h-219Z"/>
+      <path fill="#f6ffbf" d="M-65 -36h12v-12h15v-12h13v12h12v13H0v13h-14v-8h-11v9h-11v-11h-12v9h-17z"/>
+      <path fill="#38866c" d="M-110 26h22V15h14V3h15v-9h12V5h15v12h11v9H0V14h12V1h14v-12h12v-12h12v-11h12v-11h14v12h10v10h14v11h10v79h-220Z"/>
+      <path fill="#183852" d="M-110 21h15v9h20v9h25v8h39v-6h24v-7h18V22h21V11h15V0h13v-11h15V0h15v67h-220Z"/>
+      <path fill="#c3fc81" d="M-79 -76h4v4h-4zM-8 -78h4v4h-4zM8 -55h4v4H8zM-39 52h30v4h-30zM-17 59h32v4h-32z"/>
+      <rect x="-110" y="-95" width="220" height="162" fill="url(#mesh)"/>
+    </g>
+    <g transform="translate(-178 -12)">
+      <circle r="48" fill="#233caf"/><use href="#pad" fill="#0e153b"/><use href="#pad" y="-6" fill="#29365b"/>
+      <path d="M-32 -15H-13V-43H12M15 -19H37" stroke="#8696b6"/><circle cy="-6" r="7"/>
+    </g>
+    <use href="#button" x="156" y="8"/><use href="#button" x="199" y="-28"/>
+    <path d="M-37 103h25m24 0h25" stroke-linecap="round" stroke-width="10"/>
+    <path d="M-37 100h25m24 0h25" stroke="#c5d4ff" stroke-linecap="round" stroke-width="6"/>
+    <path d="M150 65h49" stroke-dasharray="5 6" stroke-width="26"/>
+    <circle cx="-189" cy="-86" r="6" fill="#caff64"/>
+    <text x="-202" y="79" fill="white" stroke="none" font-family="monospace" font-size="19" font-weight="bold">DC–01</text>
+  </g>
+</defs>
+<g transform="translate(310 280)">
+  <g id="shadow" transform="translate(0 142)"><use href="#case" transform="matrix(.94 .32 -.61 .69 0 0)" fill="#233db5" opacity=".12" stroke="none"/></g>
+  <g id="base" transform="translate(0 100)">
+    <use href="#case" transform="translate(0 22) matrix(.94 .32 -.61 .69 0 0)" fill="url(#edge)" stroke="#101d51"/>
+<use href="#case" transform="translate(0 20) matrix(.94 .32 -.61 .69 0 0)" fill="url(#edge)" stroke="none"/>
+<use href="#case" transform="translate(0 18) matrix(.94 .32 -.61 .69 0 0)" fill="url(#edge)" stroke="none"/>
+<use href="#case" transform="translate(0 16) matrix(.94 .32 -.61 .69 0 0)" fill="url(#edge)" stroke="none"/>
+<use href="#case" transform="translate(0 14) matrix(.94 .32 -.61 .69 0 0)" fill="url(#edge)" stroke="none"/>
+<use href="#case" transform="translate(0 12) matrix(.94 .32 -.61 .69 0 0)" fill="url(#edge)" stroke="none"/>
+<use href="#case" transform="translate(0 10) matrix(.94 .32 -.61 .69 0 0)" fill="url(#edge)" stroke="none"/>
+<use href="#case" transform="translate(0 8) matrix(.94 .32 -.61 .69 0 0)" fill="url(#edge)" stroke="none"/>
+<use href="#case" transform="translate(0 6) matrix(.94 .32 -.61 .69 0 0)" fill="url(#edge)" stroke="none"/>
+<use href="#case" transform="translate(0 4) matrix(.94 .32 -.61 .69 0 0)" fill="url(#edge)" stroke="none"/>
+<use href="#case" transform="translate(0 2) matrix(.94 .32 -.61 .69 0 0)" fill="url(#edge)" stroke="none"/>
+    <g transform="matrix(.94 .32 -.61 .69 0 0)">
+      <use href="#case" fill="#5774ff"/>
+      <rect x="-218" y="-113" width="436" height="226" rx="33" fill="#243cb0"/>
+      <rect x="-129" y="-93" width="242" height="183" rx="12" fill="#a8bcee"/>
+      <path d="M130 -66h56" stroke="#678aff" stroke-width="6"/>
+<path d="M130 -48h56" stroke="#678aff" stroke-width="6"/>
+<path d="M130 -30h56" stroke="#678aff" stroke-width="6"/>
+<path d="M130 -12h56" stroke="#678aff" stroke-width="6"/>
+<path d="M130 6h56" stroke="#678aff" stroke-width="6"/>
+<path d="M130 24h56" stroke="#678aff" stroke-width="6"/>
+<path d="M130 42h56" stroke="#678aff" stroke-width="6"/>
+<path d="M130 60h56" stroke="#678aff" stroke-width="6"/>
+      <use href="#stud" x="-196" y="-96"/>
+<use href="#stud" x="196" y="-96"/>
+<use href="#stud" x="-196" y="96"/>
+<use href="#stud" x="196" y="96"/>
+    </g>
+  </g>
+  <path d="M-126 -130V-28 M243 8V95 M-243 0V105 M126 110V218" stroke-dasharray="5 6" stroke-width="1.5" opacity=".55" id="guides"/>
+  <g transform="matrix(.94 .32 -.61 .69 0 0)">
+    <rect x="-218" y="-109" width="436" height="224" rx="25" fill="#124856"/>
+    <rect x="-218" y="-116" width="436" height="224" rx="25" fill="#109681"/>
+    <g stroke="#81e6ae"><path d="M-195 -65h55l32 32h96l38 38h145"/>
+<path d="M-195 -53h59l32 32h96l38 38h141"/>
+<path d="M-195 -41h63l32 32h96l38 38h137"/>
+<path d="M-195 -29h67l32 32h96l38 38h133"/>
+<path d="M-195 -17h71l32 32h96l38 38h129"/>
+<path d="M-195 -5h75l32 32h96l38 38h125"/>
+<path d="M-195 7h79l32 32h96l38 38h121"/>
+<path d="M-195 19h83l32 32h96l38 38h117"/>
+    <path d="M-125 100h87l45 -45v-98l32 -32h130"/>
+<path d="M-125 92h83l45 -45v-98l32 -32h130"/>
+<path d="M-125 84h79l45 -45v-98l32 -32h130"/>
+<path d="M-125 76h75l45 -45v-98l32 -32h130"/>
+<path d="M-125 68h71l45 -45v-98l32 -32h130"/>
+<path d="M-125 60h67l45 -45v-98l32 -32h130"/></g>
+    <use href="#chip" x="-60" y="25"/><use href="#chip" x="75" y="-38"/>
+    <rect x="44" y="74" width="6" height="23" fill="#ffd17e" stroke="none"/>
+<rect x="54" y="74" width="6" height="23" fill="#ffd17e" stroke="none"/>
+<rect x="64" y="74" width="6" height="23" fill="#ffd17e" stroke="none"/>
+<rect x="74" y="74" width="6" height="23" fill="#ffd17e" stroke="none"/>
+<rect x="84" y="74" width="6" height="23" fill="#ffd17e" stroke="none"/>
+<rect x="94" y="74" width="6" height="23" fill="#ffd17e" stroke="none"/>
+<rect x="104" y="74" width="6" height="23" fill="#ffd17e" stroke="none"/>
+<rect x="114" y="74" width="6" height="23" fill="#ffd17e" stroke="none"/>
+<rect x="124" y="74" width="6" height="23" fill="#ffd17e" stroke="none"/>
+<rect x="134" y="74" width="6" height="23" fill="#ffd17e" stroke="none"/>
+<rect x="144" y="74" width="6" height="23" fill="#ffd17e" stroke="none"/>
+<rect x="154" y="74" width="6" height="23" fill="#ffd17e" stroke="none"/>
+<rect x="164" y="74" width="6" height="23" fill="#ffd17e" stroke="none"/>
+<rect x="174" y="74" width="6" height="23" fill="#ffd17e" stroke="none"/>
+    <rect x="-193" y="56" width="11" height="26" fill="#f0cb96"/>
+<rect x="-177" y="56" width="11" height="26" fill="#f0cb96"/>
+<rect x="-161" y="56" width="11" height="26" fill="#f0cb96"/>
+<rect x="-145" y="56" width="11" height="26" fill="#f0cb96"/>
+<rect x="-129" y="56" width="11" height="26" fill="#f0cb96"/>
+    <circle cx="167" cy="14" r="36" fill="#c8d9ed"/><circle cx="167" cy="14" r="28"/>
+    <use href="#stud" x="-196" y="-96"/>
+<use href="#stud" x="196" y="-96"/>
+<use href="#stud" x="-196" y="96"/>
+<use href="#stud" x="196" y="96"/>
+  </g>
+  <g id="lid" transform="translate(0 -126)">
+    <use href="#case" transform="translate(0 22) matrix(.94 .32 -.61 .69 0 0)" fill="url(#edge)" stroke="#101d51"/>
+<use href="#case" transform="translate(0 20) matrix(.94 .32 -.61 .69 0 0)" fill="url(#edge)" stroke="none"/>
+<use href="#case" transform="translate(0 18) matrix(.94 .32 -.61 .69 0 0)" fill="url(#edge)" stroke="none"/>
+<use href="#case" transform="translate(0 16) matrix(.94 .32 -.61 .69 0 0)" fill="url(#edge)" stroke="none"/>
+<use href="#case" transform="translate(0 14) matrix(.94 .32 -.61 .69 0 0)" fill="url(#edge)" stroke="none"/>
+<use href="#case" transform="translate(0 12) matrix(.94 .32 -.61 .69 0 0)" fill="url(#edge)" stroke="none"/>
+<use href="#case" transform="translate(0 10) matrix(.94 .32 -.61 .69 0 0)" fill="url(#edge)" stroke="none"/>
+<use href="#case" transform="translate(0 8) matrix(.94 .32 -.61 .69 0 0)" fill="url(#edge)" stroke="none"/>
+<use href="#case" transform="translate(0 6) matrix(.94 .32 -.61 .69 0 0)" fill="url(#edge)" stroke="none"/>
+<use href="#case" transform="translate(0 4) matrix(.94 .32 -.61 .69 0 0)" fill="url(#edge)" stroke="none"/>
+<use href="#case" transform="translate(0 2) matrix(.94 .32 -.61 .69 0 0)" fill="url(#edge)" stroke="none"/>
+    <g transform="matrix(.94 .32 -.61 .69 0 0)">
+      <use href="#console"/>
+ <g id="tileMount"></g>
+      <use href="#bolt" x="-209" y="-101"/>
+<use href="#bolt" x="209" y="-101"/>
+<use href="#bolt" x="-209" y="101"/>
+<use href="#bolt" x="209" y="101"/>
+    </g>
+  </g>
+</g></svg>
 
-        <article class="project project-green">
-          <div class="project-copy">
-            <p class="project-type">Showcase / Python / Agent tooling</p>
-            <h3>Agent Trace Workbench</h3>
-            <p>
-              A local workbench that records, replays, compares, and inspects
-              agent runs. It does not require a hosted trace service.
-            </p>
-            <ul aria-label="Technical highlights">
-              <li>Local traces</li>
-              <li>Run replay</li>
-              <li>Run comparison</li>
-              <li>No hosted service</li>
-            </ul>
-            <a href="https://github.com/DanielCuevas1208/agent-trace-workbench">
-              View project <span aria-hidden="true">-&gt;</span>
-            </a>
-          </div>
-          <div class="project-visual" aria-hidden="true">
-            <div class="network-map">
-              <span class="node n1"></span><span class="node n2"></span><span class="node n3"></span>
-              <span class="node n4"></span><span class="node n5"></span><span class="node n6"></span>
-              <span class="link l1"></span><span class="link l2"></span><span class="link l3"></span>
-              <span class="link l4"></span><span class="link l5"></span>
-              <b>03</b><small>replayable run</small>
-            </div>
-          </div>
-        </article>
+            <canvas id="pixels" aria-hidden="true"></canvas></div><figcaption hidden>
+              <button type="button" value="0">Assemble</button>
+              <input id="assembly" type="range" min="0" max="100" value="100" aria-label="Handheld console exploded view">
+              <button type="button" value="100">Take apart</button>
+            </figcaption>
+ <div class="playBar" hidden><button id="run" type="button">▶ Play Sky Run</button><button id="follow" type="button">Replay burst</button></div>
 
-        <article class="project project-pink">
-          <div class="project-copy">
-            <p class="project-type">Showcase / Go / Infrastructure</p>
-            <h3>Local-First Job Queue</h3>
-            <p>
-              A durable job queue built with Go and SQLite. Follow a job through
-              dispatch, retries and recovery after a worker stops.
-            </p>
-            <ul aria-label="Technical highlights">
-              <li>Worker leases</li>
-              <li>Priority aging</li>
-              <li>Crash recovery</li>
-              <li>Event history</li>
-            </ul>
-            <a href="https://github.com/DanielCuevas1208/local-first-job-queue">
-              View project <span aria-hidden="true">-&gt;</span>
-            </a>
+ <p id="feedback" aria-live="polite"></p>
+          </figure></div>
+<a class="feature" id="dot-matrix-deck" href="https://github.com/DanielCuevas1208/dot-matrix-deck">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 4h22v24H5zM9 8h14v10H9zM9 23h6m-3 -3v6m8 -2h1m2 -3h1"/></svg>
+            <div><h3>Dot Matrix Deck</h3><small>Zig</small></div>
+            <div><strong>How does a line of code become a pixel?</strong><p>Run a Game Boy test ROM and follow the CPU, timers and memory all the way to the display.</p></div>
+            <span aria-hidden="true">↗</span>
+          </a></div></div><div class="exhibit reverse"><figure class="network"><svg viewBox="0 0 500 300" aria-hidden="true">
+<defs>
+  <linearGradient id="bank" x2="0" y2="1"><stop stop-color="#41996d"/><stop offset="1" stop-color="#0b545b"/></linearGradient>
+  <g id="orchard">
+    <path d="M-92 2Q-87 56 0 60Q87 56 92 2" fill="url(#bank)"/>
+    <path d="M-85 20Q-54 55 0 52T85 20" stroke="#ffb345" stroke-width="4" fill="none"/>
+    <ellipse rx="93" ry="30" fill="#579c47"/>
+    <ellipse cy="-6" rx="93" ry="29" fill="#afda55"/>
+    <ellipse cy="-6" rx="54" ry="14" fill="#7eb745"/>
+    <path d="M-14 1Q-3 -40 -10 -53L-51 -96 -9 -71 -1 -142 11 -87 58 -117 12 -66 Q5 -23 14 2" fill="#92442b"/>
+    <path d="M0 -69L5 -25 3 -3 11 -5 8 -62 44 -107" fill="#d27137"/>
+    <g fill="#075954">
+      <circle cy="-121" r="57"/><circle cx="-36" cy="-96" r="42"/><circle cx="34" cy="-89" r="40"/>
+    </g>
+    <g fill="#09885b">
+      <circle cy="-133" r="53"/><circle cx="-36" cy="-106" r="42"/><circle cx="35" cy="-103" r="39"/>
+    </g>
+    <path d="M-72 -115Q-66 -149 -40 -148Q-17 -201 43 -156Q18 -171 -2 -147T-46 -129Q-57 -131 -72 -115" fill="#52b94e"/>
+    <g fill="#ffe888"><circle cx="-53" cy="-12" r="3"/><circle cx="66" cy="1" r="3"/><circle cx="40" cy="8" r="4"/></g>
+    <path d="M-66 -2l-4 -13 10 11 4 -10 1 14M39 -11l2 -9 6 8 8 -9 -1 11" fill="#23885d"/>
+    <use href="#citrus" x="-36" y="-118"/><use href="#citrus" x="25" y="-96"/>
+  </g>
+  <g id="citrus">
+    <path d="M-1 -9q-1 -11 12 -10 -3 11 -12 10" fill="#dbed5f"/>
+    <circle cy="2" r="12" fill="#964e23"/><circle r="12" fill="#ffad23"/><circle cx="-4" cy="-4" r="4" fill="#ffe26b"/>
+  </g>
+</defs>
+<path d="M113 157 Q250 10 387 157" fill="none" stroke="#125b5b" stroke-width="3" stroke-dasharray="6 9"/>
+<g transform="translate(104 207)"><use href="#orchard"/><g id="crop0"></g>
+  <text y="86" text-anchor="middle" fill="currentColor" font-size="20" font-weight="bold">Server A</text>
+</g>
+<g transform="translate(396 207)"><use href="#orchard"/><g id="crop1"></g>
+  <text y="86" text-anchor="middle" fill="currentColor" font-size="20" font-weight="bold">Server B</text>
+</g>
+<g class="packet"><rect x="-14" y="-9" width="28" height="19" rx="3" fill="#ffeaac" stroke="#143950" stroke-width="2"/><path d="M-13 -8L0 2 13 -8" fill="none" stroke="#143950" stroke-width="2"/></g>
+<g class="broken" stroke="#b93816" stroke-width="5" stroke-linecap="round"><path d="M241 74l18 18m0 -18l-18 18"/></g>
+</svg>
+<div class="grow"><button data-side="0">Grow on A</button><button data-side="1">Grow on B</button></div>
+<button id="linkToggle" class="cta">Cut the connection</button>
+<p role="status" id="sync">Both servers have the same fruit.</p>
+</figure><a class="feature" id="signal-garden" href="https://github.com/DanielCuevas1208/signal-garden">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 22l6 -13m4 0 6 13m-13 3h10M16 2a4 4 0 1 0 .1 0M7 21a4 4 0 1 0 .1 0M25 21a4 4 0 1 0 .1 0"/></svg>
+            <div><h3>Signal Garden</h3><small>Elixir</small></div>
+            <div><strong>What happens when two servers disagree?</strong><p>Cut the connection between replicas, write to both, then reconnect them and watch the messages arrive.</p></div>
+            <span aria-hidden="true">↗</span>
+          </a></div><a class="feature" id="engineer-mcp" href="https://github.com/DanielCuevas1208/engineer-mcp"><svg viewBox="0 0 100 100" class="postage" aria-hidden="true"><path d="M13 65h74v10H13z" fill="#19575b"/><path d="M23 59h54L50 21z" fill="#ffd547"/><path d="M16 65V24m68 41V24M16 30h68" stroke="#883a1d" stroke-width="3"/><g class="piston"><rect x="39" y="12" width="22" height="24" fill="#ec5328"/><path d="M43 13v23m14 -23v23" stroke="#ffe8bd" stroke-width="3"/><circle cx="50" cy="48" r="15" fill="#163d55"/><path d="M50 37v11l7 5" stroke="#fff3ce" stroke-width="3" fill="none"/></g></svg>
+            <div><h3>EngineerMCP</h3><small>TypeScript</small></div>
+            <div><strong>Can you check an agent’s math?</strong><p>Inspect the units, assumptions and source references behind a mechanical engineering calculation.</p></div>
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a class="feature" id="agent-trace-workbench" href="https://github.com/DanielCuevas1208/agent-trace-workbench"><svg viewBox="0 0 100 100" class="postage" aria-hidden="true"><rect x="12" y="18" width="76" height="58" rx="9" fill="#1a3a53"/><rect x="18" y="24" width="64" height="46" rx="5" fill="#0e5d66"/><path d="M21 48h13l6-13 8 25 10-21 6 9h15" stroke="#d3ff66" stroke-width="4" fill="none"/><rect class="trace" x="24" y="27" width="3" height="39" fill="#fff3ce"/><path d="M35 80h30" stroke="#1a3a53" stroke-width="6"/></svg>
+            <div><h3>Agent Trace Workbench</h3><small>Python</small></div>
+            <div><strong>Where did the agent go off course?</strong><p>Record two runs locally and replay their tool calls side by side to find the first difference.</p></div>
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a class="feature" id="cinderstore" href="https://github.com/DanielCuevas1208/cinderstore"><svg viewBox="0 0 100 100" class="postage" aria-hidden="true"><g fill="#1e4662"><rect x="18" y="50" width="64" height="23" rx="5"/><ellipse cx="50" cy="72" rx="32" ry="10"/></g><ellipse cx="50" cy="54" rx="32" ry="11" fill="#81cbd9"/><g class="disk"><path d="M18 28v14a32 10 0 0 0 64 0V28Z" fill="#da4926"/><ellipse cx="50" cy="28" rx="32" ry="11" fill="#ffb044"/><ellipse cx="50" cy="28" rx="9" ry="4" fill="#183847"/></g><circle cx="66" cy="65" r="4" fill="#ffe668"/></svg>
+            <div><h3>Cinderstore</h3><small>Crystal</small></div>
+            <div><strong>What survives a restart?</strong><p>Follow a write from the log into sorted files in an embedded key-value store. Take a snapshot before the next change.</p></div>
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a class="feature" id="local-first-job-queue" href="https://github.com/DanielCuevas1208/local-first-job-queue"><svg viewBox="0 0 100 100" class="postage" aria-hidden="true"><rect x="8" y="52" width="84" height="21" rx="10" fill="#183b55"/><path d="M18 62h64" stroke="#73d1cb" stroke-width="9" stroke-dasharray="8 5"/><g class="parcel"><rect x="17" y="25" width="34" height="27" rx="3" fill="#e95126"/><path d="M34 25v27M17 38h34" stroke="#ffe4a0" stroke-width="5"/></g></svg>
+            <div><h3>Local-First Job Queue</h3><small>Go</small></div>
+            <div><strong>What if a worker stops mid-job?</strong><p>Trace a job through dispatch, retries and recovery in a durable queue built with Go and SQLite.</p></div>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </section>
+        <section id="index">
+          <div class="bar">
+            <h2>Project index</h2>
+            <input hidden type="search" placeholder="Search projects or languages" aria-label="Search projects or languages">
           </div>
-          <div class="project-visual" aria-hidden="true">
-            <div class="queue-map">
-              <div class="queue-row"><i></i><span>queued</span><b>01</b></div>
-              <div class="queue-row active"><i></i><span>leased</span><b>02</b></div>
-              <div class="queue-row"><i></i><span>retried</span><b>03</b></div>
-              <div class="queue-row"><i></i><span>completed</span><b>04</b></div>
-              <small>job history</small>
-            </div>
-          </div>
-        </article>
+          <p role="status"></p>
+          <div id="dispatch" hidden>
+  <div id="engine">
+    <div class="rivets" aria-hidden="true"></div>
+    <div class="panel">
+      <div class="plate"><img src="assets/mark.svg" alt="" width="40" height="40">Cuevas Air</div>
+      <div class="readout"><span>Flight</span><b id="dial"></b></div>
+      <div class="arrows"><button id="prev" aria-label="Previous project">←</button><button id="next" aria-label="Next project">→</button></div>
+    </div>
+    <div class="mouth"></div>
+    <button id="handle" aria-label="Pick a surprise project" title="Pull or click for a surprise project">
+      <span id="grip"><i></i></span>
+      <strong>Surprise me</strong>
+    </button>
+  </div>
+  <div class="tray">
+    <a id="pass" aria-live="polite">
+      <div class="stamp">
+        <svg viewBox="0 0 120 120" aria-hidden="true">
+          <circle cx="60" cy="60" r="54"/><circle cx="60" cy="60" r="48" stroke-dasharray="2 3"/>
+          <path d="M11 63h28m42 0h28M15 69h23m44 0h23M18 75h20m44 0h20"/>
+          <path d="M58 31q2-6 4 0l3 20 23 10v5l-23-4-2 18 8 5v3l-11-2-11 2v-3l8-5-2-18-23 4v-5l23-10z" fill="currentColor" />
+        </svg>
+        <b id="serial"></b>
+      </div>
+      <div class="ticketText"><small id="route"></small><strong id="dest"></strong><p id="excerpt"></p></div>
+      <div class="stub"><i></i>View on GitHub ↗</div>
+    </a>
+  </div>
+</div>
 
-        <article class="project project-blue">
-          <div class="project-copy">
-            <p class="project-type">Showcase / Elixir / Distributed systems</p>
-            <h3>Signal Garden</h3>
-            <p>
-              A repeatable simulator that shows delay, partitions, retries,
-              crashes, and eventual convergence.
-            </p>
-            <ul aria-label="Technical highlights">
-              <li>Deterministic scenarios</li>
-              <li>Logical time</li>
-              <li>Fault injection</li>
-              <li>Live network view</li>
-            </ul>
-            <a href="https://github.com/DanielCuevas1208/signal-garden">
-              View project <span aria-hidden="true">-&gt;</span>
-            </a>
-          </div>
-          <div class="project-visual" aria-hidden="true">
-            <div class="network-map">
-              <span class="node n1"></span><span class="node n2"></span><span class="node n3"></span>
-              <span class="node n4"></span><span class="node n5"></span><span class="node n6"></span>
-              <span class="link l1"></span><span class="link l2"></span><span class="link l3"></span>
-              <span class="link l4"></span><span class="link l5"></span>
-              <b>01</b><small>replayable run</small>
-            </div>
-          </div>
-        </article>
-
-        <article class="project project-yellow">
-          <div class="project-copy">
-            <p class="project-type">Showcase / Zig / Emulation</p>
-            <h3>Dot Matrix Deck</h3>
-            <p>
-              A Game Boy emulator workbench with an SM83 CPU, memory bus, timers,
-              pixel pipeline, and headless runner. Hardware support is incomplete.
-            </p>
-            <ul aria-label="Technical highlights">
-              <li>SM83 CPU</li>
-              <li>Memory bus</li>
-              <li>Pixel pipeline</li>
-              <li>Headless runner</li>
-            </ul>
-            <a href="https://github.com/DanielCuevas1208/dot-matrix-deck">
-              View project <span aria-hidden="true">-&gt;</span>
-            </a>
-          </div>
-          <div class="project-visual" aria-hidden="true">
-            <div class="route-map">
-              <span class="route r1"></span><span class="route r2"></span>
-              <span class="route r3"></span>
-              <span class="stop s1"></span><span class="stop s2"></span>
-              <span class="stop s3"></span><span class="stop s4"></span>
-              <b>04</b><small>headless test</small>
-            </div>
-          </div>
-        </article>
-
-        <article class="project project-pink">
-          <div class="project-copy">
-            <p class="project-type">Showcase / Crystal / Storage engine</p>
-            <h3>Cinderstore</h3>
-            <p>
-              An embedded key-value store with a write-ahead log, sorted data
-              files, snapshots, and level-based compaction.
-            </p>
-            <ul aria-label="Technical highlights">
-              <li>Embedded API</li>
-              <li>Write-ahead log</li>
-              <li>Sorted data files</li>
-              <li>Level compaction</li>
-            </ul>
-            <a href="https://github.com/DanielCuevas1208/cinderstore">
-              View project <span aria-hidden="true">-&gt;</span>
-            </a>
-          </div>
-          <div class="project-visual" aria-hidden="true">
-            <div class="route-map">
-              <span class="route r1"></span><span class="route r2"></span>
-              <span class="route r3"></span>
-              <span class="stop s1"></span><span class="stop s2"></span>
-              <span class="stop s3"></span><span class="stop s4"></span>
-              <b>05</b><small>storage merge</small>
-            </div>
-          </div>
-        </article>
-
-        <div class="project-list" id="github-showcase" hidden>
-          <div class="showcase-stack" id="github-showcase-projects"></div>
-        </div>
-      </section>
-
-      <section class="fresh" id="supporting" aria-labelledby="supporting-title" hidden>
-        <div class="section-heading">
-          <p class="eyebrow">Supporting projects</p>
-          <h2 id="supporting-title">Smaller tools,<br>useful on their own.</h2>
-        </div>
-        <div class="project-shelf" id="github-supporting-projects"></div>
-      </section>
-
-      <section class="more">
-        <div class="orbit" aria-hidden="true"><span>*</span></div>
-        <p class="eyebrow">There is more to explore.</p>
-        <h2>Twelve small experiments,<br>one Toybox.</h2>
-        <a class="action" href="https://github.com/DanielCuevas1208/toybox">
-          Explore Toybox <span aria-hidden="true">-&gt;</span>
-        </a>
-      </section>
-    </main>
-
-    <footer>
-      <span>Made by Daniel - 2026</span>
-      <a href="#top">Back to top ^</a>
-    </footer>
-  </body>
+          <details id="manifest" open><summary>Project directory</summary><div id="list">
+            <a href="https://github.com/DanielCuevas1208/driftlog"><b>driftlog ↗</b><small>Gleam</small><span>A Gleam library of conflict-free replicated data types. Two peers edit the same data offline and then merge without conflicts.</span></a>
+            <a href="https://github.com/DanielCuevas1208/engineering-design-assistant"><b>engineering-design-assistant ↗</b><small>Dart</small><span>A local tool that stores typed engineering requirements and checks units and constraints. It provides a Flutter app, a CLI, and an MCP server.</span></a>
+            <a href="https://github.com/DanielCuevas1208/gatework"><b>gatework ↗</b><small>Haskell</small><span>An event-driven digital-logic simulator. It reads plain-text netlists and writes VCD waveform files and text reports.</span></a>
+            <a href="https://github.com/DanielCuevas1208/gtfs-accessibility-auditor"><b>gtfs-accessibility-auditor ↗</b><small>TypeScript</small><span>A CLI that audits GTFS wheelchair data and route-level gaps. It writes JSON and HTML reports.</span></a>
+            <a href="https://github.com/DanielCuevas1208/query-plan-playground"><b>query-plan-playground ↗</b><small>Java</small><span>A database learning tool that turns query plans into interactive trees and explains common scan, join, sort, and index decisions.</span></a>
+            <a href="https://github.com/DanielCuevas1208/shader-sketchbook"><b>shader-sketchbook ↗</b><small>C++</small><span>A compact graphics playground for learning shader techniques through live examples, small experiments, and visual regression captures.</span></a>
+            <a href="https://github.com/DanielCuevas1208/sprout-lang"><b>sprout-lang ↗</b><small>Go</small><span>A small programming language with an interpreter and a bytecode virtual machine. It supports file modules, imports, exports, and cycle checks.</span></a>
+            <a href="https://github.com/DanielCuevas1208/tiny-anomaly-lab"><b>tiny-anomaly-lab ↗</b><small>Python</small><span>An explainable anomaly-detection workbench for small time-series datasets with reproducible experiments and a browser-based report.</span></a>
+            <a href="https://github.com/DanielCuevas1208/tumble-lab"><b>tumble-lab ↗</b><small>Lua</small><span>A deterministic 2D rigid-body simulation lab with collision handling and a headless runner. Interactive presentation is planned.</span></a>
+            <a href="https://github.com/DanielCuevas1208/web-a11y-regression-guard"><b>web-a11y-regression-guard ↗</b><small>TypeScript</small><span>A CI-oriented tool that compares accessibility scans between two builds and blocks only newly introduced, evidence-backed regressions.</span></a>
+          </div></details>
+        </section>
+        <a class="toy" href="https://github.com/DanielCuevas1208/toybox"><img src="assets/mark.svg" width="54" height="54" alt="">Explore Toybox ↗<span>Twelve smaller experiments in one repository.</span></a>
+        <section id="about">
+          <h2>Why I build<span>.</span></h2>
+          <p>I like the moment a question turns into something I can poke at. If two servers lose touch, I want to pull the plug myself and watch what happens when they reconnect.</p>
+          <p>That’s the thread between my engineering tools, graphics experiments and tiny languages. I want to make the hidden parts visible enough for someone else to play with, too.</p>
+        </section>
+        <details id="curious">
+          <summary>What else I’m curious about</summary>
+          <p><span>compilers</span> <span>robotics</span> <span>graphics</span> <span>security</span> <span>data</span> <span>finance</span> <span>LLM fine-tuning</span> <span>web design</span> <span>software design</span> <span>agent harnesses</span> <span>distributed systems</span> <span>computer vision</span> <span>embedded systems</span> <span>game development</span> <span>databases</span> <span>reverse engineering</span> <span>data science</span> <span>mobile apps</span> <span>creative coding</span> <span>operating systems</span> <span>simulation</span> <span>developer tools</span> <span>networks</span> <span>quantitative systems</span> <span>audio software</span> <span>human-computer interaction</span> <span>machine learning</span> <span>privacy engineering</span> <span>language tooling</span> <span>scientific computing</span> <span>cloud infrastructure</span> <span>protocol design</span> <span>AR and spatial computing</span> <span>information visualization</span> <span>digital fabrication</span></p>
+        </details>
+      </main>
+      <footer id="contact">
+        <button id="launch" type="button" aria-label="Throw the paper plane"><svg class="post" viewBox="0 0 420 250" aria-hidden="true">
+          <path d="M8 182C43 42 174 176 119 209S42 133 170 119Q236 112 266 76" stroke="currentColor" fill="none" stroke-width="3" stroke-dasharray="9 8"/>
+          <g class="plane">
+            <path d="M191 33 395 14 275 173 265 92Z" fill="#ff5625"/>
+            <path d="M265 92 395 14 280 125 238 152Z" fill="#912b13"/>
+            <path d="M265 92 395 14 284 110 238 152Z" fill="#ffba37"/>
+          </g>
+        </svg><span>Pull back &amp; release</span></button>
+        <h2>What are you<br>curious about<span>?</span></h2>
+        <p>Tell me about a project, a role, or a question you can’t put down.</p>
+        <a href="mailto:daniel.awesome08@gmail.com">daniel.awesome08@gmail.com</a> <button id="copy">Copy email</button>
+        <div><a href="https://github.com/DanielCuevas1208">GitHub ↗</a><a href="#top">Back to the sky ↑</a></div>
+      </footer>
+    </div>
+  <dialog id="arcade" aria-labelledby="arcadeName">
+  <div class="consoleTop"><strong id="arcadeName">Sky Run</strong><span>DC · 01</span><button id="flightSound" aria-pressed="false">Sound off</button><button id="exitFlight" aria-label="Exit Sky Run">✕</button></div>
+  <canvas id="flight" width="480" height="320" tabindex="0" aria-label="Sky Run. Move the mouse, swipe or use arrow keys or WASD to fly. Auto-fire. Space clears bullets. Shift slows movement. F toggles precision. P pauses."></canvas>
+  <div id="flightPad" hidden aria-hidden="true">↔ &nbsp; Swipe here to steer &nbsp; ↕</div>
+  <div class="consoleBottom">
+    <button id="pauseFlight">Pause</button><button id="startFlight">Launch</button><button id="focusFlight" aria-pressed="false">Focus</button><button id="pulseFlight">Pulse × 3</button>
+  </div>
+  <p id="flightNote" role="status"></p>
+</dialog>
+</body>
 </html>
