@@ -4,9 +4,521 @@
   "finalUrl": "https://xn--gck1f423k.xn--1bvt37a.tools/race/vsevents/chm2/factor/runner",
   "eventKey": "chm2",
   "style": "runner",
-  "fetchedAt": "2026-12-01T00:19:16.313Z",
-  "pageTitle": "【2027/01】チャンピオンズミーティングの因子周回（逃げ） | U-tools（ウマ娘攻略ツール集）",
+  "fetchedAt": "2026-12-30T18:40:58.464Z",
+  "pageTitle": "【2026/12】チャンピオンズミーティングの因子周回（逃げ） | U-tools（ウマ娘攻略ツール集）",
   "cards": [
+    {
+      "id": 30331,
+      "ev": true,
+      "name": "ツルマルツヨシ",
+      "title": "[ゆく年くる年、健やかに]",
+      "color": "8F4DAC",
+      "rarity": 3,
+      "hintLv": 3,
+      "command": 4,
+      "hintSkillIds": [
+        200512,
+        201661,
+        200462,
+        202032,
+        202172,
+        202792,
+        202802,
+        203032,
+        203472,
+        204812
+      ],
+      "randomSkillInfos": [
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 201402
+                  }
+                ]
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        }
+      ],
+      "sequenceSkillInfos": [
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 203031
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 30330,
+      "ev": false,
+      "name": "メジロブライト",
+      "title": "[春待月、恵風吹きて]",
+      "color": "45C5C1",
+      "rarity": 3,
+      "hintLv": 4,
+      "command": 4,
+      "hintSkillIds": [
+        201591,
+        200382,
+        201611,
+        202552,
+        202722,
+        203362,
+        203662,
+        203512,
+        204122,
+        204853,
+        204863,
+        204902,
+        204792
+      ],
+      "randomSkillInfos": [
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 200742
+                  }
+                ]
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        }
+      ],
+      "sequenceSkillInfos": [
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 202662
+                  }
+                ]
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 204222
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 2,
+                    "skillId": 202721
+                  },
+                  {
+                    "hintLv": 2,
+                    "skillId": 203511
+                  }
+                ],
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 202721
+                  },
+                  {
+                    "hintLv": 1,
+                    "skillId": 203511
+                  }
+                ]
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 2,
+                    "skillId": 202721
+                  },
+                  {
+                    "hintLv": 2,
+                    "skillId": 203661
+                  }
+                ],
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 202721
+                  },
+                  {
+                    "hintLv": 1,
+                    "skillId": 203661
+                  }
+                ]
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 2,
+                    "skillId": 202721
+                  },
+                  {
+                    "hintLv": 2,
+                    "skillId": 204901
+                  }
+                ],
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 202721
+                  },
+                  {
+                    "hintLv": 1,
+                    "skillId": 204901
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 30329,
+      "ev": false,
+      "name": "カツラギエース",
+      "title": "[紅蓮を纏いて]",
+      "color": "7db0e0",
+      "rarity": 3,
+      "hintLv": 2,
+      "command": 1,
+      "hintSkillIds": [
+        200722,
+        201102,
+        201112,
+        202652,
+        202742,
+        202602,
+        203052,
+        203432,
+        202692,
+        203642,
+        204042,
+        204222,
+        204472,
+        204722,
+        204692,
+        204842
+      ],
+      "randomSkillInfos": [
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 201601
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "sequenceSkillInfos": [
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 201591
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 2,
+                    "skillId": 203381
+                  },
+                  {
+                    "hintLv": 5,
+                    "skillId": 203382
+                  },
+                  {
+                    "hintLv": 2,
+                    "skillId": 204841
+                  }
+                ],
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 203381
+                  },
+                  {
+                    "hintLv": 1,
+                    "skillId": 203382
+                  },
+                  {
+                    "hintLv": 1,
+                    "skillId": 204841
+                  }
+                ]
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 2,
+                    "skillId": 203391
+                  },
+                  {
+                    "hintLv": 5,
+                    "skillId": 203392
+                  },
+                  {
+                    "hintLv": 2,
+                    "skillId": 204841
+                  }
+                ],
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 203391
+                  },
+                  {
+                    "hintLv": 1,
+                    "skillId": 203392
+                  },
+                  {
+                    "hintLv": 1,
+                    "skillId": 204841
+                  }
+                ]
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 2,
+                    "skillId": 203141
+                  },
+                  {
+                    "hintLv": 5,
+                    "skillId": 203142
+                  },
+                  {
+                    "hintLv": 2,
+                    "skillId": 204841
+                  }
+                ],
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 203141
+                  },
+                  {
+                    "hintLv": 1,
+                    "skillId": 203142
+                  },
+                  {
+                    "hintLv": 1,
+                    "skillId": 204841
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": 30327,
       "ev": true,
@@ -26,8 +538,88 @@
         203012,
         203922
       ],
-      "randomSkillInfos": [],
-      "sequenceSkillInfos": []
+      "randomSkillInfos": [
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 204272
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "sequenceSkillInfos": [
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 200973
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": 30326,
@@ -53,8 +645,118 @@
         204432,
         204782
       ],
-      "randomSkillInfos": [],
-      "sequenceSkillInfos": []
+      "randomSkillInfos": [
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 200472
+                  }
+                ]
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        }
+      ],
+      "sequenceSkillInfos": [
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 203252
+                  }
+                ]
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 2,
+                    "skillId": 202421
+                  },
+                  {
+                    "hintLv": 1,
+                    "skillId": 204781
+                  }
+                ]
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 202561
+                  },
+                  {
+                    "hintLv": 2,
+                    "skillId": 204781
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": 30325,
@@ -80,8 +782,97 @@
         204412,
         204692
       ],
-      "randomSkillInfos": [],
-      "sequenceSkillInfos": []
+      "randomSkillInfos": [
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 202472
+                  }
+                ]
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        }
+      ],
+      "sequenceSkillInfos": [
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 204002
+                  }
+                ]
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 203221
+                  },
+                  {
+                    "hintLv": 2,
+                    "skillId": 204821
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": 30324,
@@ -51563,10 +52354,50 @@
       "iconId": 20011,
       "skillPt": 180
     },
+    "204841": {
+      "name": "新風の旗印",
+      "iconId": 20012,
+      "skillPt": 160
+    },
+    "204842": {
+      "name": "先触れ",
+      "iconId": 20011,
+      "skillPt": 160
+    },
+    "204852": {
+      "name": "芝直線◎",
+      "iconId": 20011,
+      "skillPt": 110
+    },
+    "204853": {
+      "name": "芝直線○",
+      "iconId": 20011,
+      "skillPt": 100
+    },
+    "204862": {
+      "name": "芝コーナー◎",
+      "iconId": 20011,
+      "skillPt": 110
+    },
+    "204863": {
+      "name": "芝コーナー○",
+      "iconId": 20011,
+      "skillPt": 100
+    },
     "204892": {
       "name": "直情",
       "iconId": 20011,
       "skillPt": 190
+    },
+    "204901": {
+      "name": "万事快調",
+      "iconId": 20012,
+      "skillPt": 180
+    },
+    "204902": {
+      "name": "手ごたえ上々",
+      "iconId": 20011,
+      "skillPt": 180
     },
     "204911": {
       "name": "ワイルドハント",
@@ -51602,6 +52433,16 @@
       "name": "閃脚気鋭・序",
       "iconId": 20041,
       "skillPt": 100
+    },
+    "204951": {
+      "name": "沸き立つ感情",
+      "iconId": 20012,
+      "skillPt": 180
+    },
+    "204952": {
+      "name": "想いのままに",
+      "iconId": 20011,
+      "skillPt": 180
     },
     "210011": {
       "name": "アオハル燃焼・速",
@@ -51856,988 +52697,929 @@
   },
   "courseEffectSet": {
     "base": {
-      "effect": 0.29788422500000006,
+      "effect": 0.31553877500000005,
       "point": 170
     },
     "effects": {
-      "200021": {
+      "200011": {
         "point": 200,
-        "effect": 0.716,
-        "baseId": 200022
+        "effect": 0.647,
+        "baseId": 200012
       },
-      "200022": {
+      "200012": {
         "point": 90,
-        "effect": 0.479
+        "effect": 0.433
       },
-      "200024": {
+      "200014": {
         "point": 330,
-        "effect": 0.869,
-        "baseId": 200022
+        "effect": 0.889,
+        "baseId": 200012
       },
-      "200161": {
+      "200151": {
         "point": 200,
-        "effect": 0.15,
-        "baseId": 200162
+        "effect": 0.24,
+        "baseId": 200152
       },
-      "200162": {
+      "200152": {
         "point": 90,
-        "effect": 0.101
+        "effect": 0.162
       },
-      "200164": {
+      "200154": {
         "point": 330,
-        "effect": 0.869,
-        "baseId": 200162
+        "effect": 0.889,
+        "baseId": 200152
       },
-      "200171": {
+      "200201": {
         "point": 200,
-        "effect": 0.716,
-        "baseId": 200172
+        "effect": 0.647,
+        "baseId": 200202
       },
-      "200172": {
+      "200202": {
         "point": 90,
-        "effect": 0.479
+        "effect": 0.433
       },
-      "200174": {
+      "200204": {
         "point": 330,
-        "effect": 0.869,
-        "baseId": 200172
+        "effect": 0.889,
+        "baseId": 200202
       },
-      "200221": {
+      "200211": {
         "point": 200,
-        "effect": 0.101,
-        "baseId": 200222
+        "effect": 0.097,
+        "baseId": 200212
       },
-      "200222": {
+      "200212": {
         "point": 90,
-        "effect": 0.067
+        "effect": 0.065
       },
       "200261": {
         "point": 200,
-        "effect": 0.451,
+        "effect": 0.408,
         "baseId": 200262
       },
       "200262": {
         "point": 90,
-        "effect": 0.302
+        "effect": 0.273
       },
       "200271": {
         "point": 200,
-        "effect": 0.95,
+        "effect": 0.86,
         "baseId": 200272
       },
       "200272": {
         "point": 90,
-        "effect": 0.716
+        "effect": 0.647
       },
       "200281": {
         "point": 200,
-        "effect": 0.15,
+        "effect": 0.24,
         "baseId": 200282
       },
       "200282": {
         "point": 90,
-        "effect": 0.101
+        "effect": 0.162
       },
       "200291": {
         "point": 200,
-        "effect": 0.101,
+        "effect": 0.097,
         "baseId": 200292
       },
       "200292": {
         "point": 90,
-        "effect": 0.067
+        "effect": 0.065
       },
       "200301": {
         "point": 200,
-        "effect": 0.716,
+        "effect": 0.647,
         "baseId": 200302
       },
       "200302": {
         "point": 90,
-        "effect": 0.479
+        "effect": 0.433
       },
       "200331": {
         "point": 360,
-        "effect": 0.912,
+        "effect": 0.927,
         "baseId": 200332
       },
       "200332": {
         "point": 180,
-        "effect": 0.399
+        "effect": 0.404
       },
       "200341": {
         "point": 360,
-        "effect": 0.258,
+        "effect": 0.054,
         "baseId": 200342
       },
       "200342": {
         "point": 180,
-        "effect": 0.152
+        "effect": 0.033
       },
       "200361": {
         "point": 340,
-        "effect": 1.059,
+        "effect": 1.129,
         "baseId": 200362
       },
       "200362": {
         "point": 170,
-        "effect": 0.462
+        "effect": 0.496
       },
       "200371": {
         "point": 340,
-        "effect": 0.512,
+        "effect": 0.882,
         "baseId": 200372
       },
       "200372": {
         "point": 170,
-        "effect": 0.024
+        "effect": 0.228
       },
       "200461": {
         "point": 340,
-        "effect": 0.738,
+        "effect": 0.775,
         "baseId": 200462
       },
       "200462": {
         "point": 170,
-        "effect": 0.322
+        "effect": 0.341
       },
       "200491": {
         "point": 300,
-        "effect": 0.267,
+        "effect": 0.57,
         "baseId": 200492
       },
       "200492": {
         "point": 150,
-        "effect": 0.164
+        "effect": 0.356
       },
       "200511": {
         "point": 340,
-        "effect": 0.764,
+        "effect": 0.819,
         "baseId": 200512
       },
       "200512": {
         "point": 170,
-        "effect": 0.338
+        "effect": 0.356
       },
       "200531": {
         "point": 240,
-        "effect": 1.012,
+        "effect": 0.792,
         "baseId": 200532
       },
       "200532": {
         "point": 120,
-        "effect": 0.581
+        "effect": 0.475
       },
       "200541": {
         "point": 360,
-        "effect": 1.266,
+        "effect": 1.355,
         "baseId": 200542
       },
       "200542": {
         "point": 180,
-        "effect": 0.551
+        "effect": 0.59
       },
-      "200551": {
-        "point": 360,
-        "effect": 0.174,
-        "baseId": 200552
-      },
-      "200552": {
-        "point": 180,
-        "effect": 0.107
-      },
-      "200721": {
+      "200751": {
         "point": 320,
-        "effect": 1.017,
-        "baseId": 200722
+        "effect": 1.026,
+        "baseId": 200752
       },
-      "200722": {
+      "200752": {
         "point": 160,
-        "effect": 0.445
+        "effect": 0.446
       },
-      "200731": {
+      "200761": {
         "point": 320,
-        "effect": 0.822,
-        "baseId": 200732
+        "effect": 0.62,
+        "baseId": 200762
       },
-      "200732": {
+      "201171": {
+        "point": 210,
+        "effect": 0.816,
+        "baseId": 201172
+      },
+      "201172": {
+        "point": 100,
+        "effect": 0.496
+      },
+      "201173": {
+        "point": 360,
+        "effect": 1.129,
+        "baseId": 201172
+      },
+      "201181": {
+        "point": 210,
+        "effect": 0.846,
+        "baseId": 201182
+      },
+      "201182": {
+        "point": 100,
+        "effect": 0.511
+      },
+      "201183": {
+        "point": 360,
+        "effect": 1.176,
+        "baseId": 201182
+      },
+      "201191": {
+        "point": 320,
+        "effect": 1.355,
+        "baseId": 201192
+      },
+      "201192": {
         "point": 160,
-        "effect": 0.358
+        "effect": 0.59
       },
-      "201101": {
-        "point": 210,
-        "effect": 0.763,
-        "baseId": 201102
+      "201211": {
+        "point": 320,
+        "effect": 0.952,
+        "baseId": 201212
       },
-      "201102": {
-        "point": 100,
-        "effect": 0.462
-      },
-      "201103": {
-        "point": 360,
-        "effect": 1.059,
-        "baseId": 201102
-      },
-      "201111": {
-        "point": 210,
-        "effect": 0.827,
-        "baseId": 201112
-      },
-      "201112": {
-        "point": 100,
-        "effect": 0.5
-      },
-      "201113": {
-        "point": 360,
-        "effect": 1.146,
-        "baseId": 201112
-      },
-      "201131": {
-        "point": 280,
-        "effect": 0.194,
-        "baseId": 201132
-      },
-      "201132": {
-        "point": 140,
-        "effect": 0.141
+      "201212": {
+        "point": 160,
+        "effect": 0.421
       },
       "201241": {
         "point": 270,
-        "effect": 0.763,
+        "effect": 0.816,
         "baseId": 201242
       },
       "201242": {
         "point": 130,
-        "effect": 0.462
+        "effect": 0.496
       },
       "201243": {
         "point": 420,
-        "effect": 1.059,
+        "effect": 1.129,
         "baseId": 201242
       },
       "201251": {
         "point": 270,
-        "effect": 0.827,
+        "effect": 0.846,
         "baseId": 201252
       },
       "201252": {
         "point": 130,
-        "effect": 0.5
+        "effect": 0.511
       },
       "201253": {
         "point": 420,
-        "effect": 1.146,
+        "effect": 1.176,
         "baseId": 201252
       },
       "201271": {
         "point": 360,
-        "effect": 1.236,
+        "effect": 1.309,
         "baseId": 201272
       },
       "201272": {
         "point": 180,
-        "effect": 0.536
+        "effect": 0.568
       },
       "201292": {
         "point": 180,
-        "effect": 0.129
+        "effect": 0.237
       },
       "201561": {
         "point": 220,
-        "effect": 0.036,
+        "effect": 0.037,
         "baseId": 201562
       },
       "201562": {
         "point": 110,
-        "effect": 0.024
-      },
-      "201581": {
-        "point": 160,
-        "effect": 0.157
+        "effect": 0.025
       },
       "201582": {
         "point": 320,
-        "effect": 0.257,
+        "effect": 0.013,
         "baseId": 201581
       },
       "201591": {
         "point": 160,
-        "effect": 0.53
+        "effect": 0.561
       },
       "201592": {
         "point": 320,
-        "effect": 1.226,
+        "effect": 1.3,
         "baseId": 201591
       },
       "201601": {
         "point": 100,
-        "effect": 0.622
+        "effect": 0.481
       },
       "201602": {
         "point": 280,
-        "effect": 1.021,
+        "effect": 0.792,
         "baseId": 201601
       },
       "201611": {
         "point": 100,
-        "effect": 0.553
+        "effect": 0.594
       },
       "201612": {
         "point": 280,
-        "effect": 1.269,
+        "effect": 1.361,
         "baseId": 201611
       },
       "201631": {
         "point": 70,
-        "effect": 0.479
+        "effect": 0.433
       },
       "201632": {
         "point": 220,
-        "effect": 0.716,
+        "effect": 0.647,
         "baseId": 201631
       },
       "201641": {
         "point": 70,
-        "effect": 0.479
+        "effect": 0.433
       },
       "201651": {
         "point": 160,
-        "effect": 0.344
+        "effect": 0.412
       },
       "201652": {
         "point": 320,
-        "effect": 0.793,
+        "effect": 0.949,
         "baseId": 201651
       },
       "201661": {
         "point": 160,
-        "effect": 0.344
+        "effect": 0.412
       },
       "201662": {
         "point": 320,
-        "effect": 0.793,
+        "effect": 0.949,
         "baseId": 201661
       },
-      "201701": {
+      "202011": {
         "point": 320,
-        "effect": 0.988,
-        "baseId": 201702
+        "effect": 1.141,
+        "baseId": 202012
       },
-      "201702": {
+      "202012": {
         "point": 160,
-        "effect": 0.43
+        "effect": 0.498
       },
       "202031": {
         "point": 240,
-        "effect": 0.743,
+        "effect": 0.785,
         "baseId": 202032
       },
       "202032": {
         "point": 120,
-        "effect": 0.426
+        "effect": 0.45
       },
-      "202091": {
-        "point": 320,
-        "effect": 0.896,
-        "baseId": 202092
-      },
-      "202092": {
-        "point": 160,
-        "effect": 0.389
+      "202061": {
+        "point": 360,
+        "effect": 1.027
       },
       "202171": {
         "point": 340,
-        "effect": 1.026,
+        "effect": 1.053,
         "baseId": 202172
       },
       "202172": {
         "point": 170,
-        "effect": 0.445
+        "effect": 0.457
       },
       "202391": {
         "point": 360,
-        "effect": 1.431,
+        "effect": 1.5,
         "baseId": 202392
       },
       "202392": {
         "point": 180,
-        "effect": 0.804
+        "effect": 0.849
       },
       "202441": {
         "point": 360,
-        "effect": 0.833,
+        "effect": 1.307,
         "baseId": 202442
       },
       "202442": {
         "point": 180,
-        "effect": 0.21
+        "effect": 0.66
       },
       "202461": {
         "point": 360,
-        "effect": 1,
+        "effect": 1.041,
         "baseId": 202462
       },
       "202462": {
         "point": 180,
-        "effect": 0.566
-      },
-      "202531": {
-        "point": 360,
-        "effect": 1.017,
-        "baseId": 202532
-      },
-      "202532": {
-        "point": 180,
-        "effect": 0.445
+        "effect": 0.588
       },
       "202551": {
         "point": 400,
-        "effect": 1.075,
+        "effect": 1.142,
         "baseId": 202552
       },
       "202552": {
         "point": 200,
-        "effect": 0.457
+        "effect": 0.484
       },
-      "202601": {
-        "point": 320,
-        "effect": 1.065,
-        "baseId": 202602
+      "202581": {
+        "point": 400,
+        "effect": 0.787,
+        "baseId": 202582
       },
-      "202602": {
-        "point": 160,
-        "effect": 0.447
-      },
-      "202651": {
-        "point": 360,
-        "effect": 0.869,
-        "baseId": 202652
-      },
-      "202652": {
-        "point": 180,
-        "effect": 0.292
+      "202582": {
+        "point": 200,
+        "effect": 0.16
       },
       "202661": {
         "point": 360,
-        "effect": 1.034,
+        "effect": 1.075,
         "baseId": 202662
       },
       "202662": {
         "point": 180,
-        "effect": 0.437
+        "effect": 0.455
       },
-      "202691": {
-        "point": 240,
-        "effect": 1.021,
-        "baseId": 202692
+      "202681": {
+        "point": 400,
+        "effect": 1.09,
+        "baseId": 202682
       },
-      "202692": {
-        "point": 120,
-        "effect": 0.622
+      "202682": {
+        "point": 200,
+        "effect": 0.475
       },
       "202721": {
         "point": 360,
-        "effect": 1.212,
+        "effect": 1.266,
         "baseId": 202722
       },
       "202722": {
         "point": 180,
-        "effect": 0.245
-      },
-      "202741": {
-        "point": 360,
-        "effect": 1.39,
-        "baseId": 202742
-      },
-      "202742": {
-        "point": 180,
-        "effect": 0.595
+        "effect": 0.255
       },
       "202791": {
         "point": 320,
-        "effect": 0.765,
+        "effect": 0.819,
         "baseId": 202792
       },
       "202792": {
         "point": 160,
-        "effect": 0.335
+        "effect": 0.359
       },
       "202801": {
         "point": 320,
-        "effect": 0.721,
+        "effect": 0.767,
         "baseId": 202802
       },
       "202802": {
         "point": 160,
-        "effect": 0.316
+        "effect": 0.336
+      },
+      "202811": {
+        "point": 320,
+        "effect": 1.075,
+        "baseId": 202812
+      },
+      "202812": {
+        "point": 160,
+        "effect": 0.455
+      },
+      "202821": {
+        "point": 340,
+        "effect": 2.031,
+        "baseId": 202822
+      },
+      "202822": {
+        "point": 170,
+        "effect": 1.083
       },
       "203031": {
         "point": 360,
-        "effect": 1.017,
+        "effect": 1.09,
         "baseId": 203032
       },
       "203032": {
         "point": 180,
-        "effect": 0.445
-      },
-      "203051": {
-        "point": 320,
-        "effect": 1.042,
-        "baseId": 203052
-      },
-      "203052": {
-        "point": 160,
-        "effect": 0.458
-      },
-      "203111": {
-        "point": 320,
-        "effect": 0.416,
-        "baseId": 203112
-      },
-      "203112": {
-        "point": 160,
-        "effect": 0.255
-      },
-      "203141": {
-        "point": 400,
-        "effect": 1.206,
-        "baseId": 203142
-      },
-      "203142": {
-        "point": 200,
-        "effect": 0.244
-      },
-      "203171": {
-        "point": 320,
-        "effect": 0.864,
-        "baseId": 203172
-      },
-      "203172": {
-        "point": 160,
-        "effect": 0.375
+        "effect": 0.475
       },
       "203201": {
         "point": 360,
-        "effect": 1.206,
+        "effect": 1.287,
         "baseId": 203202
       },
       "203202": {
         "point": 180,
-        "effect": 0.244
+        "effect": 0.261
+      },
+      "203212": {
+        "point": 180,
+        "effect": 0.613
       },
       "203241": {
         "point": 400,
-        "effect": 0.443,
+        "effect": 0.468,
         "baseId": 203242
       },
       "203242": {
         "point": 200,
-        "effect": 0.102
+        "effect": 0.108
+      },
+      "203262": {
+        "point": 160,
+        "effect": 0.8
       },
       "203272": {
         "point": 180,
-        "effect": 0.425
+        "effect": 0.451
       },
-      "203311": {
+      "203301": {
         "point": 280,
-        "effect": 0.765,
-        "baseId": 203312
+        "effect": 0.819,
+        "baseId": 203302
       },
-      "203312": {
+      "203302": {
         "point": 140,
-        "effect": 0.335
+        "effect": 0.359
       },
       "203371": {
         "point": 360,
-        "effect": 0.975,
+        "effect": 1.013,
         "baseId": 203372
       },
       "203372": {
         "point": 180,
-        "effect": 0.193
-      },
-      "203381": {
-        "point": 360,
-        "effect": 1.037,
-        "baseId": 203382
-      },
-      "203382": {
-        "point": 180,
-        "effect": 0.574
-      },
-      "203391": {
-        "point": 340,
-        "effect": 1.39,
-        "baseId": 203392
-      },
-      "203392": {
-        "point": 170,
-        "effect": 0.595
-      },
-      "203401": {
-        "point": 340,
-        "effect": 0.803,
-        "baseId": 203402
-      },
-      "203402": {
-        "point": 170,
-        "effect": 0.47
-      },
-      "203431": {
-        "point": 340,
-        "effect": 0.966,
-        "baseId": 203432
-      },
-      "203432": {
-        "point": 170,
-        "effect": 0.424
+        "effect": 0.201
       },
       "203461": {
         "point": 360,
-        "effect": 0.886,
+        "effect": 0.957,
         "baseId": 203462
       },
       "203462": {
         "point": 180,
-        "effect": 0.388
+        "effect": 0.417
       },
       "203471": {
         "point": 360,
-        "effect": 0.831,
+        "effect": 0.868,
         "baseId": 203472
       },
       "203472": {
         "point": 180,
-        "effect": 0.35
+        "effect": 0.366
       },
       "203501": {
         "point": 400,
-        "effect": 1.333,
+        "effect": 1.429,
         "baseId": 203502
       },
       "203502": {
         "point": 200,
-        "effect": 0.564
+        "effect": 0.604
       },
-      "203631": {
-        "point": 360,
-        "effect": 1.075,
-        "baseId": 203632
+      "203561": {
+        "point": 340,
+        "effect": 1.031,
+        "baseId": 203562
       },
-      "203632": {
-        "point": 180,
-        "effect": 0.457
+      "203562": {
+        "point": 170,
+        "effect": 0.448
       },
       "203641": {
         "point": 360,
-        "effect": 1.034,
+        "effect": 1.075,
         "baseId": 203642
       },
       "203642": {
         "point": 180,
-        "effect": 0.437
+        "effect": 0.455
       },
       "203651": {
         "point": 360,
-        "effect": 1.017,
+        "effect": 1.09,
         "baseId": 203652
       },
       "203652": {
         "point": 180,
-        "effect": 0.445
+        "effect": 0.475
       },
       "203661": {
         "point": 360,
-        "effect": 1.206,
+        "effect": 1.287,
         "baseId": 203662
       },
       "203662": {
         "point": 180,
-        "effect": 0.244
+        "effect": 0.261
       },
-      "203721": {
-        "point": 360,
-        "effect": 1.075
-      },
-      "203801": {
+      "203731": {
         "point": 400,
-        "effect": 1.325,
-        "baseId": 203802
+        "effect": 0.946,
+        "baseId": 203732
       },
-      "203802": {
+      "203732": {
         "point": 200,
-        "effect": 0.271
+        "effect": 0.192
+      },
+      "203772": {
+        "point": 160,
+        "effect": 0.475
       },
       "203851": {
         "point": 360,
-        "effect": 1.017,
+        "effect": 1.09,
         "baseId": 203852
       },
       "203852": {
         "point": 180,
-        "effect": 0.445
-      },
-      "203861": {
-        "point": 360,
-        "effect": 1.297,
-        "baseId": 203862
-      },
-      "203862": {
-        "point": 180,
-        "effect": 0.547
-      },
-      "204031": {
-        "point": 360,
-        "effect": 1.212,
-        "baseId": 204032
-      },
-      "204032": {
-        "point": 180,
-        "effect": 0.245
-      },
-      "204041": {
-        "point": 240,
-        "effect": 1.049,
-        "baseId": 204042
-      },
-      "204042": {
-        "point": 120,
-        "effect": 0.441
-      },
-      "204051": {
-        "point": 360,
-        "effect": 0.831,
-        "baseId": 204052
-      },
-      "204052": {
-        "point": 180,
-        "effect": 0.351
+        "effect": 0.475
       },
       "204071": {
         "point": 360,
-        "effect": 1.042,
+        "effect": 1.141,
         "baseId": 204072
       },
       "204072": {
         "point": 180,
-        "effect": 0.458
+        "effect": 0.498
       },
       "204092": {
         "point": 180,
-        "effect": 0.445
+        "effect": 0.475
       },
       "204121": {
         "point": 400,
-        "effect": 1,
+        "effect": 1.041,
         "baseId": 204122
       },
       "204122": {
         "point": 200,
-        "effect": 0.566
+        "effect": 0.588
       },
       "204141": {
         "point": 360,
-        "effect": 0.716,
+        "effect": 0.647,
         "baseId": 204142
       },
       "204181": {
         "point": 360,
-        "effect": 1.007,
+        "effect": 1.067,
         "baseId": 204182
       },
       "204182": {
         "point": 180,
-        "effect": 0.413
+        "effect": 0.438
       },
       "204202": {
         "point": 180,
-        "effect": 0.292
-      },
-      "204222": {
-        "point": 180,
-        "effect": 0.455
+        "effect": 0.299
       },
       "204262": {
         "point": 200,
-        "effect": 0.685
-      },
-      "204322": {
-        "point": 180,
-        "effect": 0.734
+        "effect": 0.705
       },
       "204342": {
         "point": 180,
-        "effect": 0.458
+        "effect": 0.498
+      },
+      "204381": {
+        "point": 360,
+        "effect": 1.142,
+        "baseId": 204382
+      },
+      "204382": {
+        "point": 180,
+        "effect": 0.484
       },
       "204391": {
         "point": 380,
-        "effect": 0.443,
+        "effect": 0.472,
         "baseId": 204392
       },
       "204392": {
         "point": 190,
-        "effect": 0.102
+        "effect": 0.109
       },
       "204453": {
         "point": 140,
-        "effect": 0.181
+        "effect": 0.192
       },
       "204472": {
         "point": 180,
-        "effect": 0.595
+        "effect": 0.455
+      },
+      "204481": {
+        "point": 340,
+        "effect": 1.355,
+        "baseId": 204482
+      },
+      "204482": {
+        "point": 170,
+        "effect": 0.59
       },
       "204492": {
         "point": 120,
-        "effect": 0.309
+        "effect": 0.398
       },
-      "204501": {
+      "204511": {
         "point": 400,
-        "effect": 1.179,
-        "baseId": 204502
+        "effect": 1.313,
+        "baseId": 204512
       },
-      "204502": {
+      "204512": {
         "point": 200,
-        "effect": 0.248
-      },
-      "204541": {
-        "point": 340,
-        "effect": 1.266,
-        "baseId": 204542
-      },
-      "204542": {
-        "point": 170,
-        "effect": 0.551
+        "effect": 0.572
       },
       "204552": {
         "point": 180,
-        "effect": 0.424
+        "effect": 0.448
       },
-      "204562": {
-        "point": 120,
-        "effect": 0.479
+      "204622": {
+        "point": 200,
+        "effect": 0.783
+      },
+      "204701": {
+        "point": 400,
+        "effect": 1.324,
+        "baseId": 204702
+      },
+      "204702": {
+        "point": 200,
+        "effect": 0.263
+      },
+      "204741": {
+        "point": 360,
+        "effect": 1.376,
+        "baseId": 204742
+      },
+      "204742": {
+        "point": 180,
+        "effect": 0.581
+      },
+      "204751": {
+        "point": 360,
+        "effect": 1.035,
+        "baseId": 204752
+      },
+      "204752": {
+        "point": 180,
+        "effect": 0.451
+      },
+      "204762": {
+        "point": 180,
+        "effect": 0.464
+      },
+      "204792": {
+        "point": 180,
+        "effect": 0.433
+      },
+      "204811": {
+        "point": 320,
+        "effect": 0.927,
+        "baseId": 204812
+      },
+      "204812": {
+        "point": 160,
+        "effect": 0.404
+      },
+      "204852": {
+        "point": 210,
+        "effect": 0.816,
+        "baseId": 204853
+      },
+      "204853": {
+        "point": 100,
+        "effect": 0.496
+      },
+      "204862": {
+        "point": 210,
+        "effect": 0.846,
+        "baseId": 204863
+      },
+      "204863": {
+        "point": 100,
+        "effect": 0.511
+      },
+      "204892": {
+        "point": 190,
+        "effect": 0.976
       },
       "210012": {
         "point": 200,
-        "effect": 0.401
+        "effect": 0.429
       },
       "210032": {
         "point": 200,
-        "effect": 0.139
+        "effect": 0.245
       },
       "210042": {
         "point": 200,
-        "effect": 0.167
+        "effect": 0.233
       },
       "210062": {
         "point": 200,
-        "effect": 0.104
+        "effect": 0.128
       },
       "210072": {
         "point": 200,
-        "effect": 0.233
+        "effect": 0.26
       },
       "210082": {
         "point": 200,
-        "effect": 0.281
+        "effect": 0.299
       },
       "210091": {
         "point": 150,
-        "effect": 0.386
+        "effect": 0.419
       },
       "210101": {
         "point": 150,
-        "effect": 0.548
+        "effect": 0.583
       },
       "210111": {
         "point": 150,
-        "effect": 0.507
+        "effect": 0.535
       },
       "210131": {
         "point": 150,
-        "effect": 0.313
+        "effect": 0.38
       },
       "210262": {
         "point": 200,
-        "effect": 0.348
+        "effect": 0.368
       },
       "210272": {
         "point": 200,
-        "effect": 0.121
+        "effect": 0.085
       },
       "210282": {
         "point": 200,
-        "effect": 0.41
+        "effect": 0.426
       },
       "210292": {
         "point": 200,
-        "effect": 0.342
-      },
-      "210301": {
-        "point": 400,
-        "effect": 0.911,
-        "baseId": 210302
-      },
-      "210302": {
-        "point": 200,
-        "effect": 0.335
-      },
-      "210311": {
-        "point": 170,
-        "effect": 0.347
+        "effect": 0.356
       },
       "210341": {
         "point": 400,
-        "effect": 0.785,
+        "effect": 0.817,
         "baseId": 210342
       },
       "210342": {
         "point": 200,
-        "effect": 0.342
+        "effect": 0.356
       },
       "210351": {
         "point": 400,
-        "effect": 0.908,
+        "effect": 0.977,
         "baseId": 210352
       },
       "210352": {
         "point": 200,
-        "effect": 0.338
+        "effect": 0.356
       },
       "210361": {
         "point": 400,
-        "effect": 0.936,
+        "effect": 0.974,
         "baseId": 210362
       },
       "210362": {
         "point": 200,
-        "effect": 0.342
+        "effect": 0.356
       },
       "210371": {
         "point": 400,
-        "effect": 0.908,
+        "effect": 0.977,
         "baseId": 210372
       },
       "210372": {
         "point": 200,
-        "effect": 0.338
+        "effect": 0.356
       },
       "210381": {
         "point": 400,
-        "effect": 0.908,
+        "effect": 0.977,
         "baseId": 210382
       },
       "210382": {
         "point": 200,
-        "effect": 0.338
+        "effect": 0.356
       },
       "210391": {
         "point": 400,
-        "effect": 0.764,
+        "effect": 0.819,
         "baseId": 210392
       },
       "210392": {
         "point": 200,
-        "effect": 0.338
+        "effect": 0.356
+      },
+      "210401": {
+        "point": 400,
+        "effect": 0.819,
+        "baseId": 210402
+      },
+      "210402": {
+        "point": 200,
+        "effect": 0.356
       }
     }
   }

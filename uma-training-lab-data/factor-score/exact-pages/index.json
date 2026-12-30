@@ -33,19 +33,19 @@
       "styles": {
         "runner": {
           "path": "exact-pages/chm-2026-12/runner.json",
-          "effects": 203
+          "effects": 207
         },
         "leader": {
           "path": "exact-pages/chm-2026-12/leader.json",
-          "effects": 240
+          "effects": 246
         },
         "betweener": {
           "path": "exact-pages/chm-2026-12/betweener.json",
-          "effects": 239
+          "effects": 245
         },
         "chaser": {
           "path": "exact-pages/chm-2026-12/chaser.json",
-          "effects": 217
+          "effects": 225
         }
       }
     },
@@ -81,19 +81,19 @@
       "styles": {
         "runner": {
           "path": "exact-pages/chm-2027-01/runner.json",
-          "effects": 220
+          "effects": 247
         },
         "leader": {
           "path": "exact-pages/chm-2027-01/leader.json",
-          "effects": 265
+          "effects": 297
         },
         "betweener": {
           "path": "exact-pages/chm-2027-01/betweener.json",
-          "effects": 261
+          "effects": 300
         },
         "chaser": {
           "path": "exact-pages/chm-2027-01/chaser.json",
-          "effects": 239
+          "effects": 275
         }
       }
     },
@@ -129,19 +129,19 @@
       "styles": {
         "runner": {
           "path": "exact-pages/loh-2026-11/runner.json",
-          "effects": 204
+          "effects": 208
         },
         "leader": {
           "path": "exact-pages/loh-2026-11/leader.json",
-          "effects": 241
+          "effects": 247
         },
         "betweener": {
           "path": "exact-pages/loh-2026-11/betweener.json",
-          "effects": 242
+          "effects": 248
         },
         "chaser": {
           "path": "exact-pages/loh-2026-11/chaser.json",
-          "effects": 219
+          "effects": 227
         }
       }
     },

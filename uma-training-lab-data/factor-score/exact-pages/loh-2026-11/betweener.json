@@ -4,9 +4,521 @@
   "finalUrl": "https://xn--gck1f423k.xn--1bvt37a.tools/race/vsevents/loh2/factor/betweener",
   "eventKey": "loh-2026-11",
   "style": "betweener",
-  "fetchedAt": "2026-12-01T00:19:17.959Z",
+  "fetchedAt": "2026-12-30T18:41:00.662Z",
   "pageTitle": "【2026/11】リーグオブヒーローズの因子周回（差し） | U-tools（ウマ娘攻略ツール集）",
   "cards": [
+    {
+      "id": 30331,
+      "ev": true,
+      "name": "ツルマルツヨシ",
+      "title": "[ゆく年くる年、健やかに]",
+      "color": "8F4DAC",
+      "rarity": 3,
+      "hintLv": 3,
+      "command": 4,
+      "hintSkillIds": [
+        200512,
+        201661,
+        200462,
+        202032,
+        202172,
+        202792,
+        202802,
+        203032,
+        203472,
+        204812
+      ],
+      "randomSkillInfos": [
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 201402
+                  }
+                ]
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        }
+      ],
+      "sequenceSkillInfos": [
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 203031
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 30330,
+      "ev": false,
+      "name": "メジロブライト",
+      "title": "[春待月、恵風吹きて]",
+      "color": "45C5C1",
+      "rarity": 3,
+      "hintLv": 4,
+      "command": 4,
+      "hintSkillIds": [
+        201591,
+        200382,
+        201611,
+        202552,
+        202722,
+        203362,
+        203662,
+        203512,
+        204122,
+        204853,
+        204863,
+        204902,
+        204792
+      ],
+      "randomSkillInfos": [
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 200742
+                  }
+                ]
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        }
+      ],
+      "sequenceSkillInfos": [
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 202662
+                  }
+                ]
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 204222
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 2,
+                    "skillId": 202721
+                  },
+                  {
+                    "hintLv": 2,
+                    "skillId": 203511
+                  }
+                ],
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 202721
+                  },
+                  {
+                    "hintLv": 1,
+                    "skillId": 203511
+                  }
+                ]
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 2,
+                    "skillId": 202721
+                  },
+                  {
+                    "hintLv": 2,
+                    "skillId": 203661
+                  }
+                ],
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 202721
+                  },
+                  {
+                    "hintLv": 1,
+                    "skillId": 203661
+                  }
+                ]
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 2,
+                    "skillId": 202721
+                  },
+                  {
+                    "hintLv": 2,
+                    "skillId": 204901
+                  }
+                ],
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 202721
+                  },
+                  {
+                    "hintLv": 1,
+                    "skillId": 204901
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 30329,
+      "ev": false,
+      "name": "カツラギエース",
+      "title": "[紅蓮を纏いて]",
+      "color": "7db0e0",
+      "rarity": 3,
+      "hintLv": 2,
+      "command": 1,
+      "hintSkillIds": [
+        200722,
+        201102,
+        201112,
+        202652,
+        202742,
+        202602,
+        203052,
+        203432,
+        202692,
+        203642,
+        204042,
+        204222,
+        204472,
+        204722,
+        204692,
+        204842
+      ],
+      "randomSkillInfos": [
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 201601
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "sequenceSkillInfos": [
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 201591
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 2,
+                    "skillId": 203381
+                  },
+                  {
+                    "hintLv": 5,
+                    "skillId": 203382
+                  },
+                  {
+                    "hintLv": 2,
+                    "skillId": 204841
+                  }
+                ],
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 203381
+                  },
+                  {
+                    "hintLv": 1,
+                    "skillId": 203382
+                  },
+                  {
+                    "hintLv": 1,
+                    "skillId": 204841
+                  }
+                ]
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 2,
+                    "skillId": 203391
+                  },
+                  {
+                    "hintLv": 5,
+                    "skillId": 203392
+                  },
+                  {
+                    "hintLv": 2,
+                    "skillId": 204841
+                  }
+                ],
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 203391
+                  },
+                  {
+                    "hintLv": 1,
+                    "skillId": 203392
+                  },
+                  {
+                    "hintLv": 1,
+                    "skillId": 204841
+                  }
+                ]
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 2,
+                    "skillId": 203141
+                  },
+                  {
+                    "hintLv": 5,
+                    "skillId": 203142
+                  },
+                  {
+                    "hintLv": 2,
+                    "skillId": 204841
+                  }
+                ],
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 203141
+                  },
+                  {
+                    "hintLv": 1,
+                    "skillId": 203142
+                  },
+                  {
+                    "hintLv": 1,
+                    "skillId": 204841
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": 30327,
       "ev": true,
@@ -26,8 +538,88 @@
         203012,
         203922
       ],
-      "randomSkillInfos": [],
-      "sequenceSkillInfos": []
+      "randomSkillInfos": [
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 204272
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "sequenceSkillInfos": [
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 200973
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": 30326,
@@ -53,8 +645,118 @@
         204432,
         204782
       ],
-      "randomSkillInfos": [],
-      "sequenceSkillInfos": []
+      "randomSkillInfos": [
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 200472
+                  }
+                ]
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        }
+      ],
+      "sequenceSkillInfos": [
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 203252
+                  }
+                ]
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 2,
+                    "skillId": 202421
+                  },
+                  {
+                    "hintLv": 1,
+                    "skillId": 204781
+                  }
+                ]
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 202561
+                  },
+                  {
+                    "hintLv": 2,
+                    "skillId": 204781
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": 30325,
@@ -80,8 +782,97 @@
         204412,
         204692
       ],
-      "randomSkillInfos": [],
-      "sequenceSkillInfos": []
+      "randomSkillInfos": [
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 202472
+                  }
+                ]
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        }
+      ],
+      "sequenceSkillInfos": [
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 204002
+                  }
+                ]
+              ]
+            },
+            {
+              "hasEventEnd": false,
+              "results": [
+                []
+              ]
+            }
+          ]
+        },
+        {
+          "choiceis": [
+            {
+              "hasEventEnd": false,
+              "results": [
+                [
+                  {
+                    "hintLv": 1,
+                    "skillId": 203221
+                  },
+                  {
+                    "hintLv": 2,
+                    "skillId": 204821
+                  }
+                ]
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": 30324,
@@ -51563,10 +52354,50 @@
       "iconId": 20011,
       "skillPt": 180
     },
+    "204841": {
+      "name": "新風の旗印",
+      "iconId": 20012,
+      "skillPt": 160
+    },
+    "204842": {
+      "name": "先触れ",
+      "iconId": 20011,
+      "skillPt": 160
+    },
+    "204852": {
+      "name": "芝直線◎",
+      "iconId": 20011,
+      "skillPt": 110
+    },
+    "204853": {
+      "name": "芝直線○",
+      "iconId": 20011,
+      "skillPt": 100
+    },
+    "204862": {
+      "name": "芝コーナー◎",
+      "iconId": 20011,
+      "skillPt": 110
+    },
+    "204863": {
+      "name": "芝コーナー○",
+      "iconId": 20011,
+      "skillPt": 100
+    },
     "204892": {
       "name": "直情",
       "iconId": 20011,
       "skillPt": 190
+    },
+    "204901": {
+      "name": "万事快調",
+      "iconId": 20012,
+      "skillPt": 180
+    },
+    "204902": {
+      "name": "手ごたえ上々",
+      "iconId": 20011,
+      "skillPt": 180
     },
     "204911": {
       "name": "ワイルドハント",
@@ -51602,6 +52433,16 @@
       "name": "閃脚気鋭・序",
       "iconId": 20041,
       "skillPt": 100
+    },
+    "204951": {
+      "name": "沸き立つ感情",
+      "iconId": 20012,
+      "skillPt": 180
+    },
+    "204952": {
+      "name": "想いのままに",
+      "iconId": 20011,
+      "skillPt": 180
     },
     "210011": {
       "name": "アオハル燃焼・速",
@@ -52802,6 +53643,33 @@
       "204812": {
         "point": 160,
         "effect": 0.507
+      },
+      "204852": {
+        "point": 210,
+        "effect": 1.037,
+        "baseId": 204853
+      },
+      "204853": {
+        "point": 100,
+        "effect": 0.678
+      },
+      "204862": {
+        "point": 210,
+        "effect": 1.054,
+        "baseId": 204863
+      },
+      "204863": {
+        "point": 100,
+        "effect": 0.636
+      },
+      "204901": {
+        "point": 360,
+        "effect": 1.38,
+        "baseId": 204902
+      },
+      "204902": {
+        "point": 180,
+        "effect": 0.602
       },
       "204911": {
         "point": 380,
