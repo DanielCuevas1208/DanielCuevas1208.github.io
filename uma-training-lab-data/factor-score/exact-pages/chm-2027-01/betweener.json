@@ -4,7 +4,7 @@
   "finalUrl": "https://xn--gck1f423k.xn--1bvt37a.tools/race/vsevents/chm/factor/betweener",
   "eventKey": "chm-2027-01",
   "style": "betweener",
-  "fetchedAt": "2026-12-30T18:41:01.855Z",
+  "fetchedAt": "2027-01-01T18:59:58.679Z",
   "pageTitle": "【2027/01】チャンピオンズミーティングの因子周回（差し） | U-tools（ウマ娘攻略ツール集）",
   "cards": [
     {
@@ -52444,6 +52444,31 @@
       "iconId": 20011,
       "skillPt": 180
     },
+    "204981": {
+      "name": "躍進の萌芽",
+      "iconId": 20012,
+      "skillPt": 180
+    },
+    "204982": {
+      "name": "着実な一歩",
+      "iconId": 20011,
+      "skillPt": 180
+    },
+    "204991": {
+      "name": "積土成山",
+      "iconId": 20012,
+      "skillPt": 180
+    },
+    "204992": {
+      "name": "研鑽の果て",
+      "iconId": 20011,
+      "skillPt": 180
+    },
+    "205002": {
+      "name": "超集中",
+      "iconId": 10061,
+      "skillPt": 280
+    },
     "210011": {
       "name": "アオハル燃焼・速",
       "iconId": 20102,
@@ -53535,6 +53560,10 @@
       "203742": {
         "point": 160,
         "effect": 0.467
+      },
+      "203781": {
+        "point": 320,
+        "effect": 0.326
       },
       "203791": {
         "point": 360,

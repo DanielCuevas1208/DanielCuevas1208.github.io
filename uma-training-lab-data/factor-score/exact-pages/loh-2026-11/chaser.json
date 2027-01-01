@@ -4,7 +4,7 @@
   "finalUrl": "https://xn--gck1f423k.xn--1bvt37a.tools/race/vsevents/loh2/factor/chaser",
   "eventKey": "loh-2026-11",
   "style": "chaser",
-  "fetchedAt": "2026-12-30T18:41:00.872Z",
+  "fetchedAt": "2027-01-01T18:59:57.608Z",
   "pageTitle": "【2026/11】リーグオブヒーローズの因子周回（追込） | U-tools（ウマ娘攻略ツール集）",
   "cards": [
     {
@@ -52443,6 +52443,31 @@
       "name": "想いのままに",
       "iconId": 20011,
       "skillPt": 180
+    },
+    "204981": {
+      "name": "躍進の萌芽",
+      "iconId": 20012,
+      "skillPt": 180
+    },
+    "204982": {
+      "name": "着実な一歩",
+      "iconId": 20011,
+      "skillPt": 180
+    },
+    "204991": {
+      "name": "積土成山",
+      "iconId": 20012,
+      "skillPt": 180
+    },
+    "204992": {
+      "name": "研鑽の果て",
+      "iconId": 20011,
+      "skillPt": 180
+    },
+    "205002": {
+      "name": "超集中",
+      "iconId": 10061,
+      "skillPt": 280
     },
     "210011": {
       "name": "アオハル燃焼・速",

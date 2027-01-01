@@ -41,7 +41,7 @@
         },
         "betweener": {
           "path": "exact-pages/chm-2026-12/betweener.json",
-          "effects": 245
+          "effects": 246
         },
         "chaser": {
           "path": "exact-pages/chm-2026-12/chaser.json",
@@ -89,7 +89,7 @@
         },
         "betweener": {
           "path": "exact-pages/chm-2027-01/betweener.json",
-          "effects": 300
+          "effects": 301
         },
         "chaser": {
           "path": "exact-pages/chm-2027-01/chaser.json",
@@ -137,7 +137,7 @@
         },
         "betweener": {
           "path": "exact-pages/loh-2026-11/betweener.json",
-          "effects": 248
+          "effects": 249
         },
         "chaser": {
           "path": "exact-pages/loh-2026-11/chaser.json",
